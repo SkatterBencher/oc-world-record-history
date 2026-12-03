@@ -70,9 +70,9 @@ let panelOpen       = false;
 async function init() {
   try {
     const [indexRes, subcatRes, statsRes] = await Promise.all([
-      fetch('data/index.json'),
-      fetch('data/subcategories.json'),
-      fetch('data/statistics.json'),
+      fetch('/data/index.json'),
+      fetch('/data/subcategories.json'),
+      fetch('/data/statistics.json'),
     ]);
     allRecords    = await indexRes.json();
     subcategories = await subcatRes.json();
@@ -82,17 +82,89 @@ async function init() {
     allRecords = [];
   }
   setupNav();
-  routeFromHash();
-  window.addEventListener('hashchange', routeFromHash);
+  route();
+  // Back/forward and manually edited #hashes. Some navigations fire both
+  // events; route() skips URLs it has already handled.
+  window.addEventListener('popstate', route);
+  window.addEventListener('hashchange', route);
   // FIX #8: attach chart events once after data is loaded, not via polling IIFE
   setupChartEvents();
 }
 
 // ── ROUTING ───────────────────────────────────────────
-function routeFromHash() {
+// Records live at real paths — /r/<category>/<uid>/ (+ ?sub=<subcat> when a
+// subcategory filter is active) — so shared links get per-record previews and
+// can be indexed. build.py generates a copy of index.html at each of those
+// paths. Other views keep hash routes: /, /#gpu, /#gpu/<subcat>, /#statistics.
+// Legacy record hashes (#gpu/<uid>, #gpu/<subcat>/<uid>) still work and are
+// rewritten to the record path.
+const RECORD_PATH_RE = /^\/r\/([a-z]+)\/([^/]+)\/?$/;
+const SITE_URL       = 'https://museum.skatterbencher.com';
+
+function recordUrl(uid, category, subcat = null) {
+  const sub = subcat ? `?sub=${encodeURIComponent(subcat)}` : '';
+  return `/r/${category}/${encodeURIComponent(uid)}/${sub}`;
+}
+
+function recordUrlFor(record) {
+  return recordUrl(record.uid, record.category);
+}
+
+function viewUrl(page, subcat = null) {
+  if (!page || page === 'home') return '/';
+  return `/#${page}` + (subcat ? `/${encodeURIComponent(subcat)}` : '');
+}
+
+let lastRoutedUrl = null;
+
+function navigate(url, { replace = false } = {}) {
+  history[replace ? 'replaceState' : 'pushState'](null, '', url);
+  route();
+}
+
+function parseLocation() {
+  const m = location.pathname.match(RECORD_PATH_RE);
+  if (m && CATEGORIES[m[1]]) {
+    const sub = new URLSearchParams(location.search).get('sub');
+    return { page: m[1], subcat: sub || null, uid: decodeURIComponent(m[2]), legacy: false };
+  }
   const hash  = location.hash.replace('#', '') || 'home';
   const parts = hash.split('/');
   const page  = parts[0];
+  if (!CATEGORIES[page]) return { page, subcat: null, uid: null, legacy: false };
+
+  // Hash can be: #cat  /  #cat/uid  /  #cat/subcat  /  #cat/subcat/uid
+  const p1 = parts[1] ? decodeURIComponent(parts[1]) : null;
+  const p2 = parts[2] ? decodeURIComponent(parts[2]) : null;
+  const isUid = uid => !!allRecords.find(r => r.uid === uid);
+  if (p2)               return { page, subcat: p1,   uid: p2,   legacy: true };
+  if (p1 && isUid(p1))  return { page, subcat: null, uid: p1,   legacy: true };
+  return                       { page, subcat: p1,   uid: null, legacy: false };
+}
+
+// Same-origin links into the app are handled client-side (no reload)
+document.addEventListener('click', e => {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest('a[href]');
+  if (!a || (a.target && a.target !== '_self') || a.hasAttribute('download')) return;
+  const url = new URL(a.href, location.href);
+  if (url.origin !== location.origin) return;
+  if (!(url.pathname === '/' || url.pathname === '/index.html' || RECORD_PATH_RE.test(url.pathname))) return;
+  e.preventDefault();
+  if (url.href !== location.href) navigate(url.pathname + url.search + url.hash);
+});
+
+function route() {
+  if (location.href === lastRoutedUrl) return;
+  const { page, subcat, uid, legacy } = parseLocation();
+
+  // Rewrite legacy record hashes to the shareable record path
+  if (legacy && uid) {
+    const rec = allRecords.find(r => r.uid === uid);
+    if (rec) history.replaceState(null, '', recordUrl(uid, rec.category, subcat));
+  }
+  if (!uid) resetRecordMeta();
+  lastRoutedUrl = location.href;
 
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('nav a').forEach(a =>
@@ -115,29 +187,13 @@ function routeFromHash() {
     renderStatisticsPage();
   } else if (CATEGORIES[page]) {
     currentCategory = page;
-    // Hash can be: #cat  /  #cat/uid  /  #cat/subcat  /  #cat/subcat/uid
-    const p1 = parts[1] ? decodeURIComponent(parts[1]) : null;
-    const p2 = parts[2] ? decodeURIComponent(parts[2]) : null;
-    const isUid = uid => !!allRecords.find(r => r.uid === uid);
-
-    if (p2) {
-      // #cat/subcat/uid
-      currentSubcat = p1;
-    } else if (p1 && !isUid(p1)) {
-      // #cat/subcat
-      currentSubcat = p1;
-    } else {
-      // #cat or #cat/uid
-      currentSubcat = null;
-    }
-
-    const recordUid = p2 || (p1 && isUid(p1) ? p1 : null);
+    currentSubcat   = subcat;
 
     activeTags.clear();
     closePanelSilent();
     document.getElementById('page-timeline').classList.add('active');
     renderTimeline();
-    if (recordUid) openRecord(recordUid);
+    if (uid) openRecord(uid);
   } else if (page === 'about') {
     closePanelSilent();
     document.getElementById('page-about').classList.add('active');
@@ -148,7 +204,7 @@ function setupNav() {
   document.querySelectorAll('nav a[data-page]').forEach(a => {
     a.addEventListener('click', e => {
       e.preventDefault();
-      location.hash = a.dataset.page;
+      navigate(viewUrl(a.dataset.page));
     });
   });
 
@@ -216,7 +272,7 @@ function renderHome() {
       const flag = getFlagEmoji(oc.country);
       const label = CATEGORIES[cat].label;
       return `
-        <a class="current-record-card" href="#${cat}/${escapeHtml(top.uid)}">
+        <a class="current-record-card" href="${escapeHtml(recordUrl(top.uid, cat))}">
           <div class="cr-category">${escapeHtml(label)} World Record</div>
           <div class="cr-freq">${top.value_mhz.toFixed(2)}<span class="cr-unit">MHz</span></div>
           <div class="cr-hardware">${escapeHtml(top.hardware?.primary || 'Unknown')}</div>
@@ -307,7 +363,7 @@ function renderOnThisDay() {
     const flag = getFlagEmoji(oc.country);
 
     return `
-      <a class="on-this-day-card" href="#${r.category}/${escapeHtml(r.uid)}">
+      <a class="on-this-day-card" href="${escapeHtml(recordUrlFor(r))}">
         <div class="otd-category">${escapeHtml(cat.label)}</div>
         <div class="otd-freq">${r.value_mhz.toFixed(2)}<span class="unit">MHz</span></div>
         <div class="otd-hardware">${escapeHtml(r.hardware?.primary || 'Unknown')}</div>
@@ -322,7 +378,7 @@ function renderOnThisDay() {
 
   if (moreCount > 0) {
     el.innerHTML += `
-      <a class="on-this-day-card" href="#statistics" style="justify-content:center;align-items:center;text-align:center;">
+      <a class="on-this-day-card" href="/#statistics" style="justify-content:center;align-items:center;text-align:center;">
         <div style="font-family:var(--mono);font-size:12px;color:var(--accent);">+${moreCount} more records</div>
       </a>
     `;
@@ -409,7 +465,7 @@ function renderRecordOfTheDay() {
   el.innerHTML = `
     <div class="rotd-inner">
       ${heroImg ? `
-        <a href="#${r.category}/${escapeHtml(r.uid)}" class="rotd-img-wrap">
+        <a href="${escapeHtml(recordUrlFor(r))}" class="rotd-img-wrap">
           <img src="${escapeHtml(heroImg)}" alt="Record screenshot" loading="lazy">
         </a>
       ` : ''}
@@ -422,7 +478,7 @@ function renderRecordOfTheDay() {
           <span>${ocNames}</span>
         </div>
         <p class="rotd-desc">${desc}</p>
-        <a href="#${r.category}/${escapeHtml(r.uid)}" class="rotd-link">View full record →</a>
+        <a href="${escapeHtml(recordUrlFor(r))}" class="rotd-link">View full record →</a>
       </div>
     </div>
   `;
@@ -438,26 +494,14 @@ function renderSubNav() {
   el.style.display = 'flex';
   el.innerHTML = `
     <a class="subnav-item ${!currentSubcat ? 'active' : ''}"
-       href="#${currentCategory}">All</a>
+       href="${viewUrl(currentCategory)}">All</a>
     ${subcats.map(s => `
       <a class="subnav-item ${currentSubcat === s ? 'active' : ''}"
-         href="#${currentCategory}/${encodeURIComponent(s)}">${escapeHtml(subcatLabel(s))}</a>
+         href="${viewUrl(currentCategory, s)}">${escapeHtml(subcatLabel(s))}</a>
     `).join('')}
   `;
 
-  // Wire clicks to set currentSubcat without full re-route
-  el.querySelectorAll('.subnav-item').forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      const href = a.getAttribute('href').replace('#','');
-      const parts = href.split('/');
-      currentSubcat = parts[1] ? decodeURIComponent(parts[1]) : null;
-      activeTags.clear();
-      closePanelSilent();
-      history.pushState(null, '', '#' + href);
-      renderTimeline();
-    });
-  });
+  // Clicks are routed by the global same-origin link handler
 }
 
 // ── TIMELINE RENDER ───────────────────────────────────
@@ -549,8 +593,7 @@ function renderTimeline() {
           row.appendChild(flagDiv);
 
           row.addEventListener('click', () => {
-            const base = currentSubcat ? `${currentCategory}/${encodeURIComponent(currentSubcat)}` : currentCategory;
-            location.hash = `${base}/${r.uid}`;
+            navigate(recordUrl(r.uid, currentCategory, currentSubcat));
           });
           group.appendChild(row);
         });
@@ -787,10 +830,7 @@ function setupChartEvents() {
 
   canvas.addEventListener('click', function(e) {
     const p = findNearest(this, e);
-    if (p) {
-      const base = currentSubcat ? `${currentCategory}/${encodeURIComponent(currentSubcat)}` : currentCategory;
-      location.hash = `${base}/${p.uid}`;
-    }
+    if (p) navigate(recordUrl(p.uid, currentCategory, currentSubcat));
   });
 }
 
@@ -839,10 +879,6 @@ function openRecord(uid) {
     row.classList.toggle('selected', row.dataset.uid === uid)
   );
 
-  // Update URL hash for direct linking (before rendering for proper shareability)
-  const base = currentSubcat ? `${currentCategory}/${encodeURIComponent(currentSubcat)}` : currentCategory;
-  history.pushState(null, '', `#${base}/${record.uid}`);
-
   // Update page title and meta description for SEO
   updateRecordMeta(record);
 
@@ -864,12 +900,9 @@ function openRecord(uid) {
 
 function closePanel() {
   // Stay on current page (preserving subcategory if active)
-  const page = location.hash.replace('#','').split('/')[0];
+  const { page } = parseLocation();
   if (CATEGORIES[page]) {
-    const target = currentSubcat
-      ? `${currentCategory}/${encodeURIComponent(currentSubcat)}`
-      : currentCategory;
-    location.hash = target;
+    navigate(viewUrl(currentCategory, currentSubcat));
   } else {
     closePanelSilent();
   }
@@ -1041,16 +1074,10 @@ function renderPanel(record) {
   const prevBtn = document.getElementById('btn-prev');
   const nextBtn = document.getElementById('btn-next');
   prevBtn?.addEventListener('click', () => {
-    if (idx > 0) {
-      const basePrev = currentSubcat ? `${currentCategory}/${encodeURIComponent(currentSubcat)}` : currentCategory;
-      location.hash = `${basePrev}/${records[idx - 1].uid}`;
-    }
+    if (idx > 0) navigate(recordUrl(records[idx - 1].uid, currentCategory, currentSubcat));
   });
   nextBtn?.addEventListener('click', () => {
-    if (idx >= 0 && idx < records.length - 1) {
-      const baseNext = currentSubcat ? `${currentCategory}/${encodeURIComponent(currentSubcat)}` : currentCategory;
-      location.hash = `${baseNext}/${records[idx + 1].uid}`;
-    }
+    if (idx >= 0 && idx < records.length - 1) navigate(recordUrl(records[idx + 1].uid, currentCategory, currentSubcat));
   });
 
   // Copy link button
@@ -1058,9 +1085,8 @@ function renderPanel(record) {
   const copyStatus = document.getElementById('copy-status');
   if (copyBtn) {
     copyBtn.addEventListener('click', () => {
-      // Share the static /r/<category>/<uid>/ page: it carries per-record preview
-      // tags for X/Discord/etc. (crawlers never see the #hash) and links into the SPA.
-      const url = `${window.location.origin}/r/${record.category}/${encodeURIComponent(record.uid)}/`;
+      // Canonical record URL (without ?sub) — carries per-record preview tags
+      const url = window.location.origin + recordUrlFor(record);
       navigator.clipboard.writeText(url).then(() => {
         copyStatus.style.display = 'inline';
         setTimeout(() => { copyStatus.style.display = 'none'; }, 2000);
@@ -1290,7 +1316,7 @@ function renderStatistics(limitTo) {
       </div>
 
       <!-- Current Longest-Standing Record -->
-      <a class="current-record-card" href="#${escapeHtml(longestCurrentRecord.category || '')}/${escapeHtml(longestCurrentRecord.uid || '')}">
+      <a class="current-record-card" href="${escapeHtml(recordUrl(longestCurrentRecord.uid || '', longestCurrentRecord.category || ''))}">
         <div class="cr-category">Current Longest-Standing</div>
         <div class="cr-freq">${longestCurrentRecord.value_mhz?.toFixed(2) ?? '—'}<span class="cr-unit">MHz</span></div>
         <div class="cr-hardware">${escapeHtml(longestCurrentRecord.hardware?.primary || 'Unknown')}</div>
@@ -1304,7 +1330,7 @@ function renderStatistics(limitTo) {
       </a>
 
       <!-- All-Time Longest-Standing Record -->
-      <a class="current-record-card" href="#${escapeHtml(allTimeLongest[0]?.category || '')}/${escapeHtml(allTimeLongest[0]?.uid || '')}">
+      <a class="current-record-card" href="${escapeHtml(recordUrl(allTimeLongest[0]?.uid || '', allTimeLongest[0]?.category || ''))}">
         <div class="cr-category">All-Time Longest-Standing</div>
         <div class="cr-freq">${allTimeLongest[0]?.value_mhz?.toFixed(2) ?? '—'}<span class="cr-unit">MHz</span></div>
         <div class="cr-hardware">${escapeHtml(allTimeLongest[0]?.hardware?.primary || 'Unknown')}</div>
@@ -1320,7 +1346,7 @@ function renderStatistics(limitTo) {
     </div>
     ${limitTo ? `
       <div style="text-align: center; margin-top: 24px;">
-        <a href="#statistics" class="cta-btn">View Full Statistics →</a>
+        <a href="/#statistics" class="cta-btn">View Full Statistics →</a>
       </div>
     ` : ''}
   `;
@@ -1467,7 +1493,7 @@ function renderStatisticsPage() {
         const uids = countryRecords[country] || [];
         const links = uids.slice(0, 5).map(uid => {
           const rec = allRecords.find(r => r.uid === uid);
-          return rec ? `<a href="#${rec.category}/${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
+          return rec ? `<a href="${escapeHtml(recordUrlFor(rec))}" data-uid="${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
         }).join('');
         const extra = uids.length - 5;
         return `
@@ -1504,13 +1530,13 @@ function renderStatisticsPage() {
         }
         const links = uids.slice(0, 5).map(uid => {
           const rec = allRecords.find(r => r.uid === uid);
-          return rec ? `<a href="#${rec.category}/${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
+          return rec ? `<a href="${escapeHtml(recordUrlFor(rec))}" data-uid="${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
         }).join('');
         const extra = uids.length - 5;
         return `
           <div class="stat-list-item">
             <span class="stat-list-rank">${i + 1}</span>
-            ${topCountry ? `<span class="stat-list-flag">${gEmoji(topCountry)}</span>` : ''}
+            ${topCountry ? `<span class="stat-list-flag">${getFlagEmoji(topCountry)}</span>` : ''}
             <span class="stat-list-name">${escapeHtml(handle)}</span>
             <div class="stat-list-bar"><div class="stat-list-bar-fill" style="width:${(count/maxOCCount*100).toFixed(1)}%"></div></div>
             <span class="stat-list-count">${count}</span>
@@ -1527,7 +1553,7 @@ function renderStatisticsPage() {
           const uids = yearRecords[year] || [];
           const links = uids.slice(0, 3).map(uid => {
             const rec = allRecords.find(r => r.uid === uid);
-            return rec ? `<a href="#${rec.category}/${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
+            return rec ? `<a href="${escapeHtml(recordUrlFor(rec))}" data-uid="${escapeHtml(uid)}" class="stat-record-link" data-stat-page="true">${rec.value_mhz.toFixed(0)} MHz</a>` : '';
           }).join('');
           const extra = uids.length - 3;
           return `
@@ -1595,8 +1621,7 @@ function renderStatisticsPage() {
   container.querySelectorAll('.stat-record-link[data-stat-page="true"]').forEach(link => {
     link.addEventListener('click', e => {
       e.preventDefault();
-      const uid = link.getAttribute('href').replace('#', '').split('/').pop();
-      openRecordFromStats(uid);
+      openRecordFromStats(link.dataset.uid);
     });
   });
 
@@ -1609,7 +1634,7 @@ function renderStatisticsPage() {
         const rec = allRecords.find(r => r.uid === uid);
         if (!rec) return;
         const a = document.createElement('a');
-        a.href = `#${rec.category}/${uid}`;
+        a.href = recordUrlFor(rec);
         a.className = 'stat-record-link';
         a.dataset.statPage = 'true';
         a.textContent = `${rec.value_mhz.toFixed(0)} MHz`;
@@ -1693,15 +1718,21 @@ function updateRecordMeta(record) {
   }
   metaDesc.content = desc;
 
-  // Update canonical URL to include the record hash
-  let canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) {
-    const baseUrl = canonical.href.replace(/#.*$/, '');
-    canonical.href = baseUrl + location.hash;
-  }
+  // Canonical URL is the record page (without ?sub)
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = SITE_URL + recordUrlFor(record);
 
   // Add structured data for the record
   updateRecordStructuredData(record);
+}
+
+/** Restore site-level canonical/description when no record is open. */
+function resetRecordMeta() {
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = SITE_URL + '/';
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc && metaDesc.dataset.default) metaDesc.content = metaDesc.dataset.default;
+  document.getElementById('record-structured-data')?.remove();
 }
 
 /**
@@ -1753,7 +1784,7 @@ function updateRecordStructuredData(record) {
       "url": oc.profile_url || undefined
     } : undefined,
     "dateAchieved": dateStr,
-    "url": `https://museum.skatterbencher.com/${location.hash}`,
+    "url": SITE_URL + recordUrlFor(record),
     "subjectOf": {
       "@type": "WebPage",
       "name": "OC World Record Museum",
