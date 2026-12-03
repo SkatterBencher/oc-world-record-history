@@ -26073,11 +26073,6 @@
     ],
     "assets": [
       {
-        "file": "Screenshot (146).png",
-        "type": "other",
-        "caption": null
-      },
-      {
         "file": "3860.png",
         "type": "other",
         "caption": null
@@ -26358,16 +26353,6 @@
       }
     ],
     "assets": [
-      {
-        "file": "Screenshot (150).png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "Screenshot (153).png",
-        "type": "other",
-        "caption": null
-      },
       {
         "file": "3900.png",
         "type": "other",
@@ -27337,11 +27322,6 @@
         "caption": null
       },
       {
-        "file": "Screenshot (144).png",
-        "type": "other",
-        "caption": null
-      },
-      {
         "file": "Screenshot.png",
         "type": "other",
         "caption": null
@@ -28286,11 +28266,6 @@
         "caption": null
       },
       {
-        "file": "Screenshot 2026-08-21 at 11-54-36 Intel Core Ultra 9 285K @ 1814.49 MHz - CPU-Z VALIDATOR.png",
-        "type": "cpuz",
-        "caption": null
-      },
-      {
         "file": "6775_cpuz.png",
         "type": "cpuz",
         "caption": null
@@ -28420,21 +28395,6 @@
       }
     ],
     "assets": [
-      {
-        "file": "GPU-Z-RX-9060-XT-4.643-GHz.jpg",
-        "type": "gpuz",
-        "caption": null
-      },
-      {
-        "file": "RX-9060-XT-4.643-GHz.jpg",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "RX-9060-XT-LN2.jpg",
-        "type": "other",
-        "caption": null
-      },
       {
         "file": "HJyqMQnagAANXp9.jpg",
         "type": "other",

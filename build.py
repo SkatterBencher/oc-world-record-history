@@ -284,6 +284,13 @@ for category in CATEGORIES:
                 if hero not in asset_files:
                     print(f"  WARNING: {record_file}: hero '{hero}' not found in assets[]")
 
+            # Warn if assets[] lists files that aren't in the record folder
+            # (auto-sync only adds entries; it never removes stale ones)
+            on_disk = {img.name for img in image_files}
+            for a in record.get("assets", []):
+                if isinstance(a, dict) and a.get("file") and a["file"] not in on_disk:
+                    print(f"  WARNING: {record_file}: asset '{a['file']}' not found in record folder")
+
             records.append(record)
 
             # Build tag index — skip null/empty tags
