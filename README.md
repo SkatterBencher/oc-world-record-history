@@ -18,7 +18,10 @@ oc-world-record-history/
 ├── _template/              # Copy this to create a new record
 ├── _schema/                # JSON schema for validation
 ├── site/                   # Static frontend (deployed to GitHub Pages)
-├── build.py                # Generates site/data/index.json
+├── build.py                # Generates site/data/, record pages (site/r/) and preview cards
+├── share_cards.py          # Renders 1200×630 social preview images (used by build.py)
+├── _fonts/                 # OFL fonts used to render preview cards
+├── _flags/                 # Twemoji country flags used on preview cards (CC-BY 4.0)
 └── CONTRIBUTING.md         # How to submit records
 ```
 

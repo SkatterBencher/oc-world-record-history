@@ -8,6 +8,7 @@ Asset sync: if image files exist in a record folder but are missing
 from the assets[] array, they are added automatically.
 """
 
+import html
 import json
 import os
 import shutil
@@ -514,16 +515,11 @@ print(f"Statistics written to {OUTPUT_DIR / 'statistics.json'}")
 BASE_URL = "https://museum.skatterbencher.com"
 sitemap_urls = [
     f'  <url><loc>{BASE_URL}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>',
-    f'  <url><loc>{BASE_URL}/cpu</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>',
-    f'  <url><loc>{BASE_URL}/gpu</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>',
-    f'  <url><loc>{BASE_URL}/memory</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>',
-    f'  <url><loc>{BASE_URL}/statistics</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>',
-    f'  <url><loc>{BASE_URL}/about</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>',
 ]
-# Include individual record pages
+# Include individual record share pages (generated below)
 for r in records:
     sitemap_urls.append(
-        f'  <url><loc>{BASE_URL}/record/{r["uid"]}</loc>'
+        f'  <url><loc>{BASE_URL}/r/{r["category"]}/{r["uid"]}/</loc>'
         f'<changefreq>yearly</changefreq><priority>0.6</priority></url>'
     )
 
@@ -535,6 +531,270 @@ sitemap_xml = (
 )
 with open(ROOT / "site" / "sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap_xml)
+
+# ── SHARE PAGES ───────────────────────────────────────
+# The SPA routes via the URL hash (#gpu/<uid>), which link-preview crawlers
+# (X, Discord, Slack, Facebook...) never see — they only fetch "/". So for each
+# record we emit a real, indexable static page at /r/<category>/<uid>/ with
+# record-specific Open Graph / Twitter Card tags and a link into the SPA.
+SHARE_DIR      = ROOT / "site" / "r"
+CARD_DIR       = ASSET_DIR / "share"
+DEFAULT_IMAGE  = f"{BASE_URL}/assets/og-image.png"
+CAT_LABELS     = {"cpu": "CPU", "gpu": "GPU", "memory": "Memory"}
+# Keep in sync with SUBCAT_LABELS in site/js/main.js
+SUBCAT_LABELS  = {"dgpu": "Discrete GPU", "igp": "Integrated GPU", "igp-cpu": "IGP (CPU)",
+                  "igp-chipset": "IGP (Chipset)", "ddr": "DDR", "ddr2": "DDR2", "ddr3": "DDR3",
+                  "ddr4": "DDR4", "ddr5": "DDR5", "sdr": "SDR", "edo": "EDO"}
+
+try:
+    import share_cards
+except ImportError:          # Pillow missing — pages fall back to the default image
+    share_cards = None
+
+
+def format_mhz(v):
+    return f"{v:,.2f}".rstrip("0").rstrip(".")
+
+
+def format_date(record):
+    d = datetime.strptime(record["achieved_at"], "%Y-%m-%d")
+    if record.get("achieved_at_approximate"):
+        return str(d.year)
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
+
+
+def hero_photo(record):
+    """Path of the web-processed hero image for a record, if there is one."""
+    hero = record.get("hero")
+    if not hero:
+        return None
+    for served in (to_web_filename(hero), hero):
+        path = ROOT / "site" / record["_asset_base"].lstrip("/") / served
+        if path.exists():
+            return path
+    return None
+
+
+def flag_emoji(code):
+    if not code or len(code) != 2 or not code.isalpha():
+        return ""
+    return "".join(chr(0x1F1E6 + ord(c) - ord("A")) for c in code.upper())
+
+
+def render_share_page(record, image_url, prev_rec=None, next_rec=None):
+    """A real, indexable record page at /r/<category>/<uid>/."""
+    e        = lambda v: html.escape(str(v), quote=True)
+    cat      = CAT_LABELS.get(record["category"], record["category"])
+    mhz      = format_mhz(record["value_mhz"])
+    ocs      = record.get("overclockers") or []
+    handles  = [oc.get("handle") for oc in ocs if oc.get("handle")]
+    who      = " & ".join(handles) or "Unknown"
+    hw       = record.get("hardware") or {}
+    date_str = format_date(record)
+    title    = f"{mhz} MHz {cat} World Record by {who}"
+    desc     = f"{cat} frequency world record of {mhz} MHz"
+    if hw.get("primary"):
+        desc += f" on a {hw['primary']}"
+    if hw.get("cooling"):
+        desc += f" ({hw['cooling']})"
+    desc    += f", set by {who} on {date_str}."
+    page_url = f"{BASE_URL}/r/{record['category']}/{record['uid']}/"
+    app_url  = f"/#{record['category']}/{record['uid']}"
+    base     = record.get("_asset_base", "")
+    hero     = to_web_filename(record["hero"]) if record.get("hero") and PILLOW_AVAILABLE else record.get("hero")
+
+    if record.get("_genuine_overall"):
+        context = f"{cat} Frequency World Record"
+    else:
+        subs = ", ".join(SUBCAT_LABELS.get(x, x) for x in record.get("_genuine_in") or [])
+        context = f"{subs} Frequency Record" if subs else f"{cat} Record"
+
+    def hw_row(label, value):
+        missing = not value or value == "Unknown"
+        return (f'<div class="hw-row"><span class="hw-label">{e(label)}</span>'
+                f'<span class="hw-value{" unknown" if missing else ""}">{"Unknown" if missing else e(value)}</span></div>')
+
+    oc_cards = "".join(
+        '<div class="oc-card">'
+        + (f'<div class="oc-country"><span class="oc-flag">{flag_emoji(oc["country"])}</span>'
+           f'<span class="oc-country-code">{e(oc["country"])}</span></div>' if oc.get("country") else "")
+        + f'<div class="oc-handle">{e(oc.get("handle") or "Unknown")}</div>'
+        + (f'<div class="oc-real-name">{e(oc["real_name"])}</div>' if oc.get("real_name") else "")
+        + (f'<div class="oc-aliases">aka {e(", ".join(oc["aliases"]))}</div>' if oc.get("aliases") else "")
+        + (f'<a href="{e(oc["profile_url"])}" target="_blank" rel="noopener" class="oc-profile-link">View profile ↗</a>' if oc.get("profile_url") else "")
+        + "</div>"
+        for oc in ocs
+    )
+
+    sources = "".join(
+        f'<a href="{e(s["url"])}" target="_blank" rel="noopener" class="source-link"><span class="source-icon">↗</span>{e(s.get("label") or s["url"])}</a>'
+        + (f'<a href="{e(s["archived_url"])}" target="_blank" rel="noopener" class="source-link source-archived"><span class="source-icon">◉</span>{e(s.get("label") or "Source")} (archived)</a>' if s.get("archived_url") else "")
+        for s in record.get("sources") or [] if isinstance(s, dict) and s.get("url")
+    )
+
+    gallery = "".join(
+        f'<a class="gallery-thumb" href="{e(base + (to_web_filename(a["file"]) if PILLOW_AVAILABLE else a["file"]))}" target="_blank" title="{e(a.get("caption") or a.get("type") or "")}">'
+        f'<img src="{e(base + (to_web_filename(a["file"]) if PILLOW_AVAILABLE else a["file"]))}" alt="{e(a.get("caption") or a.get("type") or "Record image")}" loading="lazy"></a>'
+        for a in record.get("assets") or [] if isinstance(a, dict) and a.get("file") and a["file"] != record.get("hero")
+    )
+
+    def nav_link(r, label, cls):
+        if not r:
+            return f'<span class="panel-nav-btn record-nav-disabled {cls}">{label}</span>'
+        return (f'<a class="panel-nav-btn {cls}" href="/r/{e(r["category"])}/{e(r["uid"])}/">{label}'
+                f'<span class="record-nav-sub">{e(format_mhz(r["value_mhz"]))} MHz · {e(r["achieved_at"][:4])}</span></a>')
+
+    structured = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "description": desc,
+        "url": page_url,
+        "image": image_url,
+        "datePublished": record["achieved_at"],
+        "isPartOf": {"@type": "WebSite", "name": "OC World Record Museum", "url": BASE_URL},
+        "about": {"@type": "Thing", "name": hw.get("primary") or f"{cat} overclocking"},
+    }
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{e(title)} — OC World Record Museum</title>
+  <meta name="description" content="{e(desc)}">
+  <link rel="canonical" href="{e(page_url)}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+  <meta property="og:type"         content="article">
+  <meta property="og:url"          content="{e(page_url)}">
+  <meta property="og:site_name"    content="OC World Record Museum">
+  <meta property="og:title"        content="{e(title)}">
+  <meta property="og:description"  content="{e(desc)}">
+  <meta property="og:image"        content="{e(image_url)}">
+  <meta property="og:image:width"  content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"    content="{e(title)}">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:site"        content="@SkatterBencher">
+  <meta name="twitter:title"       content="{e(title)}">
+  <meta name="twitter:description" content="{e(desc)}">
+  <meta name="twitter:image"       content="{e(image_url)}">
+  <meta name="twitter:image:alt"   content="{e(title)}">
+  <script type="application/ld+json">{json.dumps(structured, ensure_ascii=False)}</script>
+  <link rel="stylesheet" href="/css/main.css">
+  <style>
+    .record-page {{ max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }}
+    .record-crumbs {{ font-family: var(--mono); font-size: 11px; color: var(--text-muted); margin-bottom: 28px; }}
+    .record-crumbs a {{ color: var(--text-muted); text-decoration: none; }}
+    .record-crumbs a:hover {{ color: var(--accent); }}
+    .record-page h1 {{ font: inherit; margin: 0; }}
+    .record-cta {{ display: inline-flex; align-items: center; gap: 8px; margin: 24px 0 8px; padding: 10px 18px;
+                  background: var(--accent); color: #fff; border-radius: var(--radius); text-decoration: none;
+                  font-weight: 600; font-size: 13px; }}
+    .record-cta:hover {{ background: var(--accent-dim); }}
+    .record-page .panel-hero {{ margin: 24px 0; }}
+    .record-nav {{ display: flex; gap: 8px; margin-top: 32px; }}
+    .record-nav .panel-nav-btn {{ flex: 1; display: flex; flex-direction: column; text-decoration: none; }}
+    .record-nav .nav-next {{ align-items: flex-end; }}
+    .record-nav-sub {{ font-family: var(--mono); font-size: 10px; color: var(--text-dim); margin-top: 2px; }}
+    .record-nav-disabled {{ opacity: 0.4; }}
+    .record-page .gallery-thumb {{ display: block; }}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8Q40JCVZ6V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', 'G-8Q40JCVZ6V');
+  </script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/"><span class="logo-accent">Skatter</span>Bencher<span class="logo-sep">|</span>OC Museum</a>
+    <nav>
+      <a href="/#home">Home</a>
+      <a href="/#cpu">CPU</a>
+      <a href="/#gpu">GPU</a>
+      <a href="/#memory">Memory</a>
+      <a href="/#statistics">Statistics</a>
+      <a href="/#about">About</a>
+    </nav>
+  </header>
+
+  <main class="record-page">
+    <div class="record-crumbs"><a href="/">OC Museum</a> / <a href="/#{e(record['category'])}">{e(cat)}</a> / {e(record['uid'])}</div>
+
+    <div class="panel-rank">{e(context)}</div>
+    <h1 class="panel-freq">{e(mhz)}<span class="unit">MHz</span></h1>
+    <div class="panel-date">{e(date_str)}</div>
+
+    <a class="record-cta" href="{e(app_url)}">View in interactive timeline →</a>
+
+    {f'<div class="panel-hero"><img src="{e(base + hero)}" alt="{e(title)}"></div>' if hero else '<div class="panel-divider"></div>'}
+
+    <div class="panel-section-label">Overclocker{"s" if len(ocs) > 1 else ""}</div>
+    <div class="panel-overclockers">{oc_cards}</div>
+
+    <div class="panel-divider"></div>
+    <div class="panel-section-label">Hardware</div>
+    <div class="panel-hardware-grid">
+      {hw_row(cat, hw.get("primary"))}
+      {hw_row("Motherboard", hw.get("motherboard"))}
+      {hw_row("Memory", hw.get("memory"))}
+      {hw_row("Cooling", hw.get("cooling"))}
+    </div>
+
+    {f'<div class="panel-divider"></div><div class="panel-section-label">Sources</div><div class="panel-sources">{sources}</div>' if sources else ''}
+    {f'<div class="panel-divider"></div><div class="panel-section-label">Notes</div><div class="panel-notes">{e(record["notes"])}</div>' if record.get("notes") else ''}
+    {f'<div class="panel-divider"></div><div class="panel-section-label">Images</div><div class="panel-gallery">{gallery}</div>' if gallery else ''}
+
+    <nav class="record-nav" aria-label="Adjacent records">
+      {nav_link(prev_rec, "← Previous record", "nav-prev")}
+      {nav_link(next_rec, "Next record →", "nav-next")}
+    </nav>
+
+    <div class="panel-discuss">
+      <a href="https://github.com/SkatterBencher/oc-world-record-history/issues/new?title=Record+{e(record['uid'])}" target="_blank" rel="noopener">💬 Discuss this record on GitHub</a>
+    </div>
+  </main>
+</body>
+</html>
+"""
+
+
+print("Rendering share pages and preview cards...")
+if share_cards:
+    share_cards.render_default(records, ASSET_DIR / "og-image.png")
+else:
+    print("  WARNING: Pillow not installed — skipping preview cards")
+
+prog = share_cards.progressions(records) if share_cards else {}
+for path in (SHARE_DIR, CARD_DIR):
+    if path.exists():
+        shutil.rmtree(path)
+by_cat = {}
+for r in records:
+    by_cat.setdefault(r["category"], []).append(r)   # records is already date-sorted
+neighbours = {}
+for cat_recs in by_cat.values():
+    for i, r in enumerate(cat_recs):
+        neighbours[r["uid"]] = (cat_recs[i - 1] if i else None, cat_recs[i + 1] if i + 1 < len(cat_recs) else None)
+
+for r in records:
+    image_url = DEFAULT_IMAGE
+    if share_cards:
+        card = CARD_DIR / f"{r['uid']}.jpg"
+        try:
+            share_cards.render_record(r, card, hero_photo(r), prog)
+            image_url = f"{BASE_URL}/assets/share/{card.name}"
+        except Exception as ex:
+            print(f"  WARNING: could not render card for {r['uid']}: {ex}")
+    page_dir = SHARE_DIR / r["category"] / r["uid"]
+    page_dir.mkdir(parents=True, exist_ok=True)
+    (page_dir / "index.html").write_text(render_share_page(r, image_url, *neighbours[r["uid"]]), encoding="utf-8")
+print(f"Share pages: {len(records)} written to {SHARE_DIR}")
 
 print(f"Built {len(records)} genuine records across {len(CATEGORIES)} categories")
 print(f"Excluded {len(all_excluded)} non-records (see site/data/excluded.json)")
