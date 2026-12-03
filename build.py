@@ -815,6 +815,88 @@ for r in records:
         render_record_page(template, r, image_url, *neighbours[r["uid"]]), encoding="utf-8")
 print(f"Record pages: {len(records)} written to {RECORD_DIR}")
 
+# ── LEGACY REDIRECTS ──────────────────────────────────
+# Earlier sitemaps listed /record/<uid>, which never existed (404). Search
+# engines still know those URLs, so point each one at its record page. An
+# instant meta refresh is treated by Google as a permanent redirect.
+LEGACY_DIR = ROOT / "site" / "record"
+if LEGACY_DIR.exists():
+    shutil.rmtree(LEGACY_DIR)
+for r in records:
+    target = BASE_URL + record_path(r)
+    page_dir = LEGACY_DIR / r["uid"]
+    page_dir.mkdir(parents=True, exist_ok=True)
+    (page_dir / "index.html").write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting…</title>
+  <link rel="canonical" href="{esc(target)}">
+  <meta http-equiv="refresh" content="0; url={esc(target)}">
+  <script>location.replace({json.dumps(target)});</script>
+</head>
+<body><p><a href="{esc(target)}">{esc(target)}</a></p></body>
+</html>
+""", encoding="utf-8")
+print(f"Legacy redirects: {len(records)} written to {LEGACY_DIR}")
+
+# ── ROBOTS.TXT ────────────────────────────────────────
+# All crawlers (search engines and AI assistants alike) are welcome.
+(ROOT / "site" / "robots.txt").write_text(
+    "User-agent: *\n"
+    "Allow: /\n"
+    "\n"
+    f"Sitemap: {BASE_URL}/sitemap.xml\n",
+    encoding="utf-8",
+)
+
+# ── LLMS.TXT ──────────────────────────────────────────
+# https://llmstxt.org — a Markdown overview for LLMs and AI assistants:
+# what the site is, where the raw data lives, and every record page.
+def llms_line(r):
+    hw = (r.get("hardware") or {}).get("primary")
+    date = r["achieved_at"][:4] if r.get("achieved_at_approximate") else r["achieved_at"]
+    text = f"{format_mhz(r['value_mhz'])} MHz" + (f", {hw}" if hw else "")
+    handles = [oc.get("handle") for oc in r.get("overclockers") or [] if oc.get("handle")]
+    if handles:
+        text += f", by {' & '.join(handles)}"
+    text += f" ({date})"
+    if not r.get("_genuine_overall") and r.get("_genuine_in"):
+        text += f" — {', '.join(SUBCAT_LABELS.get(s, s) for s in r['_genuine_in'])} record"
+    return f"- [{text}]({BASE_URL}{record_path(r)})"
+
+llms = [
+    "# OC World Record Museum",
+    "",
+    "> A curated archive of CPU, GPU, and memory overclocking frequency world records since 1996, "
+    "maintained by SkatterBencher. Each record lists the frequency, hardware, cooling, overclockers, "
+    "date and sources.",
+    "",
+    "Records are listed chronologically per category. A record is included if it was the highest "
+    "frequency overall in its category at the time, or the highest within a subcategory "
+    "(for example discrete vs. integrated GPU, or a memory type such as DDR5).",
+    "",
+    "## Data",
+    "",
+    f"- [All records (JSON)]({BASE_URL}/data/index.json): every record with full details",
+    f"- [Statistics (JSON)]({BASE_URL}/data/statistics.json): records per country, overclocker, year, and longevity",
+    "- [Source repository](https://github.com/SkatterBencher/oc-world-record-history): "
+    "one record.json per record; corrections welcome via GitHub issues",
+    "",
+]
+for cat in CATEGORIES:
+    cat_recs = [r for r in records if r["category"] == cat]
+    if not cat_recs:
+        continue
+    label = CAT_LABELS.get(cat, cat)
+    current = [r for r in cat_recs if r.get("_genuine_overall")]
+    llms += [f"## {label} frequency world records", ""]
+    if current:
+        llms += [f"Current overall {label} record: {llms_line(current[-1])[2:]}", ""]
+    llms += [llms_line(r) for r in cat_recs] + [""]
+(ROOT / "site" / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
+print("Wrote robots.txt and llms.txt")
+
 print(f"Built {len(records)} genuine records across {len(CATEGORIES)} categories")
 print(f"Excluded {len(all_excluded)} non-records (see site/data/excluded.json)")
 print(f"Tags found: {sorted(tag_index.keys())}")
