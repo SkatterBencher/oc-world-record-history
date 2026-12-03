@@ -1058,7 +1058,9 @@ function renderPanel(record) {
   const copyStatus = document.getElementById('copy-status');
   if (copyBtn) {
     copyBtn.addEventListener('click', () => {
-      const url = window.location.href;
+      // Share the static /r/<uid>/ page: it carries per-record preview tags for
+      // X/Discord/etc. (crawlers never see the #hash) and redirects into the SPA.
+      const url = `${window.location.origin}/r/${encodeURIComponent(record.uid)}/`;
       navigator.clipboard.writeText(url).then(() => {
         copyStatus.style.display = 'inline';
         setTimeout(() => { copyStatus.style.display = 'none'; }, 2000);

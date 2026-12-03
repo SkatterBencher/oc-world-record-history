@@ -8,6 +8,7 @@ Asset sync: if image files exist in a record folder but are missing
 from the assets[] array, they are added automatically.
 """
 
+import html
 import json
 import os
 import shutil
@@ -517,10 +518,10 @@ sitemap_urls = [
     f'  <url><loc>{BASE_URL}/statistics</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>',
     f'  <url><loc>{BASE_URL}/about</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>',
 ]
-# Include individual record pages
+# Include individual record share pages (generated below)
 for r in records:
     sitemap_urls.append(
-        f'  <url><loc>{BASE_URL}/record/{r["uid"]}</loc>'
+        f'  <url><loc>{BASE_URL}/r/{r["uid"]}/</loc>'
         f'<changefreq>yearly</changefreq><priority>0.6</priority></url>'
     )
 
@@ -532,6 +533,117 @@ sitemap_xml = (
 )
 with open(ROOT / "site" / "sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap_xml)
+
+# ── SHARE PAGES ───────────────────────────────────────
+# The SPA routes via the URL hash (#gpu/<uid>), which link-preview crawlers
+# (X, Discord, Slack, Facebook...) never see — they only fetch "/". So for each
+# record we emit a tiny static page at /r/<uid>/ carrying record-specific
+# Open Graph / Twitter Card tags, which then redirects humans into the SPA.
+SHARE_DIR      = ROOT / "site" / "r"
+CARD_DIR       = ASSET_DIR / "share"
+DEFAULT_IMAGE  = f"{BASE_URL}/assets/og-image.png"
+CAT_LABELS     = {"cpu": "CPU", "gpu": "GPU", "memory": "Memory"}
+
+try:
+    import share_cards
+except ImportError:          # Pillow missing — pages fall back to the default image
+    share_cards = None
+
+
+def format_mhz(v):
+    return f"{v:,.2f}".rstrip("0").rstrip(".")
+
+
+def format_date(record):
+    d = datetime.strptime(record["achieved_at"], "%Y-%m-%d")
+    if record.get("achieved_at_approximate"):
+        return str(d.year)
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
+
+
+def hero_photo(record):
+    """Path of the web-processed hero image for a record, if there is one."""
+    hero = record.get("hero")
+    if not hero:
+        return None
+    for served in (to_web_filename(hero), hero):
+        path = ROOT / "site" / record["_asset_base"].lstrip("/") / served
+        if path.exists():
+            return path
+    return None
+
+
+def render_share_page(record, image_url):
+    cat      = CAT_LABELS.get(record["category"], record["category"])
+    mhz      = format_mhz(record["value_mhz"])
+    handles  = [oc.get("handle") for oc in record.get("overclockers", []) if oc.get("handle")]
+    who      = " & ".join(handles) or "Unknown"
+    hw       = record.get("hardware") or {}
+    title    = f"{mhz} MHz {cat} World Record by {who}"
+    desc     = f"{cat} frequency world record of {mhz} MHz"
+    if hw.get("primary"):
+        desc += f" on a {hw['primary']}"
+    if hw.get("cooling"):
+        desc += f" ({hw['cooling']})"
+    desc    += f", set by {who} on {format_date(record)}."
+    page_url = f"{BASE_URL}/r/{record['uid']}/"
+    target   = f"/#{record['category']}/{record['uid']}"
+    e = lambda v: html.escape(str(v), quote=True)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{e(title)} — OC World Record Museum</title>
+  <meta name="description" content="{e(desc)}">
+  <link rel="canonical" href="{e(page_url)}">
+  <meta property="og:type"         content="article">
+  <meta property="og:url"          content="{e(page_url)}">
+  <meta property="og:site_name"    content="OC World Record Museum">
+  <meta property="og:title"        content="{e(title)}">
+  <meta property="og:description"  content="{e(desc)}">
+  <meta property="og:image"        content="{e(image_url)}">
+  <meta property="og:image:width"  content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"    content="{e(title)}">
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:site"        content="@SkatterBencher">
+  <meta name="twitter:title"       content="{e(title)}">
+  <meta name="twitter:description" content="{e(desc)}">
+  <meta name="twitter:image"       content="{e(image_url)}">
+  <meta name="twitter:image:alt"   content="{e(title)}">
+  <meta http-equiv="refresh" content="0; url={e(target)}">
+  <script>location.replace({json.dumps(target)});</script>
+</head>
+<body>
+  <p><a href="{e(target)}">{e(title)}</a></p>
+</body>
+</html>
+"""
+
+
+print("Rendering share pages and preview cards...")
+if share_cards:
+    share_cards.render_default(records, ASSET_DIR / "og-image.png")
+else:
+    print("  WARNING: Pillow not installed — skipping preview cards")
+
+prog = share_cards.progressions(records) if share_cards else {}
+for path in (SHARE_DIR, CARD_DIR):
+    if path.exists():
+        shutil.rmtree(path)
+for r in records:
+    image_url = DEFAULT_IMAGE
+    if share_cards:
+        card = CARD_DIR / f"{r['uid']}.jpg"
+        try:
+            share_cards.render_record(r, card, hero_photo(r), prog)
+            image_url = f"{BASE_URL}/assets/share/{card.name}"
+        except Exception as ex:
+            print(f"  WARNING: could not render card for {r['uid']}: {ex}")
+    page_dir = SHARE_DIR / r["uid"]
+    page_dir.mkdir(parents=True, exist_ok=True)
+    (page_dir / "index.html").write_text(render_share_page(r, image_url), encoding="utf-8")
+print(f"Share pages: {len(records)} written to {SHARE_DIR}")
 
 print(f"Built {len(records)} genuine records across {len(CATEGORIES)} categories")
 print(f"Excluded {len(all_excluded)} non-records (see site/data/excluded.json)")
