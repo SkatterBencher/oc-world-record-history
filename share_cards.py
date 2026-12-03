@@ -6,8 +6,8 @@ Used by build.py to produce:
   - site/assets/share/<uid>.jpg       — one card per record
 
 Cards are 1200x630 (1.91:1), the size X, Facebook, LinkedIn, Discord and
-Slack all display uncropped. Fonts live in _fonts/ (SIL OFL) so CI renders
-identically to local builds.
+Slack all display uncropped. Fonts live in _fonts/ (SIL OFL) and flags in
+_flags/ (Twemoji, CC-BY 4.0) so CI renders identically to local builds.
 """
 
 from datetime import date, datetime
@@ -16,6 +16,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 FONT_DIR = Path(__file__).parent / "_fonts"
+FLAG_DIR = Path(__file__).parent / "_flags"   # Twemoji, CC-BY 4.0
 
 W, H = 1200, 630
 SS   = 2            # supersampling factor for smooth text and lines
@@ -158,6 +159,69 @@ def render_default(records, out: Path, today=None):
     _finish(im, out)
 
 
+_flag_cache = {}
+
+
+def _flag(code, height):
+    """Twemoji flag for an ISO country code scaled to height px, or None."""
+    code = (code or "").upper()
+    key = (code, height)
+    if key not in _flag_cache:
+        path = FLAG_DIR / f"{code}.png"
+        img = None
+        if len(code) == 2 and path.exists():
+            with Image.open(path) as src:
+                src = src.convert("RGBA")
+                bbox = src.getbbox()                  # trim transparent padding
+                if bbox:
+                    src = src.crop(bbox)
+                img = src.resize((round(src.width * height / src.height), height), Image.LANCZOS)
+        _flag_cache[key] = img
+    return _flag_cache[key]
+
+
+def _overclockers(im, d, ocs, x, y, max_w):
+    """Draw "[flag] handle   [flag] handle  +N", shrinking to fit max_w."""
+    def layout(size, count):
+        f = inter(size, 500)
+        flag_h = round(f.size * 0.72)
+        items, w = [], 0
+        for i, oc in enumerate(ocs[:count]):
+            flag = _flag(oc.get("country"), flag_h)
+            label = oc["handle"] if flag or not oc.get("country") else f"{oc['handle']} ({oc['country']})"
+            if i:
+                w += _s(22)
+            items.append((flag, label, w))
+            if flag:
+                w += flag.width + _s(10)
+            w += d.textlength(label, font=f)
+        more = f"+{len(ocs) - count}" if len(ocs) > count else ""
+        if more:
+            w += _s(16) + d.textlength(more, font=f)
+        return f, flag_h, items, more, w
+
+    for count in range(min(len(ocs), 3), 0, -1):
+        for size in range(26, 17, -2):
+            f, flag_h, items, more, w = layout(size, count)
+            if w <= _s(max_w):
+                break
+        if w <= _s(max_w):
+            break
+
+    ascent, descent = f.getmetrics()
+    mid = y + (ascent + descent) // 2 + _s(1)
+    end = x
+    for flag, label, off in items:
+        cx = x + off
+        if flag:
+            im.paste(flag, (int(cx), int(mid - flag_h / 2)), flag)
+            cx += flag.width + _s(10)
+        d.text((cx, y), label, font=f, fill=TEXT)
+        end = cx + d.textlength(label, font=f)
+    if more:
+        d.text((end + _s(16), y), more, font=f, fill=MUTED)
+
+
 # ── PER-RECORD CARD ───────────────────────────────────
 def format_mhz(v):
     return f"{v:,.2f}".rstrip("0").rstrip(".")
@@ -207,12 +271,7 @@ def render_record(record, out: Path, photo: "Path | None", prog, today=None):
 
     ocs = [oc for oc in record.get("overclockers", []) if oc.get("handle")]
     if ocs:
-        shown = ocs[:3]
-        who = ", ".join(oc["handle"] + (f" ({oc['country']})" if oc.get("country") else "") for oc in shown)
-        if len(ocs) > len(shown):
-            who += f" +{len(ocs) - len(shown)}"
-        t, f = _fit(d, who, lambda s: inter(s, 500), 26, text_w, 18)
-        d.text((x, _s(H - 150)), t, font=f, fill=TEXT)
+        _overclockers(im, d, ocs, x, _s(H - 150), text_w)
 
     d.text((x, _s(H - 96)), format_date(record), font=mono(20), fill=MUTED)
 
