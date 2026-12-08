@@ -6,12 +6,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 5255,
   "hardware": {
-    "primary": "Unknown",
-    "motherboard": null,
-    "memory": null,
+    "primary": "Intel Pentium 4 (Northwood)",
+    "motherboard": "ASUS P4C800-E (modified)",
+    "memory": "Corsair DDR550",
     "cooling": "Liquid Nitrogen"
   },
-  "hero": null,
+  "hero": "5255mhz.gif",
   "not_a_record": false,
   "overclockers": [
     {
@@ -26,10 +26,101 @@
     {
       "label": "Tomshardwareguide",
       "url": "http://www.tomshardware.com/reviews/5-ghz-project,731.html",
+      "archived_url": "https://web.archive.org/web/20080618013858/http://www.tomshardware.com/reviews/5-ghz-project,731.html"
+    },
+    {
+      "label": "Tom's Hardware video",
+      "url": "https://www.youtube.com/watch?v=WZr0W_g0dqk",
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5255mhz.gif",
+      "type": "cpuz",
+      "caption": "CPU-Z at 5255 MHz"
+    },
+    {
+      "file": "start1.jpg",
+      "type": "photo",
+      "caption": "The 5 GHz setup: compressor on the chipset, liquid nitrogen on the CPU (photo: Tom's Hardware)"
+    },
+    {
+      "file": "icecold6.jpg",
+      "type": "photo",
+      "caption": "Pouring liquid nitrogen into the CPU cooling head (photo: Tom's Hardware)"
+    },
+    {
+      "file": "kondensat3.jpg",
+      "type": "photo",
+      "caption": "Ice crystals around the CPU after an hour of operation (photo: Tom's Hardware)"
+    },
+    {
+      "file": "kondensat4.jpg",
+      "type": "photo",
+      "caption": "Cooling head below -190°C (photo: Tom's Hardware)"
+    },
+    {
+      "file": "intel1.jpg",
+      "type": "photo",
+      "caption": "Filling the buffer container during the test (photo: Tom's Hardware)"
+    },
+    {
+      "file": "team1.jpg",
+      "type": "photo",
+      "caption": "The team during the test (photo: Tom's Hardware)"
+    },
+    {
+      "file": "team2.jpg",
+      "type": "photo",
+      "caption": "The team during the test (photo: Tom's Hardware)"
+    },
+    {
+      "file": "icecold7.jpg",
+      "type": "photo",
+      "caption": "Liquid nitrogen during the preconditioning phase (photo: Tom's Hardware)"
+    },
+    {
+      "file": "icecold1.jpg",
+      "type": "photo",
+      "caption": "Setting up the first attempts with the cooling head (photo: Tom's Hardware)"
+    },
+    {
+      "file": "icecold3.jpg",
+      "type": "photo",
+      "caption": "Before the nitrogen was introduced (photo: Tom's Hardware)"
+    },
+    {
+      "file": "icecold5.jpg",
+      "type": "photo",
+      "caption": "After the nitrogen was introduced (photo: Tom's Hardware)"
+    },
+    {
+      "file": "aufbau7.jpg",
+      "type": "photo",
+      "caption": "Separate cooling for the northbridge and the CPU (photo: Tom's Hardware)"
+    },
+    {
+      "file": "testaufbau4.jpg",
+      "type": "photo",
+      "caption": "The test platform in the lab (photo: Tom's Hardware)"
+    },
+    {
+      "file": "kopf1.jpg",
+      "type": "photo",
+      "caption": "Copper cooling head mounted on the motherboard (photo: Tom's Hardware)"
+    },
+    {
+      "file": "kopf3.jpg",
+      "type": "photo",
+      "caption": "Insulated cooling head on the motherboard (photo: Tom's Hardware)"
+    },
+    {
+      "file": "werkstatt1.jpg",
+      "type": "photo",
+      "caption": "Making the cooling head at the Basche copper works in Munich (photo: Tom's Hardware)"
+    }
+  ],
   "tags": [
     "Intel"
   ],
