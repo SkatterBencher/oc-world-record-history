@@ -7132,7 +7132,7 @@
     "subcategory": [],
     "achieved_at": "2003-12-30",
     "achieved_at_approximate": false,
-    "value_mhz": 5255,
+    "value_mhz": 5255.4,
     "hardware": {
       "primary": "Intel Pentium 4 (Northwood)",
       "motherboard": "ASUS P4C800-E (modified)",
@@ -7166,7 +7166,7 @@
       {
         "file": "5255mhz.gif",
         "type": "cpuz",
-        "caption": "CPU-Z at 5255 MHz"
+        "caption": "CPU-Z at 5255.4 MHz"
       },
       {
         "file": "start1.jpg",
