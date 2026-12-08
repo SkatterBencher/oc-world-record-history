@@ -32,6 +32,11 @@
       "label": "CPU-Z HOF",
       "url": "http://valid.x86-secret.com/records.php",
       "archived_url": null
+    },
+    {
+      "label": "XtremeSystems",
+      "url": "http://www.xtremesystems.org/forums/showthread.php?t=131071",
+      "archived_url": "https://web.archive.org/web/20210423153332/http://www.xtremesystems.org/forums/showthread.php?131071-ThuG-strikes-again!p4-631-8000mhz&p=1966951"
     }
   ],
   "assets": [
@@ -49,6 +54,31 @@
       "file": "8001_cpuzhof.png",
       "type": "cpuz",
       "caption": null
+    },
+    {
+      "file": "8000_setup.jpg",
+      "type": "photo",
+      "caption": "The 8 GHz setup (photo: qballe)"
+    },
+    {
+      "file": "8000_ln2.jpg",
+      "type": "photo",
+      "caption": "Liquid nitrogen vapor over the memory (photo: qballe)"
+    },
+    {
+      "file": "8000_thermometer.jpg",
+      "type": "photo",
+      "caption": "Thermometer reading during the session (photo: qballe)"
+    },
+    {
+      "file": "8000_monitor.jpg",
+      "type": "photo",
+      "caption": "CPU-Z at 8000 MHz on the monitor (photo: qballe)"
+    },
+    {
+      "file": "8000_chip.jpg",
+      "type": "photo",
+      "caption": "The Pentium 4 631, nicknamed \"Alien\", in a ring box (posted by RoyaL)"
     }
   ],
   "tags": [
