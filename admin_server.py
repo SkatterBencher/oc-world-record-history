@@ -12,9 +12,10 @@ import shutil
 import subprocess
 import sys
 from datetime import datetime
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import threading
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
 import io
 
 import admin_sources
@@ -149,13 +150,19 @@ def make_uid(date_iso, value_mhz):
     return f"{date_part}_{int(float(value_mhz))}"
 
 
+_build_lock = threading.Lock()
+
+
 def rebuild_index():
     # FIX #3: Use subprocess instead of os.system to avoid shell injection
     # and handle paths with spaces correctly.
-    subprocess.run(
-        [sys.executable, str(ROOT / "build.py")],
-        check=False
-    )
+    # The server is threaded, so serialise builds: two build.py runs writing
+    # site/ at the same time would clobber each other.
+    with _build_lock:
+        subprocess.run(
+            [sys.executable, str(ROOT / "build.py")],
+            check=False
+        )
 
 
 def collect_all_overclockers():
@@ -229,6 +236,20 @@ def update_overclocker_in_records(old_handle, new_data):
 
 
 # ── HTTP HANDLER ──────────────────────────────────────
+
+class AdminServer(ThreadingHTTPServer):
+    daemon_threads = True
+
+    def handle_error(self, request, client_address):
+        # The browser dropped the connection (tab reloaded, request superseded,
+        # gave up waiting on a long build). Nothing to report.
+        if isinstance(sys.exc_info()[1], CLIENT_GONE):
+            return
+        super().handle_error(request, client_address)
+
+
+CLIENT_GONE = (ConnectionAbortedError, ConnectionResetError, BrokenPipeError)
+
 
 class AdminHandler(BaseHTTPRequestHandler):
     def log_message(self, format, *args):
@@ -327,7 +348,7 @@ class AdminHandler(BaseHTTPRequestHandler):
 
         # FIX #1: Serve asset images — validate all path components before use
         if path.startswith("/asset/"):
-            parts = path[7:].split("/", 2)
+            parts = [unquote(p) for p in path[7:].split("/", 2)]
             if len(parts) == 3:
                 cat, uid, filename = parts
                 if not valid_category(cat) or not valid_uid(uid) or not valid_filename(filename):
@@ -376,6 +397,8 @@ class AdminHandler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             self._do_POST()
+        except CLIENT_GONE:
+            print("  (client disconnected before the response was sent)")
         except Exception as e:
             import traceback
             traceback.print_exc()
@@ -1073,9 +1096,10 @@ function ocCard(oc, i) {
 }
 
 function sourceRow(s, i) {
-  return `<div class="source-row" id="src-${i}">
-    <input class="src-label" data-i="${i}" value="${s.label||''}" placeholder="Label">
-    <input class="src-url" data-i="${i}" value="${s.url||''}" placeholder="https://…">
+  // archived_url has no input here; carry it on the row so a save keeps it.
+  return `<div class="source-row" id="src-${i}" data-archived="${escAttr(s.archived_url||'')}">
+    <input class="src-label" data-i="${i}" value="${escAttr(s.label||'')}" placeholder="Label">
+    <input class="src-url" data-i="${i}" value="${escAttr(s.url||'')}" placeholder="https://…">
     <button class="btn-remove" onclick="removeSource(${i})">×</button>
   </div>`;
 }
@@ -1084,12 +1108,20 @@ function tagChip(t) {
   return `<span class="tag-chip">${t}<button onclick="removeTag('${t}')">×</button></span>`;
 }
 
+function escAttr(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;')
+    .replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
 function assetCard(filename) {
   const r = currentRecord;
+  // Filenames can contain quotes, spaces, etc. (e.g. browser screenshots), so
+  // never splice them into inline JS: pass them through a data attribute.
+  const f = escAttr(filename);
   return `<div class="asset-card">
-    <img src="/asset/${r.category}/${r.uid}/${filename}" alt="${filename}">
-    <div class="asset-name">${filename}</div>
-    <button class="asset-remove" onclick="deleteAsset('${filename}')">×</button>
+    <img src="/asset/${r.category}/${r.uid}/${encodeURIComponent(filename)}" alt="${f}">
+    <div class="asset-name">${f}</div>
+    <button class="asset-remove" data-file="${f}" onclick="deleteAsset(this.dataset.file)">×</button>
   </div>`;
 }
 
@@ -1165,7 +1197,7 @@ function buildRecord() {
   const sources = [...document.querySelectorAll('.source-row')].map(row => ({
     label: row.querySelector('.src-label')?.value || '',
     url: row.querySelector('.src-url')?.value || '',
-    archived_url: null,
+    archived_url: row.dataset.archived || null,
   })).filter(s => s.label || s.url);
 
   return {
@@ -1928,7 +1960,7 @@ init();
 
 
 if __name__ == "__main__":
-    server = HTTPServer(("localhost", PORT), AdminHandler)
+    server = AdminServer(("localhost", PORT), AdminHandler)
     print(f"\n  OC Museum Admin Server")
     print(f"  ─────────────────────────────")
     print(f"  → http://localhost:{PORT}")
