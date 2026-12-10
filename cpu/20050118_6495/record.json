@@ -4,13 +4,14 @@
   "subcategory": [],
   "achieved_at": "2005-01-18",
   "achieved_at_approximate": false,
-  "value_mhz": 6495.2,
+  "value_mhz": 6495.11,
   "hardware": {
     "primary": "Intel Pentium 4 570J",
     "motherboard": null,
     "memory": null,
     "cooling": "Liquid Nitrogen"
   },
+  "hero": "6495.jpg",
   "overclockers": [
     {
       "handle": "Futto-kun",
@@ -20,8 +21,20 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "Blog",
+      "url": "http://www.geocities.co.jp/SiliconValley-Bay/5603/hi-clock.html",
+      "archived_url": "https://web.archive.org/web/20050130034240/http://www.geocities.co.jp/SiliconValley-Bay/5603/hi-clock.html"
+    }
+  ],
+  "assets": [
+    {
+      "file": "6495.jpg",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "Intel"
   ],

@@ -107,7 +107,7 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20030712_314/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20030911_702/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20031025_711/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/cpu/20031202_5154/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/cpu/20031130_5154/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20031230_5255/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20040102_5326/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20040412_325/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -146,11 +146,11 @@
   <url><loc>https://museum.skatterbencher.com/r/cpu/20050729_6925/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20050809_7133/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20050813_7323/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/cpu/20050916_7418/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/cpu/20050911_7418/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20051017_1005/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20051113_7473/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/cpu/20051206_7532/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20051213_7608/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/cpu/20051213_7532/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20051228_7625/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20051229_7638/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20060122_626/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>

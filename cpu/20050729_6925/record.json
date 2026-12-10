@@ -7,10 +7,11 @@
   "value_mhz": 6925.2,
   "hardware": {
     "primary": "Intel Pentium 4 670",
-    "motherboard": null,
-    "memory": null,
+    "motherboard": "ASUS P5WD2 Premium",
+    "memory": "CFD PC2-4300 512MB x2 (Micron D9CHM)",
     "cooling": "Liquid Nitrogen"
   },
+  "hero": "670-6925_19s343.gif",
   "overclockers": [
     {
       "handle": "TAM",
@@ -20,12 +21,44 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "u-san.net BBS",
+      "url": "http://u-san.net/c-board/c-board.cgi?cmd=one;no=473;id=",
+      "archived_url": "https://web.archive.org/web/20051025092051/http://u-san.net/c-board/c-board.cgi?cmd=one;no=473;id="
+    },
+    {
+      "label": "ZWAME forum",
+      "url": "https://forum.zwame.pt/threads/benching-7ghzs-team-japan.68009/",
+      "archived_url": null
+    },
+    {
+      "label": "XtremeSystems",
+      "url": "http://xtremesystems.org/forums/showthread.php?t=70225",
+      "archived_url": "https://web.archive.org/web/20060107073136/http://xtremesystems.org/forums/showthread.php?t=70225"
+    },
+    {
+      "label": "NextHardware forum",
+      "url": "https://www.nexthardware.com/forum/overclocking-e-cpu/40151-p4-670%406925-2mhz-spi-19-3-tam.html",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "670-6925_19s343.gif",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "670-ln2.jpg",
+      "type": "photo",
+      "caption": null
+    }
+  ],
   "tags": [
     "Intel"
   ],
-  "notes": null,
+  "notes": "Super PI 1M 19.343s run, posted by TAM on the u-san.net BBS on 2005-07-29 04:27 (JST). The XtremeSystems opening post was later edited to show Memesama's 7285.1 MHz result.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
