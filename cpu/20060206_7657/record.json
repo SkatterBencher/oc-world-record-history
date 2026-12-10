@@ -11,6 +11,7 @@
     "memory": null,
     "cooling": "Liquid Nitrogen"
   },
+  "hero": "7657.gif",
   "overclockers": [
     {
       "handle": "Duck",
@@ -20,8 +21,20 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "Blog",
+      "url": "http://tokyo.cool.ne.jp/yasukazusimo/7657.gif",
+      "archived_url": "https://web.archive.org/web/20060828071343/http://tokyo.cool.ne.jp:80/yasukazusimo/7657.gif"
+    }
+  ],
+  "assets": [
+    {
+      "file": "7657.gif",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "Intel"
   ],

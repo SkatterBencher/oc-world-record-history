@@ -11,6 +11,7 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "6315_cpuz.jpg",
   "overclockers": [
     {
       "handle": "FUGGER",
@@ -20,8 +21,20 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "VR-Zone OCDB",
+      "url": "http://www.vr-zone.com/ocdb/intel_screenshots/270i.pjpeg",
+      "archived_url": "https://web.archive.org/web/20041214185428/http://www.vr-zone.com:80/ocdb/intel_screenshots/270i.pjpeg"
+    }
+  ],
+  "assets": [
+    {
+      "file": "6315_cpuz.jpg",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "Intel"
   ],

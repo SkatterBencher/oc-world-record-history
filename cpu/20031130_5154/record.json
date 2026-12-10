@@ -1,0 +1,39 @@
+{
+  "uid": "20031130_5154",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "2003-11-30",
+  "achieved_at_approximate": false,
+  "value_mhz": 5154.54,
+  "hardware": {
+    "primary": "Intel Pentium 4 XE 3.20G",
+    "motherboard": "ASUS P4C800 (BIOS 1007)",
+    "memory": "Kingston KHX3500 256MB x2 (CL2)",
+    "cooling": "Liquid Nitrogen"
+  },
+  "hero": null,
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Memesama",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "ModLabs",
+      "url": "https://www.modlabs.net/news/novyj-rekord-razgona-p4ee-ln2-5154-mhz",
+      "archived_url": "https://web.archive.org/web/20250916200026/https://www.modlabs.net/news/novyj-rekord-razgona-p4ee-ln2-5154-mhz"
+    }
+  ],
+  "assets": [],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "ModLabs embeds the record screenshot from Memesama's site: http://members.jcom.home.ne.jp/3233730401/WS000120.JPG (look for an archived copy)",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

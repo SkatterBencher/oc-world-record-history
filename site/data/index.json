@@ -4793,7 +4793,9 @@
         "caption": null
       }
     ],
-    "tags": [],
+    "tags": [
+      "Intel"
+    ],
     "notes": null,
     "verified": true,
     "submitted_by": "skatterbencher",
@@ -7093,18 +7095,20 @@
     ]
   },
   {
-    "uid": "20031202_5154",
+    "uid": "20031130_5154",
     "category": "cpu",
     "subcategory": [],
-    "achieved_at": "2003-12-02",
+    "achieved_at": "2003-11-30",
     "achieved_at_approximate": false,
     "value_mhz": 5154.54,
     "hardware": {
       "primary": "Intel Pentium 4 XE 3.20G",
-      "motherboard": null,
-      "memory": null,
+      "motherboard": "ASUS P4C800 (BIOS 1007)",
+      "memory": "Kingston KHX3500 256MB x2 (CL2)",
       "cooling": "Liquid Nitrogen"
     },
+    "hero": null,
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Memesama",
@@ -7114,15 +7118,21 @@
         "profile_url": null
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "ModLabs",
+        "url": "https://www.modlabs.net/news/novyj-rekord-razgona-p4ee-ln2-5154-mhz",
+        "archived_url": "https://web.archive.org/web/20250916200026/https://www.modlabs.net/news/novyj-rekord-razgona-p4ee-ln2-5154-mhz"
+      }
+    ],
     "assets": [],
     "tags": [
       "Intel"
     ],
-    "notes": null,
+    "notes": "ModLabs embeds the record screenshot from Memesama's site: http://members.jcom.home.ne.jp/3233730401/WS000120.JPG (look for an archived copy)",
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/cpu/20031202_5154/",
+    "_asset_base": "/assets/cpu/20031130_5154/",
     "_genuine_overall": true,
     "_genuine_in": []
   },
@@ -8812,6 +8822,7 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6315_cpuz.jpg",
     "overclockers": [
       {
         "handle": "FUGGER",
@@ -8821,8 +8832,20 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "VR-Zone OCDB",
+        "url": "http://www.vr-zone.com/ocdb/intel_screenshots/270i.pjpeg",
+        "archived_url": "https://web.archive.org/web/20041214185428/http://www.vr-zone.com:80/ocdb/intel_screenshots/270i.pjpeg"
+      }
+    ],
+    "assets": [
+      {
+        "file": "6315_cpuz.jpg",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],
@@ -8951,13 +8974,14 @@
     "subcategory": [],
     "achieved_at": "2005-01-18",
     "achieved_at_approximate": false,
-    "value_mhz": 6495.2,
+    "value_mhz": 6495.11,
     "hardware": {
       "primary": "Intel Pentium 4 570J",
       "motherboard": null,
       "memory": null,
       "cooling": "Liquid Nitrogen"
     },
+    "hero": "6495.jpg",
     "overclockers": [
       {
         "handle": "Futto-kun",
@@ -8967,8 +8991,20 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "Blog",
+        "url": "http://www.geocities.co.jp/SiliconValley-Bay/5603/hi-clock.html",
+        "archived_url": "https://web.archive.org/web/20050130034240/http://www.geocities.co.jp/SiliconValley-Bay/5603/hi-clock.html"
+      }
+    ],
+    "assets": [
+      {
+        "file": "6495.jpg",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],
@@ -9164,10 +9200,11 @@
     "value_mhz": 6925.2,
     "hardware": {
       "primary": "Intel Pentium 4 670",
-      "motherboard": null,
-      "memory": null,
+      "motherboard": "ASUS P5WD2 Premium",
+      "memory": "CFD PC2-4300 512MB x2 (Micron D9CHM)",
       "cooling": "Liquid Nitrogen"
     },
+    "hero": "670-6925_19s343.gif",
     "overclockers": [
       {
         "handle": "TAM",
@@ -9177,12 +9214,44 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "u-san.net BBS",
+        "url": "http://u-san.net/c-board/c-board.cgi?cmd=one;no=473;id=",
+        "archived_url": "https://web.archive.org/web/20051025092051/http://u-san.net/c-board/c-board.cgi?cmd=one;no=473;id="
+      },
+      {
+        "label": "ZWAME forum",
+        "url": "https://forum.zwame.pt/threads/benching-7ghzs-team-japan.68009/",
+        "archived_url": null
+      },
+      {
+        "label": "XtremeSystems",
+        "url": "http://xtremesystems.org/forums/showthread.php?t=70225",
+        "archived_url": "https://web.archive.org/web/20060107073136/http://xtremesystems.org/forums/showthread.php?t=70225"
+      },
+      {
+        "label": "NextHardware forum",
+        "url": "https://www.nexthardware.com/forum/overclocking-e-cpu/40151-p4-670%406925-2mhz-spi-19-3-tam.html",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "670-6925_19s343.gif",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "670-ln2.jpg",
+        "type": "photo",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],
-    "notes": null,
+    "notes": "Super PI 1M 19.343s run, posted by TAM on the u-san.net BBS on 2005-07-29 04:27 (JST). The XtremeSystems opening post was later edited to show Memesama's 7285.1 MHz result.",
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/cpu/20050729_6925/",
@@ -9300,10 +9369,10 @@
     "_genuine_in": []
   },
   {
-    "uid": "20050916_7418",
+    "uid": "20050911_7418",
     "category": "cpu",
     "subcategory": [],
-    "achieved_at": "2005-09-16",
+    "achieved_at": "2005-09-11",
     "achieved_at_approximate": false,
     "value_mhz": 7418.4,
     "hardware": {
@@ -9312,6 +9381,7 @@
       "memory": null,
       "cooling": "Liquid Nitrogen"
     },
+    "hero": "7418_cpuz.jpg",
     "overclockers": [
       {
         "handle": "Memesama",
@@ -9321,15 +9391,27 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "Blog",
+        "url": "http://blue.ap.teacup.com/memesama3939/timg/middle_1126436272.jpg",
+        "archived_url": "https://web.archive.org/web/20060408044010/http://blue.ap.teacup.com/memesama3939/timg/middle_1126436272.jpg"
+      }
+    ],
+    "assets": [
+      {
+        "file": "7418_cpuz.jpg",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],
-    "notes": null,
+    "notes": "Screenshot from Memesama's blog; its file name dates the upload to 2005-09-11 19:57 JST. The blog post itself is not archived.",
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/cpu/20050916_7418/",
+    "_asset_base": "/assets/cpu/20050911_7418/",
     "_genuine_overall": true,
     "_genuine_in": []
   },
@@ -9491,6 +9573,64 @@
     "_genuine_in": []
   },
   {
+    "uid": "20051206_7532",
+    "category": "cpu",
+    "subcategory": [],
+    "achieved_at": "2005-12-06",
+    "achieved_at_approximate": false,
+    "value_mhz": 7532.8,
+    "hardware": {
+      "primary": "Intel Pentium 4 670",
+      "motherboard": "ASUS P5WD2 Premium",
+      "memory": "Corsair PC2-5400UL 512MB x2",
+      "cooling": "Liquid Nitrogen"
+    },
+    "hero": "7532_cpuz.jpg",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "Duck",
+        "real_name": null,
+        "aliases": [],
+        "country": "JP",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "XtremeSystems",
+        "url": "http://www.xtremesystems.org/forums/showthread.php?82284-New-WR-P4-670-7-533G",
+        "archived_url": "https://web.archive.org/web/20080110035435/http://www.xtremesystems.org:80/forums/showthread.php?t=82284"
+      },
+      {
+        "label": "Benchmark.rs forum",
+        "url": "https://forum.benchmark.rs/threads/new-wr-pentium-4-670-7-533ghz.90027/",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "7532_cpuz.jpg",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "7532_mirror_ihs.jpg",
+        "type": "photo",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "Intel"
+    ],
+    "notes": "Pictures are the public thumbnails of the Benchmark.rs attachments; the full-size files need a forum login. XtremeSystems thread by fredyama opened 2005-12-06; CPU lapped (\"balded\") IHS by Cal930.",
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/cpu/20051206_7532/",
+    "_genuine_overall": true,
+    "_genuine_in": []
+  },
+  {
     "uid": "20051213_7608",
     "category": "cpu",
     "subcategory": [],
@@ -9521,48 +9661,6 @@
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/cpu/20051213_7608/",
-    "_genuine_overall": true,
-    "_genuine_in": []
-  },
-  {
-    "uid": "20051213_7532",
-    "category": "cpu",
-    "subcategory": [],
-    "achieved_at": "2005-12-13",
-    "achieved_at_approximate": false,
-    "value_mhz": 7532.8,
-    "hardware": {
-      "primary": "Intel Pentium 4 670",
-      "motherboard": null,
-      "memory": null,
-      "cooling": "Liquid Nitrogen"
-    },
-    "hero": null,
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "Duck",
-        "real_name": null,
-        "aliases": [],
-        "country": "JP",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "XtremeSystems",
-        "url": "http://www.xtremesystems.org/forums/showthread.php?82284-New-WR-P4-670-7-533G",
-        "archived_url": null
-      }
-    ],
-    "assets": [],
-    "tags": [
-      "Intel"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/cpu/20051213_7532/",
     "_genuine_overall": true,
     "_genuine_in": []
   },
@@ -9693,6 +9791,7 @@
       "memory": null,
       "cooling": "Liquid Nitrogen"
     },
+    "hero": "7657.gif",
     "overclockers": [
       {
         "handle": "Duck",
@@ -9702,8 +9801,20 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "Blog",
+        "url": "http://tokyo.cool.ne.jp/yasukazusimo/7657.gif",
+        "archived_url": "https://web.archive.org/web/20060828071343/http://tokyo.cool.ne.jp:80/yasukazusimo/7657.gif"
+      }
+    ],
+    "assets": [
+      {
+        "file": "7657.gif",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],

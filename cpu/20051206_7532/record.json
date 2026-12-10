@@ -1,0 +1,55 @@
+{
+  "uid": "20051206_7532",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "2005-12-06",
+  "achieved_at_approximate": false,
+  "value_mhz": 7532.8,
+  "hardware": {
+    "primary": "Intel Pentium 4 670",
+    "motherboard": "ASUS P5WD2 Premium",
+    "memory": "Corsair PC2-5400UL 512MB x2",
+    "cooling": "Liquid Nitrogen"
+  },
+  "hero": "7532_cpuz.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Duck",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "XtremeSystems",
+      "url": "http://www.xtremesystems.org/forums/showthread.php?82284-New-WR-P4-670-7-533G",
+      "archived_url": "https://web.archive.org/web/20080110035435/http://www.xtremesystems.org:80/forums/showthread.php?t=82284"
+    },
+    {
+      "label": "Benchmark.rs forum",
+      "url": "https://forum.benchmark.rs/threads/new-wr-pentium-4-670-7-533ghz.90027/",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "7532_cpuz.jpg",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "7532_mirror_ihs.jpg",
+      "type": "photo",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Pictures are the public thumbnails of the Benchmark.rs attachments; the full-size files need a forum login. XtremeSystems thread by fredyama opened 2005-12-06; CPU lapped (\"balded\") IHS by Cal930.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
