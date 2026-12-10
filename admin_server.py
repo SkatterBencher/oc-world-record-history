@@ -17,6 +17,8 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 import io
 
+import admin_sources
+
 ROOT = Path(__file__).parent.resolve()
 CATEGORIES = ["cpu", "gpu", "memory"]
 PORT = 7373
@@ -241,6 +243,16 @@ class AdminHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def send_private_json(self, data, status=200):
+        """Like send_json, but not readable by other websites."""
+        body = json.dumps(data, ensure_ascii=False).encode()
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", len(body))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
     def send_html(self, html):
         body = html.encode()
         self.send_response(200)
@@ -342,6 +354,20 @@ class AdminHandler(BaseHTTPRequestHandler):
                 key=lambda x: (-len(x["records"]), x["handle"].lower())
             )
             self.send_json(oc_list)
+            return
+
+        if path in ("/sources", "/sources/"):
+            self.send_html(admin_sources.SOURCES_HTML)
+            return
+
+        if path == "/api/sources":
+            if not admin_sources.request_allowed(self.headers):
+                self.send_private_json({"error": "not allowed"}, 403)
+                return
+            try:
+                self.send_private_json(admin_sources.list_sources())
+            except (OSError, ValueError) as e:
+                self.send_private_json({"error": f"{type(e).__name__}: {e}"}, 500)
             return
 
         self.send_response(404)
@@ -571,6 +597,20 @@ class AdminHandler(BaseHTTPRequestHandler):
             self.send_json({"ok": True, "updated_records": count})
             return
 
+        # Save private ratings and notes about a source
+        if path == "/api/sources":
+            body = self.rfile.read(length)
+            if not admin_sources.request_allowed(self.headers, writing=True):
+                self.send_private_json({"error": "not allowed"}, 403)
+                return
+            try:
+                admin_sources.update_source(json.loads(body))
+            except ValueError as e:
+                self.send_private_json({"error": str(e)}, 400)
+                return
+            self.send_private_json({"ok": True})
+            return
+
         # Rebuild index
         if path == "/api/rebuild":
             rebuild_index()
@@ -793,6 +833,7 @@ body { background: var(--bg); color: var(--text); font-family: var(--sans);
   </div>
   <div style="padding:8px 16px;border-bottom:1px solid var(--border);display:flex;gap:4px;">
     <a class="btn" href="/overclockers" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Overclockers</a>
+    <a class="btn" href="/sources" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Sources</a>
     <a class="btn" href="/bulk" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Bulk Edit</a>
   </div>
   <div class="cat-tabs">
