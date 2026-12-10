@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "63862.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Seby",
@@ -27,9 +29,35 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/1z6hfi",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5821423",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "63862_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "63862_hwbot.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "63862.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "63862_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

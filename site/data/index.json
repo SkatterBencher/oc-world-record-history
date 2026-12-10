@@ -27005,6 +27005,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6348.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Splave",
@@ -27019,9 +27021,30 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/1s6wa7",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5729741",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6348.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6348_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6348_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27194,6 +27217,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": null,
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Splave",
@@ -27208,9 +27233,30 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/yp26lh",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5776650",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6367.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6367_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6367_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27372,6 +27418,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "63862.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Seby",
@@ -27386,9 +27434,35 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/1z6hfi",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5821423",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "63862_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "63862_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "63862.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "63862_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27416,6 +27490,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6402.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Saltycroissant",
@@ -27430,9 +27506,45 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/6cuwgd",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5831716",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6402.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6402_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6402_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6402_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6402_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6402_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27460,6 +27572,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6386.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Bl4ckdot",
@@ -27474,9 +27588,30 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/fl4te2",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5831395",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6386.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6386_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6386_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27504,6 +27639,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": null,
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Bl4ckdot",
@@ -27518,9 +27655,40 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/c73pxk",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5832543",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6411.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6411_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6411_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6411_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6411_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27607,6 +27775,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6416.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Saltycroissant",
@@ -27621,9 +27791,45 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/5jqbgg",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5840151",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6416.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6416_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6416_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6416_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6416_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6416_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27651,6 +27857,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": null,
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Saltycroissant",
@@ -27660,8 +27868,50 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/dlh7hc",
+        "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5844231",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "6421.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6421_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6421_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6421_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6421_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6421_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27689,6 +27939,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6436.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Bl4ckdot",
@@ -27703,9 +27955,35 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/twnu67",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5864168",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6436.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6436_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6436_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6463_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27733,6 +28011,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6443.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Saltycroissant",
@@ -27747,9 +28027,40 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/y8q947",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5874035",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6443.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6443_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6443_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6443_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6443_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27850,6 +28161,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "6460.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Saltycroissant",
@@ -27864,9 +28177,35 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/wiven5",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5899249",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "3424895.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6460.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6460_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6469_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],
@@ -27894,7 +28233,7 @@
       "memory": null,
       "cooling": "Liquid Nitrogen"
     },
-    "hero": null,
+    "hero": "6504.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -27910,9 +28249,30 @@
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/xbssv2",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5909834",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "6504.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6504_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6504_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR5"
     ],

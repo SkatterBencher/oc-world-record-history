@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "6443.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Saltycroissant",
@@ -27,9 +29,40 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/y8q947",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5874035",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "6443.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6443_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6443_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6443_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6443_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],
