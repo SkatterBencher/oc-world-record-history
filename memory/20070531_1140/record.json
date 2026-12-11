@@ -28,10 +28,16 @@
     {
       "label": "CPU-Z HOF",
       "url": "http://valid.x86-secret.com:80/records.php",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20081206164127/http://valid.canardpc.com:80/records.php"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1140_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

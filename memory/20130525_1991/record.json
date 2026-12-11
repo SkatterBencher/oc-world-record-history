@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1991.1,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "A-Data Technology 4096MB (10700)",
+    "motherboard": "Gigabyte Z87X-OC-CF",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1991.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=2813107",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20260302210821/https://valid.x86.fr/show_oc.php?id=2813107"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1991.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1991_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

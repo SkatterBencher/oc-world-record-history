@@ -1,0 +1,57 @@
+{
+  "uid": "20160523_2451",
+  "category": "memory",
+  "subcategory": [
+    "ddr4"
+  ],
+  "achieved_at": "2016-05-23",
+  "achieved_at_approximate": false,
+  "value_mhz": 2451.8,
+  "hardware": {
+    "primary": "G.SKILL F4-3866C18-4GTZ",
+    "motherboard": "MSI Z170I Gaming Pro AC",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "2451.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Toppc",
+      "real_name": null,
+      "aliases": [],
+      "country": "TW",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86.fr/f5z3p0",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/3221929",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "2451.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2451_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR4"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

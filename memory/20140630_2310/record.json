@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 2310.1,
   "hardware": {
-    "primary": "HyperX",
-    "motherboard": null,
+    "primary": "Kingston - 4096 MB (12800)",
+    "motherboard": "Gigabyte Z97X-SOC Force",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2310.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,7 +28,7 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.canardpc.com/0xb82t",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20140707222636/http://valid.canardpc.com:80/0xb82t"
     },
     {
       "label": "HWBOT",
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2310.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2310_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

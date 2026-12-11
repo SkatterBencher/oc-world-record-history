@@ -9,11 +9,11 @@
   "value_mhz": 2141.6,
   "hardware": {
     "primary": "G.SKILL",
-    "motherboard": null,
+    "motherboard": "Asus MAXIMUS VI IMPACT",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2141.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,7 +28,7 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.canardpc.com/show_oc.php?id=2827484",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20130706095046/http://valid.canardpc.com:80/show_oc.php?id=2827484"
     },
     {
       "label": "HWBOT",
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2141.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2141_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

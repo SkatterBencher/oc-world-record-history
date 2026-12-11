@@ -220,8 +220,8 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20090905_1594/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20090907_1625/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20090925_1660/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20090929_1729/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20090929_1685/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20091002_1729/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20091128_1380/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20091205_1250/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20091219_1400/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -267,25 +267,23 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20111122_1733/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20111203_1800/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20111229_1700/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120228_1868/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20120227_1868/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20120322_1900/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20120406_1958/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120415_417/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120529_1918/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120612_1919/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20120511_1918/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20120527_1922/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20120620_2002/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120625_1921/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120715_125/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120715_112/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120819_1922/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120819_440/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120824_441/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20120831_1937/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20120829_1937/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20120831_133/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20121011_2040/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20121012_2077/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20121015_228/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20121112_1950/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20121110_1950/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/cpu/20121119_8794/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130525_1991/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130528_2009/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -297,8 +295,8 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20130605_2115/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130608_2140/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130608_230/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20130609_2142/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130609_2141/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20130610_2142/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130611_2144/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130612_2145/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20130617_2172/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -332,16 +330,15 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20150602_2201/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150603_2210/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150610_2215/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20150804_2419/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150804_2302/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20150805_2397/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20150811_2419/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20150818_2450/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20150814_2450/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150904_235/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150905_238/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20150921_241/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20151014_242/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20151025_243/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20160524_2451/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20160523_2451/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20160525_2501/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20160603_2515/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20160604_2594/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -365,31 +362,30 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20170603_2734/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20170603_2731/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20170606_2750/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20171005_2764/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20180530_2771/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20180530_2770/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20170920_2764/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20180530_2765/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20181019_2782/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20180605_2771/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20180605_2770/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20181012_2782/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20190108_2791/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190114_2804/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190513_2817/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190516_2863/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190519_2868/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190527_2879/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190109_2804/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190510_2817/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190513_2863/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190518_2868/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190521_2879/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190528_2943/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20190528_2901/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190529_2943/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190717_910/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190806_2950/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20190910_3008/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20191024_3018/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190701_910/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190731_2950/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20190909_3008/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20191024_3012/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20191025_3027/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20191025_3018/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20200514_3332/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20200520_245/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20200731_2500/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20200817_3333/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20201230_2800/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20210125_4444/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20210206_3453/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20210329_3536/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20210330_3578/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -399,6 +395,11 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20210522_250/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20210629_257/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/gpu/20210727_2900/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20211001_4004/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20211008_4058/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20211028_4124/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20211029_4335/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20211103_4352/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20211129_140/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20211130_150/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20220112_4779/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -449,7 +450,7 @@
   <url><loc>https://museum.skatterbencher.com/r/memory/20241113_6175/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20241113_6131/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20241115_6263/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://museum.skatterbencher.com/r/memory/20241125_6305/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://museum.skatterbencher.com/r/memory/20241124_6305/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20241127_6317/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20241203_6333/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://museum.skatterbencher.com/r/memory/20241205_6348/</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>

@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 2140.9,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "G.Skill 4096MB (10700)",
+    "motherboard": "Asus MAXIMUS VI IMPACT",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2140.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=2826166",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20220819193910/https://valid.x86.fr/show_oc.php?id=2826166"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2140.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2140_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

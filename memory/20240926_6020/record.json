@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6020.6,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-8800J4255H24G",
+    "motherboard": "Asus ROG MAXIMUS Z890 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "6020.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "CENS",
@@ -22,8 +24,30 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/wal1a8",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5673092",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "6020.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6020_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

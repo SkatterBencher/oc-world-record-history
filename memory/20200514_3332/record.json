@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "3332.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -27,11 +27,32 @@
   "sources": [
     {
       "label": "HWBOT",
-      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4445982",
+      "url": "https://hwbot.org/submission/4445982_bianbao_memory_frequency_ddr4_sdram_3332.7_mhz",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/petc7t",
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "3332.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3332_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "3332_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

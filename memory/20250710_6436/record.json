@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6436.1,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-8000J3848F24G",
+    "motherboard": "Asus ROG MAXIMUS Z890 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "6436.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Bl4ckdot",
@@ -27,9 +29,35 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/twnu67",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5864168",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "6436.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6436_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6436_hwbot.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6463_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

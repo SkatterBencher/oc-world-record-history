@@ -1,0 +1,57 @@
+{
+  "uid": "20191025_3018",
+  "category": "memory",
+  "subcategory": [
+    "ddr4"
+  ],
+  "achieved_at": "2019-10-25",
+  "achieved_at_approximate": false,
+  "value_mhz": 3018,
+  "hardware": {
+    "primary": "Crucial BLE8G4D40BEEK.M8FE1",
+    "motherboard": "ASUS ROG Crosshair VIII Impact",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "3018.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "OGS",
+      "real_name": null,
+      "aliases": [],
+      "country": "GR",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/2q0hqv",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4266411",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "3018.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3018_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR4"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

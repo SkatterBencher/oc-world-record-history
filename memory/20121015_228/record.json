@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "228.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Christian Ney",
@@ -26,7 +28,7 @@
     {
       "label": "CPU-Z Validation",
       "url": "https://valid.x86.fr/show_oc.php?id=2545144",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20121221202053/http://valid.canardpc.com:80/show_oc.php?id=2545144"
     },
     {
       "label": "HWBOT",
@@ -34,13 +36,27 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "228.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "228_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "228_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

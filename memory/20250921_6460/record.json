@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6460.1,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Corsair CMK48GX5M2B7200C36",
+    "motherboard": "Gigabyte Z890 AORUS TACHYON ICE",
     "memory": null,
     "cooling": null
   },
+  "hero": "6460.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Saltycroissant",
@@ -27,9 +29,35 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/wiven5",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5899249",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "3424895.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6460.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6460_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6469_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

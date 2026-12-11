@@ -1,0 +1,57 @@
+{
+  "uid": "20150804_2419",
+  "category": "memory",
+  "subcategory": [
+    "ddr4"
+  ],
+  "achieved_at": "2015-08-04",
+  "achieved_at_approximate": false,
+  "value_mhz": 2419,
+  "hardware": {
+    "primary": "G.SKILL",
+    "motherboard": "GIGABYTE Z170X-SOC Force",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "2419.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "HiCookie",
+      "real_name": null,
+      "aliases": [],
+      "country": "TW",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.canardpc.com/dy914f",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2944838",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "2419.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2419_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR4"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 3578.2,
   "hardware": {
-    "primary": "Kingston",
+    "primary": "Kingston KHX4600C19D4/8GX",
     "motherboard": "MSI MEG Z590I UNIFY",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "3578.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -38,7 +38,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "3578.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3578_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

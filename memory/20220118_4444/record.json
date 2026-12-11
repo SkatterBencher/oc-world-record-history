@@ -1,0 +1,57 @@
+{
+  "uid": "20220118_4444",
+  "category": "memory",
+  "subcategory": [
+    "ddr5"
+  ],
+  "achieved_at": "2022-01-18",
+  "achieved_at_approximate": false,
+  "value_mhz": 4444,
+  "hardware": {
+    "primary": "G.SKILL F5-6000U4040E16G",
+    "motherboard": "ASUS ROG Maximus Z690 APEX",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "4444.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "lupin_no_musume",
+      "real_name": null,
+      "aliases": [],
+      "country": "HK",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/qgvylc",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4913376",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "4444.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "4444_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR5"
+  ],
+  "notes": null,
+  "verified": false,
+  "submitted_by": "skatterbencher"
+}

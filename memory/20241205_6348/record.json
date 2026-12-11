@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6348.9,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-9600J4658H24G",
+    "motherboard": "ASRock Z890 Taichi OCF",
     "memory": null,
     "cooling": null
   },
+  "hero": "6348.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Splave",
@@ -27,9 +29,30 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/1s6wa7",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5729741",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "6348.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6348_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6348_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

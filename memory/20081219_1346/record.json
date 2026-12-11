@@ -9,11 +9,11 @@
   "value_mhz": 1346.2,
   "hardware": {
     "primary": "Samsung",
-    "motherboard": null,
+    "motherboard": "Asus Rampage II Extreme",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1346.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.canardpc.com:80/show_oc.php?id=465923",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20081231123245/http://valid.canardpc.com:80/show_oc.php?id=465923"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1346.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1346_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

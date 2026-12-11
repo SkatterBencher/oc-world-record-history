@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6421.5,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Corsair CMK48GX5M2B7200C36",
+    "motherboard": "ASRock Z890 Taichi OCF",
     "memory": null,
     "cooling": null
   },
+  "hero": "6421.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Saltycroissant",
@@ -22,8 +24,50 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/dlh7hc",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5844231",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "6421.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6421_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6421_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6421_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6421_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6421_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

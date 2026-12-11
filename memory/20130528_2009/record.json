@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 2009.3,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "Team Group Inc. 4096MB (10700)",
+    "motherboard": "ASRock Z87M OC Formula",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2009.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "valid.canardpc.com/show_oc.php?id=2816062",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20130607221953/http://valid.canardpc.com:80/show_oc.php?id=2816062"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2009.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2009_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

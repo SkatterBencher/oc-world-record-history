@@ -1,0 +1,52 @@
+{
+  "uid": "20050623_594",
+  "category": "memory",
+  "subcategory": [
+    "ddr2"
+  ],
+  "achieved_at": "2005-06-23",
+  "achieved_at_approximate": false,
+  "value_mhz": 594.9,
+  "hardware": {
+    "primary": "Corsair",
+    "motherboard": "ASUS P5WD2-Premium",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "594.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Shamino",
+      "real_name": "Peter Tan",
+      "aliases": [],
+      "country": "SG",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86-secret.com/show_oc.php?id=24442",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "594.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "594_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR2"
+  ],
+  "notes": null,
+  "verified": false,
+  "submitted_by": "skatterbencher"
+}

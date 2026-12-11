@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "560.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.x86-secret.com/show_oc.php?id=16918",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20150225210333/http://valid.canardpc.com/show_oc.php?id=16918"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "560.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "560_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],

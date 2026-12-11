@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": "Liquid Nitrogen"
   },
-  "hero": null,
+  "hero": "6504.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,30 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/xbssv2",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5909834",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "6504.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6504_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6504_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

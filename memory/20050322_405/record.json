@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 405.7,
   "hardware": {
-    "primary": null,
+    "primary": "256MB (PC4800)",
     "motherboard": null,
     "memory": null,
     "cooling": null
   },
+  "hero": "405.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Tanuki",
@@ -29,13 +31,22 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "405.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "405_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

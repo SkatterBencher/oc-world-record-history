@@ -1,0 +1,62 @@
+{
+  "uid": "20120511_1918",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2012-05-11",
+  "achieved_at_approximate": false,
+  "value_mhz": 1918.4,
+  "hardware": {
+    "primary": "G.SKILL",
+    "motherboard": "Asus Crosshair V Formula",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1918.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "TK-OC",
+      "real_name": null,
+      "aliases": [],
+      "country": "TW",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.canardpc.com/show_oc.php?id=2364839",
+      "archived_url": "https://web.archive.org/web/20120602194528/http://valid.canardpc.com:80/show_oc.php?id=2364839"
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2287562",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1918.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1918_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1918_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

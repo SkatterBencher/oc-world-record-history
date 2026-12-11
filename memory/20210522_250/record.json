@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "250.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "DDC",
@@ -34,13 +36,22 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "250.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

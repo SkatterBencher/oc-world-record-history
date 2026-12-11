@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "4004.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -31,7 +31,23 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "4004.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "4004_twitter.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "FAnj0YfVcAcK8tV.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

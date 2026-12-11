@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 406.4,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "512MB (4800)",
+    "motherboard": "DFI LP NF4 Series",
     "memory": null,
     "cooling": null
   },
+  "hero": "406.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "TaPaKaH",
@@ -26,16 +28,25 @@
     {
       "label": "CPU-Z Validation",
       "url": "https://valid.x86.fr/show_oc.php?id=1378852",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20140618055325/http://valid.canardpc.com:80/show_oc.php?id=1378852"
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "406.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "406_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }
