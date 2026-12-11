@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5300.3,
   "hardware": {
-    "primary": "Intel",
-    "motherboard": null,
+    "primary": "Intel MIO-Sam-THU-OCAALHA",
+    "motherboard": "Asus ROG MAXIMUS Z690 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "5300.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "lupin_no_musume",
@@ -27,9 +29,25 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/cnplsu",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5039512",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5300.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5300_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

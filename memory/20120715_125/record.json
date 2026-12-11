@@ -34,7 +34,13 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "125_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "hero": null,
   "tags": [
     "EDO"

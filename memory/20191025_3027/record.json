@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "3027.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -27,11 +27,32 @@
   "sources": [
     {
       "label": "HWBOT",
-      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4266458",
+      "url": "https://hwbot.org/submission/4266458_ogs_memory_frequency_ddr4_sdram_3027.2_mhz/",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/9200jg",
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "3027.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3027_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "3027_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

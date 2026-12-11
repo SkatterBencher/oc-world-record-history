@@ -8,8 +8,8 @@
   "achieved_at_approximate": false,
   "value_mhz": 6386.8,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-8000J3848F24G",
+    "motherboard": "Asus ROG MAXIMUS Z890 APEX",
     "memory": null,
     "cooling": null
   },

@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2182.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2182.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2182_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

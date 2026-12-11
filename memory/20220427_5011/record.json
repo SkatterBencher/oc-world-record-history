@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5011,
   "hardware": {
-    "primary": "GIGABYTE",
-    "motherboard": null,
+    "primary": "GIGABYTE ARS32G70D5C32",
+    "motherboard": "Gigabyte Z690 AORUS TACHYON",
     "memory": null,
     "cooling": null
   },
+  "hero": "5011.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "HiCookie",
@@ -29,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5011.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5011_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

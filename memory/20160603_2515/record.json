@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 2515.9,
   "hardware": {
-    "primary": "Zadak511",
+    "primary": "Zadak511 ZD4-SHK4133C18-08G",
     "motherboard": "ASRock Z170M OC Formula",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2515.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2515.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2515_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

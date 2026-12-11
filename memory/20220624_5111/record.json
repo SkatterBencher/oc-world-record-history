@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5111.7,
   "hardware": {
-    "primary": "Intel",
-    "motherboard": null,
+    "primary": "Intel MIO-Sam-THU-hicookie",
+    "motherboard": "Gigabyte Z690 AORUS TACHYON",
     "memory": null,
     "cooling": null
   },
+  "hero": "5111.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "HiCookie",
@@ -27,9 +29,25 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/d3f22s",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5025084",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5111.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5111_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

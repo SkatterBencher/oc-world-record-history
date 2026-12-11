@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5613.6,
   "hardware": {
-    "primary": "G.Skill",
-    "motherboard": null,
+    "primary": "G.Skill F5-7800J3646H16G",
+    "motherboard": "Asus ROG MAXIMUS Z790 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "5613.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Seby",
@@ -29,9 +31,25 @@
       "label": "CPU-Z",
       "url": "http://valid.x86.fr/y2yap4",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5288705",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5613.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5613_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

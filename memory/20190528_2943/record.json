@@ -1,0 +1,57 @@
+{
+  "uid": "20190528_2943",
+  "category": "memory",
+  "subcategory": [
+    "ddr4"
+  ],
+  "achieved_at": "2019-05-28",
+  "achieved_at_approximate": false,
+  "value_mhz": 2943.2,
+  "hardware": {
+    "primary": "G.SKILL F4-3200C14-8GTRG",
+    "motherboard": "MSI MPG Z390I Gaming Edge AC",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "2943.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Toppc",
+      "real_name": null,
+      "aliases": [],
+      "country": "TW",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86.fr/27ll9p?fbclid=IwAR2SgfnD3TWB7fmmfje3aeoLSTALZ52mLzKqpd3spYzfYjPoR_9r32jOUFE",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4164916",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "2943.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2943_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR4"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

@@ -8,8 +8,8 @@
   "achieved_at_approximate": false,
   "value_mhz": 6402.7,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Corsair CMK48GX5M2B7200C36",
+    "motherboard": "ASRock Z890 Taichi OCF",
     "memory": null,
     "cooling": null
   },

@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "230.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Griff",
@@ -26,7 +28,7 @@
     {
       "label": "CPU-Z Validation",
       "url": "https://valid.x86.fr/show_oc.php?id=2826842",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20140904024926/http://valid.canardpc.com/show_oc.php?id=2826842"
     },
     {
       "label": "HWBOT",
@@ -34,13 +36,22 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "230.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "230_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

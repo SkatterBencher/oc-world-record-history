@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5050,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-6600J3440G16G",
+    "motherboard": "Asus ROG MAXIMUS Z690 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "5050.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "lupin_no_musume",
@@ -29,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5050.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5050_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

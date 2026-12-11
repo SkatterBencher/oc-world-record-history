@@ -24,13 +24,7 @@
       "profile_url": null
     }
   ],
-  "sources": [
-    {
-      "label": "CPU-Z",
-      "url": "https://valid.x86.fr/show_oc.php?id=2820483",
-      "archived_url": null
-    }
-  ],
+  "sources": [],
   "assets": [],
   "tags": [
     "DDR3"

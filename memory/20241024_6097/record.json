@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 6097.6,
   "hardware": {
-    "primary": "Kingston",
-    "motherboard": null,
+    "primary": "Kingston KF584C40-24",
+    "motherboard": "MSI MEG Z890 UNIFY-X (MS-7E20)",
     "memory": null,
     "cooling": null
   },
+  "hero": "6097.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Kovan Yang",
@@ -29,9 +31,30 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/6ypfhv",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5673057",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "6097.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "6097_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "6097_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

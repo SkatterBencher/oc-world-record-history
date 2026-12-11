@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5254.1,
   "hardware": {
-    "primary": "Intel",
-    "motherboard": null,
+    "primary": "Intel MIO-Sam-THU-OCAALHA",
+    "motherboard": "MSI MEG Z690 UNIFY-X (MS-7D28)",
     "memory": null,
     "cooling": null
   },
+  "hero": "5254.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Kovan Yang",
@@ -29,9 +31,25 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/2n0scd",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5033123",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5254.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5254_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

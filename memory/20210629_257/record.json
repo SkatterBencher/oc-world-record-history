@@ -9,10 +9,12 @@
   "value_mhz": 257.3,
   "hardware": {
     "primary": "Mushkin",
-    "motherboard": "CT-9BIA",
+    "motherboard": "Matsonic i845ITE8712",
     "memory": null,
     "cooling": null
   },
+  "hero": "257.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Terraraptor",
@@ -34,13 +36,22 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "257.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "257_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

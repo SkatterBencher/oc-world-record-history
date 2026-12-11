@@ -6,14 +6,14 @@
   ],
   "achieved_at": "2005-08-02",
   "achieved_at_approximate": false,
-  "value_mhz": 600,
+  "value_mhz": 600.8,
   "hardware": {
     "primary": "Corsair",
     "motherboard": "ASUS P5WD2-Premium",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "600.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -31,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "600.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "600_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],

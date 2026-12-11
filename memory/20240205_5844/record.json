@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 5844.3,
   "hardware": {
-    "primary": "Patriot",
-    "motherboard": null,
+    "primary": "Patriot 8200 C38 Series",
+    "motherboard": "Gigabyte B650E AORUS TACHYON",
     "memory": null,
     "cooling": null
   },
+  "hero": "5844.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Chew*",
@@ -29,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5844.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5844_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

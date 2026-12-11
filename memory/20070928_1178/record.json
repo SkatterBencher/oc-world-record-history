@@ -9,11 +9,11 @@
   "value_mhz": 1178.9,
   "hardware": {
     "primary": "Micron",
-    "motherboard": null,
+    "motherboard": "ASUSTeK Computer INC. P5E3 Deluxe",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1178.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.x86-secret.com:80/show_oc.php?id=247851",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20071011074142/http://valid.x86-secret.com:80/show_oc.php?id=247851"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1178.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1178_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

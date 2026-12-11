@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 6367.5,
   "hardware": {
-    "primary": "G.SKILL",
-    "motherboard": null,
+    "primary": "G.SKILL F5-9600J4658H24G",
+    "motherboard": "ASRock Z890 Taichi OCF",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "6367.png",
   "not_a_record": false,
   "overclockers": [
     {

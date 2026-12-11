@@ -9,10 +9,12 @@
   "value_mhz": 5275.9,
   "hardware": {
     "primary": "ASUSTeK x R.O.G",
-    "motherboard": null,
+    "motherboard": "Asus ROG MAXIMUS Z690 APEX",
     "memory": null,
     "cooling": null
   },
+  "hero": "5275.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "lupin_no_musume",
@@ -29,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5275.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "5275_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

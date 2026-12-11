@@ -9,11 +9,11 @@
   "value_mhz": 1800.1,
   "hardware": {
     "primary": "Kingston",
-    "motherboard": null,
+    "motherboard": "Asus Crosshair V Formula",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1800.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,7 +28,7 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.canardpc.com/show_oc.php?id=2129739",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20111206094324/http://valid.canardpc.com:80/show_oc.php?id=2129739"
     },
     {
       "label": "HWBOT",
@@ -36,7 +36,23 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1800.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1800_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1800_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

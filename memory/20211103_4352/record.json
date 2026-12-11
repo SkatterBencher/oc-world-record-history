@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 4352.3,
   "hardware": {
-    "primary": "G.SKILL",
+    "primary": "G.SKILL F5-6000U4040A16G",
     "motherboard": "ASUS ROG Maximus Z690 APEX",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "4352.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "4352.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "4352_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

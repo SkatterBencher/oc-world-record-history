@@ -9,11 +9,11 @@
   "value_mhz": 549.9,
   "hardware": {
     "primary": "Centon",
-    "motherboard": "ASUS P5WD2-Premium",
+    "motherboard": "ASUSTeK Computer INC. P5WD2-Premium",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "549.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.x86-secret.com/show_oc.php?id=16798",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20050526112157/http://valid.x86-secret.com:80/show_oc.php?id=16798"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "549.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "549_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],

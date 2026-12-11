@@ -8,8 +8,8 @@
   "achieved_at_approximate": false,
   "value_mhz": 6460.1,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Corsair CMK48GX5M2B7200C36",
+    "motherboard": "Gigabyte Z890 AORUS TACHYON ICE",
     "memory": null,
     "cooling": null
   },

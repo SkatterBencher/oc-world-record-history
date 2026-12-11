@@ -1,0 +1,62 @@
+{
+  "uid": "20121110_1950",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2012-11-10",
+  "achieved_at_approximate": false,
+  "value_mhz": 1950.3,
+  "hardware": {
+    "primary": "G.SKILL",
+    "motherboard": "Gigabyte GA-A75-UD4H",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1950.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Christian Ney",
+      "real_name": null,
+      "aliases": [],
+      "country": "CH",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.canardpc.com/show_oc.php?id=2577432",
+      "archived_url": "https://web.archive.org/web/20121115234334/http://valid.canardpc.com:80/show_oc.php?id=2577432"
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2328217",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1950.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1950_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1950_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

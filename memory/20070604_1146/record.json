@@ -9,11 +9,11 @@
   "value_mhz": 1146,
   "hardware": {
     "primary": "Micron",
-    "motherboard": null,
+    "motherboard": "Gigabyte Technology Co. Ltd. P35T-DQ6",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1146.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "http://valid.x86-secret.com:80/show_oc.php?id=204800",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20070703002327/http://valid.x86-secret.com:80/show_oc.php?id=204800"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1146.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1146_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

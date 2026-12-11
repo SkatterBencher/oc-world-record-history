@@ -29,7 +29,13 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "900_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "hero": null,
   "tags": [
     "DDR2"

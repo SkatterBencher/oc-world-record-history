@@ -1,0 +1,52 @@
+{
+  "uid": "20091002_1729",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2009-10-02",
+  "achieved_at_approximate": false,
+  "value_mhz": 1729.8,
+  "hardware": {
+    "primary": "G.Skill 1024MB (10700)",
+    "motherboard": "Gigabyte P55-UD6",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1729.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Blue Ant",
+      "real_name": null,
+      "aliases": [],
+      "country": null,
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=742549",
+      "archived_url": "https://web.archive.org/web/20091015134637/http://valid.canardpc.com:80/show_oc.php?id=742549"
+    }
+  ],
+  "assets": [
+    {
+      "file": "1729.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1729_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": null,
+  "verified": false,
+  "submitted_by": "skatterbencher"
+}

@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "4058_hero.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -31,7 +31,23 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "4058.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "4058_hero.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "4058_tpu.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

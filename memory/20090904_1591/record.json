@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1591.7,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "G.Skill 1024MB (10700)",
+    "motherboard": "Gigabyte P55-UD6",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1591.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=690284",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20091110021133/http://valid.canardpc.com:80/show_oc.php?id=690284"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1591.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1591_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

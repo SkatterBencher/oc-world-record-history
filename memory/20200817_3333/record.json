@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 3333.3,
   "hardware": {
-    "primary": "Crucial",
+    "primary": "Crucial BLM8G51C19U4B.M8FB1",
     "motherboard": "vASUS ROG Strix B550-I Gaming",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "3333.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "3333.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3333_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

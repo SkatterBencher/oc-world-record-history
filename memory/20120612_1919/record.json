@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1919.9,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "G.Skill 4096MB (12800)",
+    "motherboard": "Gigabyte GA-A75-UD4H",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1919.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=2403402",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20120616151252/http://valid.canardpc.com:80/show_oc.php?id=2403402"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1919.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1919_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

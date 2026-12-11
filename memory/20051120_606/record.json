@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 606.9,
   "hardware": {
-    "primary": null,
+    "primary": "512MB (PC8000)",
     "motherboard": "ASUS P5WD2-Premium",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "606.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -31,7 +31,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "606.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "606_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],

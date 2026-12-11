@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "5806.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "lupin_no_musume",
@@ -27,9 +29,25 @@
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/6bn40t",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5374286",
+      "archived_url": null
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/watch?v=VLf8-lV6Hew",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "5806.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR5"
   ],

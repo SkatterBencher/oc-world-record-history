@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1660.5,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
+    "primary": "G.Skill 1024MB (10700)",
+    "motherboard": "Gigabyte P55-UD6",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1660.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -28,10 +28,21 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=729087",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20220819194445/https://valid.x86.fr/show_oc.php?id=729087"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1660.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1660_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

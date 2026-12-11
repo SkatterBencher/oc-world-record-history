@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 2750,
   "hardware": {
-    "primary": "G.SKILL",
+    "primary": "G.SKILL F4-3200C14-8GVR",
     "motherboard": "MSI X299 Gaming Pro Carbon AC",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "2750.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,18 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "2750.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2750_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR4"
   ],

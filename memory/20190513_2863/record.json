@@ -1,0 +1,57 @@
+{
+  "uid": "20190513_2863",
+  "category": "memory",
+  "subcategory": [
+    "ddr4"
+  ],
+  "achieved_at": "2019-05-13",
+  "achieved_at_approximate": false,
+  "value_mhz": 2863,
+  "hardware": {
+    "primary": "Crucial BLE8G4D36BEEAK.M8FE1",
+    "motherboard": "ASUS ROG Maximus XI Apex",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "2863.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "OGS",
+      "real_name": null,
+      "aliases": [],
+      "country": "GR",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86.fr/cc42lc",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/4156022",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "2863.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2863_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR4"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
