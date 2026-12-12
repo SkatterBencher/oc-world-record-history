@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "229.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Griff",
@@ -30,17 +32,46 @@
     },
     {
       "label": "HWBOT",
-      "url": "https://hwbot.org/submission/2395458/",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2385224",
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "229.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_4.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

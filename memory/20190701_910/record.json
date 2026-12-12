@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "910.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -36,7 +36,33 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "910.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "910_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "910_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "910_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "910_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],

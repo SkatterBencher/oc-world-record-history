@@ -2272,6 +2272,8 @@
       "memory": null,
       "cooling": "Air"
     },
+    "hero": "187.gif",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Holicho",
@@ -2286,11 +2288,26 @@
         "label": "Holicho WCPUID",
         "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
         "archived_url": null
+      },
+      {
+        "label": "Holicho",
+        "url": "http://holicho.lib.net/wcpuid/18703.gif",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "18703_holicho.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "187.gif",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "187_holicho.png",
         "type": "other",
         "caption": null
       }
@@ -2504,6 +2521,8 @@
       "memory": "MT-7E 128MB",
       "cooling": null
     },
+    "hero": "214.gif",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Momigon",
@@ -2520,11 +2539,26 @@
         "label": "Holicho WCPUID",
         "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
         "archived_url": null
+      },
+      {
+        "label": "Holicho",
+        "url": "http://holicho.lib.net/wcpuid/form/img1/102.52MHz",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "21452_holicho.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "214.gif",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "214_holicho.png",
         "type": "other",
         "caption": null
       }
@@ -4935,7 +4969,8 @@
       "memory": "Samsung TCB3",
       "cooling": null
     },
-    "hero": null,
+    "hero": "240.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Aguri",
@@ -4960,6 +4995,11 @@
     "assets": [
       {
         "file": "24000_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "240.png",
         "type": "other",
         "caption": null
       }
@@ -4991,7 +5031,8 @@
       "memory": "SAMSUNG TCB3",
       "cooling": null
     },
-    "hero": null,
+    "hero": "257.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "だんな",
@@ -5006,11 +5047,21 @@
         "label": "Biwa Memory Rankings",
         "url": "http://www.biwa.ne.jp:80/~yok/Memory-Ranking/Ranking-Table.htm",
         "archived_url": null
+      },
+      {
+        "label": "U-page",
+        "url": "http://www11.u-page.so-net.ne.jp/pa2/oharat/Photo/m193-0MHz.gif",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "25730_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "257.png",
         "type": "other",
         "caption": null
       }
@@ -5125,7 +5176,8 @@
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "258.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Kaz-n",
@@ -5150,6 +5202,11 @@
     "assets": [
       {
         "file": "25870_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "258.png",
         "type": "other",
         "caption": null
       }
@@ -8528,7 +8585,8 @@
       "memory": "Crucial 0275 B",
       "cooling": null
     },
-    "hero": null,
+    "hero": "380.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "ま～",
@@ -8543,11 +8601,21 @@
         "label": "Biwa OC Ranking",
         "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC-DDR2.htm",
         "archived_url": null
+      },
+      {
+        "label": "Geocities",
+        "url": "http://www.geocities.jp/bochibochiyarimasu/mem380.4.png",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "38040_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "380.png",
         "type": "other",
         "caption": null
       }
@@ -9918,7 +9986,8 @@
       "memory": "A-Data M2OEL6F3G3160A1E0Z",
       "cooling": null
     },
-    "hero": null,
+    "hero": "645.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Funa",
@@ -9933,11 +10002,21 @@
         "label": "Biwa Memory OC Ranking",
         "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC-DDR2.htm",
         "archived_url": null
+      },
+      {
+        "label": "Biwa",
+        "url": "http://www.biwa.ne.jp:80/~yok/toukou/Funa-645MHz.gif",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "64500_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "645.png",
         "type": "other",
         "caption": null
       }
@@ -10108,7 +10187,8 @@
       "memory": "G.Skill F2-6400PHU2-1GBHZ",
       "cooling": null
     },
-    "hero": null,
+    "hero": "697.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Mitsuhiro",
@@ -10125,11 +10205,21 @@
         "label": "Biwa Memory OC Ranking",
         "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC-DDR2.htm",
         "archived_url": null
+      },
+      {
+        "label": "Biwa",
+        "url": "http://www.biwa.ne.jp:80/~yok/toukou/DDR2_1392MHz..jpg",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "69700_biwa.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "697.png",
         "type": "other",
         "caption": null
       }
@@ -11175,7 +11265,7 @@
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "1140.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -11191,12 +11281,22 @@
         "label": "CPU-Z HOF",
         "url": "http://valid.x86-secret.com:80/records.php",
         "archived_url": "https://web.archive.org/web/20081206164127/http://valid.canardpc.com:80/records.php"
+      },
+      {
+        "label": "CPU-Z",
+        "url": "http://valid.x86-secret.com/show_oc.php?id=203418",
+        "archived_url": null
       }
     ],
     "assets": [
       {
         "file": "1140_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1140.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -13108,6 +13208,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "900.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Shahryar_Neo",
@@ -13122,6 +13224,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/submission/1025909_shahryar_neo___baran_memory_frequency_ddr2_sdram_900.4_mhz",
         "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/507623",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -13129,14 +13236,22 @@
         "file": "900_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "900.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "900_cpuz.png",
+        "type": "cpuz",
+        "caption": null
       }
     ],
-    "hero": null,
     "tags": [
       "DDR2"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20090214_900/",
@@ -14999,6 +15114,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "83.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "DrSwizz",
@@ -15022,17 +15139,25 @@
     ],
     "assets": [
       {
+        "file": "83.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "83_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
         "file": "83_hwbot.png",
         "type": "other",
         "caption": null
       }
     ],
-    "hero": null,
     "tags": [
       "EDO"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20100719_83/",
@@ -15056,6 +15181,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "100.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Frag",
@@ -15082,14 +15209,22 @@
         "file": "100_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "100.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "100_cpuz.png",
+        "type": "cpuz",
+        "caption": null
       }
     ],
-    "hero": null,
     "tags": [
       "EDO"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20100723_100/",
@@ -17502,6 +17637,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "125.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Havli",
@@ -17528,14 +17665,22 @@
         "file": "125_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "125.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "125_cpuz.png",
+        "type": "cpuz",
+        "caption": null
       }
     ],
-    "hero": null,
     "tags": [
       "EDO"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20120715_125/",
@@ -17807,7 +17952,7 @@
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "133.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -17834,6 +17979,16 @@
       {
         "file": "133_hwbot.png",
         "type": "other",
+        "caption": null
+      },
+      {
+        "file": "133.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "133_cpuz.png",
+        "type": "cpuz",
         "caption": null
       }
     ],
@@ -18413,6 +18568,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "229.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Griff",
@@ -18430,17 +18587,46 @@
       },
       {
         "label": "HWBOT",
-        "url": "https://hwbot.org/submission/2395458/",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2385224",
         "archived_url": null
       }
     ],
-    "assets": [],
-    "hero": null,
+    "assets": [
+      {
+        "file": "229.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "SDR"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20130601_229/",
@@ -18516,24 +18702,70 @@
     "achieved_at_approximate": false,
     "value_mhz": 2140.7,
     "hardware": {
-      "primary": null,
-      "motherboard": null,
-      "memory": null,
-      "cooling": null
+      "primary": "Intel Core i7-4770K",
+      "motherboard": "ASRock Z87M OC Formula",
+      "memory": "Team Group",
+      "cooling": "Liquid Nitrogen"
     },
-    "hero": null,
+    "hero": "2140.png",
     "not_a_record": false,
     "overclockers": [
       {
         "handle": "NickShih",
-        "real_name": null,
+        "real_name": "Nick Shih",
         "aliases": [],
         "country": "TW",
         "profile_url": null
+      },
+      {
+        "handle": "John Lam",
+        "real_name": "John Lam",
+        "aliases": [],
+        "country": "HK",
+        "profile_url": null
+      },
+      {
+        "handle": "Splave",
+        "real_name": null,
+        "aliases": [],
+        "country": "US",
+        "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "ASRock",
+        "url": "https://www.asrock.com/news/index.asp?cat=News&ID=1377",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=2823626",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "20130607-3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2140.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2140_asrock.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2140_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR3"
     ],
@@ -19595,6 +19827,8 @@
       "memory": null,
       "cooling": null
     },
+    "hero": "447.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Kotori",
@@ -19609,15 +19843,49 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/submission/2646636_kotori_memory_frequency_ddr_sd_ram_447.8_mhz",
         "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/amf1gq",
+        "archived_url": null
       }
     ],
-    "assets": [],
-    "hero": null,
+    "assets": [
+      {
+        "file": "447.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "447_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "447_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "447_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "447_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "447_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20141005_447/",
@@ -23980,7 +24248,7 @@
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "910.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -24003,7 +24271,33 @@
         "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "910.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "910_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR2"
     ],

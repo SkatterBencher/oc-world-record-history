@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "83.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "DrSwizz",
@@ -36,17 +38,25 @@
   ],
   "assets": [
     {
+      "file": "83.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "83_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
       "file": "83_hwbot.png",
       "type": "other",
       "caption": null
     }
   ],
-  "hero": null,
   "tags": [
     "EDO"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

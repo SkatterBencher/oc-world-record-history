@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1539.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,50 @@
       "label": "Corsair",
       "url": "http://www.corsair.com/zh-tw/company/press-release/corsair%20dominator%20gt%20gtx6%20breaks%20two%20ddr3%20memory%20speed%20world%20records",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/1049014",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=1374351",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1539.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1539_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1539_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1539_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1539_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1539_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

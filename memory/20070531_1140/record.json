@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1140.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,12 +29,22 @@
       "label": "CPU-Z HOF",
       "url": "http://valid.x86-secret.com:80/records.php",
       "archived_url": "https://web.archive.org/web/20081206164127/http://valid.canardpc.com:80/records.php"
+    },
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86-secret.com/show_oc.php?id=203418",
+      "archived_url": null
     }
   ],
   "assets": [
     {
       "file": "1140_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1140.png",
+      "type": "other",
       "caption": null
     }
   ],

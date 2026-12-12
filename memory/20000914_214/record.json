@@ -13,6 +13,8 @@
     "memory": "MT-7E 128MB",
     "cooling": null
   },
+  "hero": "214.gif",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Momigon",
@@ -29,11 +31,26 @@
       "label": "Holicho WCPUID",
       "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
       "archived_url": null
+    },
+    {
+      "label": "Holicho",
+      "url": "http://holicho.lib.net/wcpuid/form/img1/102.52MHz",
+      "archived_url": null
     }
   ],
   "assets": [
     {
       "file": "21452_holicho.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "214.gif",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "214_holicho.png",
       "type": "other",
       "caption": null
     }
