@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "1614.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "splmann",
@@ -22,8 +24,35 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=1724274",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2144454",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1614.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1614_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1614_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

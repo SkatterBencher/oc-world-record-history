@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "1625.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "_mat_",
@@ -22,8 +24,45 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=1435533",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1625.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1625_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1625_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1625_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1625_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1625_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

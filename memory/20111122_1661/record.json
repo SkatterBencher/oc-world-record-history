@@ -13,17 +13,46 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "1661.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Planet",
-      "real_name": null,
+      "real_name": "Jake Crimmins",
       "aliases": [],
       "country": "US",
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=2110115",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2223214",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1661.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1661_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1661_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1553.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,12 +29,37 @@
       "label": "HWBOT",
       "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/1059105",
       "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=1410553",
+      "archived_url": null
+    },
+    {
+      "label": "XtemeSystems",
+      "url": "http://www.xtremesystems.org/forums/showthread.php?t=259811 ",
+      "archived_url": null
+    },
+    {
+      "label": "Overclockers.AT",
+      "url": "http://www.overclockers.at/extreme_cooling/3082_mhz_cl9_auf_asus_maximus_iii_extreme_219228?postid=3072463#post3072463",
+      "archived_url": null
     }
   ],
   "assets": [
     {
       "file": "1553_hwbot.png",
       "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1553.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1553_cpuz.png",
+      "type": "cpuz",
       "caption": null
     }
   ],

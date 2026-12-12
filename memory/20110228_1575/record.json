@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1575.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,34 @@
       "label": "HWBOT",
       "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2133420",
       "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=1683962",
+      "archived_url": null
     }
   ],
   "assets": [
+    {
+      "file": "1575.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1575_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1575_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1575_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
     {
       "file": "1575_hwbot.png",
       "type": "other",

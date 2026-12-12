@@ -13,6 +13,8 @@
     "memory": null,
     "cooling": null
   },
+  "hero": "1655.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "_mat_",
@@ -22,8 +24,45 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=2089064",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2220097",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1655.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1655_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1655_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1655_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1655_hwbot.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

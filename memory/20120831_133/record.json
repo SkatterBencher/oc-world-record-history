@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "133.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -40,6 +40,16 @@
     {
       "file": "133_hwbot.png",
       "type": "other",
+      "caption": null
+    },
+    {
+      "file": "133.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "133_cpuz.png",
+      "type": "cpuz",
       "caption": null
     }
   ],
