@@ -10,15 +10,15 @@
   "hardware": {
     "primary": "Crucial",
     "motherboard": "GIGABYTE GA-EP45-UD3R",
-    "memory": null,
+    "memory": "Crucial",
     "cooling": null
   },
-  "hero": null,
+  "hero": "890.png",
   "not_a_record": false,
   "overclockers": [
     {
       "handle": "YoungPro",
-      "real_name": null,
+      "real_name": "James Trevaskis",
       "aliases": [],
       "country": "AU",
       "profile_url": null
@@ -26,16 +26,37 @@
   ],
   "sources": [
     {
-      "label": "CPU-Z Validation",
-      "url": "http://ddr2-1508.gigabyte.com.tw/",
-      "archived_url": null
+      "label": "CPU-Z",
+      "url": "http://valid.canardpc.com/show_oc.php?id=506404",
+      "archived_url": "https://web.archive.org/web/20090315003555/http://valid.canardpc.com:80/show_oc.php?id=506404"
+    },
+    {
+      "label": "GIGABYTE Beat the Pros",
+      "url": "http://ddr2-1508.gigabyte.com.tw/beat_the_pros-record.htm",
+      "archived_url": "https://web.archive.org/web/20090312051734/http://ddr2-1508.gigabyte.com.tw:80/beat_the_pros-record.htm"
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "890.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "890_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "890_gigabyte.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR2"
   ],
-  "notes": null,
+  "notes": "Part of GIGABYTE's Beat the Pros online competition",
   "verified": true,
   "submitted_by": "skatterbencher"
 }

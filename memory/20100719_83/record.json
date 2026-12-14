@@ -8,7 +8,7 @@
   "achieved_at_approximate": false,
   "value_mhz": 83.31,
   "hardware": {
-    "primary": null,
+    "primary": "16MB EDO",
     "motherboard": "i430TX-NS309",
     "memory": null,
     "cooling": null

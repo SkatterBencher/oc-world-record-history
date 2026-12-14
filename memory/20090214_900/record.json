@@ -18,7 +18,7 @@
   "overclockers": [
     {
       "handle": "Shahryar_Neo",
-      "real_name": null,
+      "real_name": "Shahryar Barani",
       "aliases": [],
       "country": "IR",
       "profile_url": null
@@ -33,7 +33,12 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/507623",
-      "archived_url": null
+      "archived_url": "https://web.archive.org/web/20090313042328/http://valid.canardpc.com:80/show_oc.php?id=507623"
+    },
+    {
+      "label": "GIGABYTE Beat the Pros",
+      "url": "http://ddr2-1508.gigabyte.com.tw/beat_the_pros-record.htm",
+      "archived_url": "https://web.archive.org/web/20090312051734/http://ddr2-1508.gigabyte.com.tw:80/beat_the_pros-record.htm"
     }
   ],
   "assets": [
@@ -51,12 +56,17 @@
       "file": "900_cpuz.png",
       "type": "cpuz",
       "caption": null
+    },
+    {
+      "file": "900_gigabyte.png",
+      "type": "other",
+      "caption": null
     }
   ],
   "tags": [
     "DDR2"
   ],
-  "notes": null,
+  "notes": "Part of GIGABYTE's Beat the Pros online competition",
   "verified": true,
   "submitted_by": "skatterbencher"
 }

@@ -8,7 +8,7 @@
   "achieved_at_approximate": false,
   "value_mhz": 112.93,
   "hardware": {
-    "primary": null,
+    "primary": "64MB EDO",
     "motherboard": "AX59 Pro",
     "memory": null,
     "cooling": null

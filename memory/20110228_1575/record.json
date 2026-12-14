@@ -8,8 +8,8 @@
   "achieved_at_approximate": false,
   "value_mhz": 1575.1,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Kingston HyperX",
+    "motherboard": "ASUS Rampage III Extreme",
     "memory": null,
     "cooling": null
   },

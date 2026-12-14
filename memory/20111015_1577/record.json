@@ -1,0 +1,62 @@
+{
+  "uid": "20111015_1577",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2011-10-15",
+  "achieved_at_approximate": false,
+  "value_mhz": 1577.1,
+  "hardware": {
+    "primary": "Kingston HyperX",
+    "motherboard": "ASUS Maximus III Formula",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1577.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "splmann",
+      "real_name": null,
+      "aliases": [],
+      "country": "AT",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2214090",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=2047671",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "1577_hwbot.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1577.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1577_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": "Set during the HWBOT OC Challenge October 2011 (CL8 Max Clock).",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

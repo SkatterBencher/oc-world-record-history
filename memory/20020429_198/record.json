@@ -1,0 +1,52 @@
+{
+  "uid": "20020429_198",
+  "category": "memory",
+  "subcategory": [
+    "ddr"
+  ],
+  "achieved_at": "2002-04-29",
+  "achieved_at_approximate": false,
+  "value_mhz": 198.41,
+  "hardware": {
+    "primary": "Corsair XMS PC3000 256MB",
+    "motherboard": "EPoX EP-8K3A",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "198.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Kubokubo",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kubokubo",
+      "url": "http://kubokubo.jp/memory/corsair_cmx256a-3000c2/corsair_cmx256a-3000c2.html",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "198.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "198_blog.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR"
+  ],
+  "notes": null,
+  "verified": false,
+  "submitted_by": "skatterbencher"
+}

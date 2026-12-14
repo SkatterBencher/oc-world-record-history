@@ -14,7 +14,7 @@
     "cooling": null
   },
   "hero": null,
-  "not_a_record": false,
+  "not_a_record": true,
   "overclockers": [
     {
       "handle": "Kubokubo",

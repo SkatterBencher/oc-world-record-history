@@ -1,0 +1,57 @@
+{
+  "uid": "20040722_350",
+  "category": "memory",
+  "subcategory": [
+    "ddr"
+  ],
+  "achieved_at": "2004-07-22",
+  "achieved_at_approximate": false,
+  "value_mhz": 350,
+  "hardware": {
+    "primary": "A-Data",
+    "motherboard": "GIGABYTE GA-K8N Pro",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "350.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Cal930",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cal930",
+      "url": "http://cal930.hp.infoseek.co.jp:80/memoryocranking.htm",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "350.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "350_blog.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "350_full.PNG",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

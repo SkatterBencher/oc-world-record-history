@@ -8,7 +8,7 @@
   "achieved_at_approximate": false,
   "value_mhz": 133.61,
   "hardware": {
-    "primary": null,
+    "primary": "128MB EDO",
     "motherboard": "P2B",
     "memory": null,
     "cooling": null

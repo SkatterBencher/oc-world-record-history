@@ -8,8 +8,8 @@
   "achieved_at_approximate": false,
   "value_mhz": 1553.4,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Corsair Dominator GTX6",
+    "motherboard": "ASUS Maximus III Extreme",
     "memory": null,
     "cooling": null
   },

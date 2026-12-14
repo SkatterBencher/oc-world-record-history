@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1341.2,
   "hardware": {
-    "primary": "Kingmax",
-    "motherboard": null,
+    "primary": "Kingmax 1GB PC3-10700H",
+    "motherboard": "ASUS Rampage Extreme",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1341.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,40 @@
       "label": "XtremeSystems",
       "url": "http://www.xtremesystems.org/forums/showthread.php?203672-WR-DDR3-2682-4Mhz-CL9-9-9-34",
       "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86-secret.com/show_oc.php?id=427168",
+      "archived_url": null
+    },
+    {
+      "label": "OCTeamHungary",
+      "url": "http://www.octeamhungary.hu/?p=261",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1341.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1341_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1341_ochu.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1341_xs.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

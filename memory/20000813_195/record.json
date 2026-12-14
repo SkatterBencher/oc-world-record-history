@@ -8,18 +8,20 @@
   "achieved_at_approximate": false,
   "value_mhz": 195.98,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
-    "memory": null,
+    "primary": "MT-7E 128MB",
+    "motherboard": "BX133-RAID",
+    "memory": "MT-7E 128MB",
     "cooling": null
   },
-  "hero": null,
+  "hero": "195.png",
   "not_a_record": false,
   "overclockers": [
     {
-      "handle": "Tatumiya",
+      "handle": "Anpanman",
       "real_name": null,
-      "aliases": [],
+      "aliases": [
+        "Anpanman"
+      ],
       "country": "JP",
       "profile_url": null
     }
@@ -29,9 +31,35 @@
       "label": "Holicho WCPUID",
       "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
       "archived_url": null
+    },
+    {
+      "label": "Holicho",
+      "url": "http://holicho.lib.net/wcpuid/19598.htm",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "195.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "195_blog.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "195_holichoEntry.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "195_holicho.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],

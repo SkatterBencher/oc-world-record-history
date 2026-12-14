@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 216.24,
   "hardware": {
-    "primary": "Unknown",
-    "motherboard": null,
-    "memory": null,
+    "primary": "ARC 128MB",
+    "motherboard": "BH6 V1.1 + TurboPLL",
+    "memory": "ARC 128MB",
     "cooling": null
   },
-  "hero": null,
+  "hero": "216_holichoBbsEntry.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,25 @@
       "label": "Holicho BBS",
       "url": "http://holicho.lib.net/wcpuid/form/minibbs_f.cgi?log=log1",
       "archived_url": null
+    },
+    {
+      "label": "Holicho",
+      "url": "http://holicho.lib.net/wcpuid/form/img1/154.jpg",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "216_holichoBbs.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "216_holichoBbsEntry.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],

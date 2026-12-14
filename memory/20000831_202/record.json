@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 202.06,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
-    "memory": null,
+    "primary": "DTC-10P 32MB",
+    "motherboard": "BH6 Rev1.2 (modified)",
+    "memory": "DTC-10P 32MB",
     "cooling": null
   },
-  "hero": null,
+  "hero": "202.gif",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,30 @@
       "label": "Holicho WCPUID",
       "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
       "archived_url": null
+    },
+    {
+      "label": "Holicho",
+      "url": "http://holicho.lib.net/wcpuid/form/img1/51.06MHz",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "202.gif",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "202_holicho.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "202_holichoEntry.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],

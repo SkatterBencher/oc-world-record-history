@@ -8,7 +8,7 @@
   "achieved_at_approximate": false,
   "value_mhz": 441.6,
   "hardware": {
-    "primary": null,
+    "primary": "256MB DDR",
     "motherboard": null,
     "memory": null,
     "cooling": null

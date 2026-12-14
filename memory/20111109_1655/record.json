@@ -9,7 +9,7 @@
   "value_mhz": 1655.6,
   "hardware": {
     "primary": "ADATA",
-    "motherboard": null,
+    "motherboard": "ASUS Crosshair V Formula",
     "memory": null,
     "cooling": null
   },

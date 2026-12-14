@@ -2221,18 +2221,20 @@
     "achieved_at_approximate": false,
     "value_mhz": 195.98,
     "hardware": {
-      "primary": null,
-      "motherboard": null,
-      "memory": null,
+      "primary": "MT-7E 128MB",
+      "motherboard": "BX133-RAID",
+      "memory": "MT-7E 128MB",
       "cooling": null
     },
-    "hero": null,
+    "hero": "195.png",
     "not_a_record": false,
     "overclockers": [
       {
-        "handle": "Tatumiya",
+        "handle": "Anpanman",
         "real_name": null,
-        "aliases": [],
+        "aliases": [
+          "Anpanman"
+        ],
         "country": "JP",
         "profile_url": null
       }
@@ -2242,9 +2244,35 @@
         "label": "Holicho WCPUID",
         "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
         "archived_url": null
+      },
+      {
+        "label": "Holicho",
+        "url": "http://holicho.lib.net/wcpuid/19598.htm",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "195.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "195_blog.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "195_holichoEntry.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "195_holicho.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "SDR"
     ],
@@ -2826,12 +2854,12 @@
     "achieved_at_approximate": false,
     "value_mhz": 216.24,
     "hardware": {
-      "primary": "Unknown",
-      "motherboard": null,
-      "memory": null,
+      "primary": "ARC 128MB",
+      "motherboard": "BH6 V1.1 + TurboPLL",
+      "memory": "ARC 128MB",
       "cooling": null
     },
-    "hero": null,
+    "hero": "216_holichoBbsEntry.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -2847,9 +2875,25 @@
         "label": "Holicho BBS",
         "url": "http://holicho.lib.net/wcpuid/form/minibbs_f.cgi?log=log1",
         "archived_url": null
+      },
+      {
+        "label": "Holicho",
+        "url": "http://holicho.lib.net/wcpuid/form/img1/154.jpg",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "216_holichoBbs.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "216_holichoBbsEntry.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "SDR"
     ],
@@ -3757,52 +3801,6 @@
     "_genuine_in": []
   },
   {
-    "uid": "20010619_167",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2001-06-19",
-    "achieved_at_approximate": false,
-    "value_mhz": 167,
-    "hardware": {
-      "primary": "Crucial",
-      "motherboard": "MSI K7T266 Pro",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": null,
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "Kubokubo",
-        "real_name": null,
-        "aliases": [],
-        "country": "JP",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "Kubokubo",
-        "url": "http://kubokubo.jp/memory/micron_pc2100_128mb/micron.html",
-        "archived_url": null
-      }
-    ],
-    "assets": [],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": false,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20010619_167/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
     "uid": "20011107_3391",
     "category": "cpu",
     "subcategory": [],
@@ -4688,21 +4686,21 @@
     "_genuine_in": []
   },
   {
-    "uid": "20020429_196",
+    "uid": "20020429_198",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
     "achieved_at": "2002-04-29",
     "achieved_at_approximate": false,
-    "value_mhz": 196.36,
+    "value_mhz": 198.41,
     "hardware": {
-      "primary": "Corsair",
+      "primary": "Corsair XMS PC3000 256MB",
       "motherboard": "EPoX EP-8K3A",
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "198.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -4720,35 +4718,46 @@
         "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "198.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "198_blog.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR"
     ],
     "notes": null,
     "verified": false,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20020429_196/",
+    "_asset_base": "/assets/memory/20020429_198/",
     "_genuine_overall": false,
     "_genuine_in": [
       "ddr"
     ]
   },
   {
-    "uid": "20020511_210",
+    "uid": "20020511_201",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
     "achieved_at": "2002-05-11",
     "achieved_at_approximate": false,
-    "value_mhz": 210.4,
+    "value_mhz": 201.48,
     "hardware": {
-      "primary": null,
+      "primary": "VM PC2100 CL2.5 128MB (VT64DD8M8PC-7)",
       "motherboard": "EPoX EP-8K3A",
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "201.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -4766,14 +4775,30 @@
         "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "201-n.gif",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "20148_blog.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "201.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR"
     ],
     "notes": null,
     "verified": false,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20020511_210/",
+    "_asset_base": "/assets/memory/20020511_201/",
     "_genuine_overall": false,
     "_genuine_in": [
       "ddr"
@@ -7764,80 +7789,25 @@
     ]
   },
   {
-    "uid": "20040727_347",
+    "uid": "20040722_350",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
-    "achieved_at": "2004-07-27",
+    "achieved_at": "2004-07-22",
     "achieved_at_approximate": false,
-    "value_mhz": 347.63,
+    "value_mhz": 350,
     "hardware": {
-      "primary": "A-DATA D68001H",
-      "motherboard": "GA-K8N PRO",
-      "memory": "A-DATA D68001H",
-      "cooling": "Air"
-    },
-    "hero": "CG-347-63.png",
-    "overclockers": [
-      {
-        "handle": "Tanuki",
-        "real_name": null,
-        "aliases": [],
-        "country": "JP",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "Biwa Memory OC Ranking",
-        "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC.htm",
-        "archived_url": null
-      }
-    ],
-    "assets": [
-      {
-        "file": "34763_biwa.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "CG-347-63.png",
-        "type": "other",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20040727_347/",
-    "_genuine_overall": true,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
-    "uid": "20040728_349",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2004-07-28",
-    "achieved_at_approximate": false,
-    "value_mhz": 349.88,
-    "hardware": {
-      "primary": "A-DATA D68001H",
-      "motherboard": "GIGABYTE K8N Pro",
-      "memory": "A-DATA D68001H",
+      "primary": "A-Data",
+      "motherboard": "GIGABYTE GA-K8N Pro",
+      "memory": null,
       "cooling": null
     },
-    "hero": "MemoryOC02.JPG",
+    "hero": "350.png",
+    "not_a_record": false,
     "overclockers": [
       {
-        "handle": "いいさん",
+        "handle": "Cal930",
         "real_name": null,
         "aliases": [],
         "country": "JP",
@@ -7846,29 +7816,24 @@
     ],
     "sources": [
       {
-        "label": "Biwa Memory OC Ranking",
-        "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC.htm",
-        "archived_url": null
-      },
-      {
-        "label": "Blog",
-        "url": "http://ww51.tiki.ne.jp/~iisan/MemoryOC.html",
+        "label": "Cal930",
+        "url": "http://cal930.hp.infoseek.co.jp:80/memoryocranking.htm",
         "archived_url": null
       }
     ],
     "assets": [
       {
-        "file": "34988_biwa.png",
+        "file": "350.png",
         "type": "other",
         "caption": null
       },
       {
-        "file": "34988_blog.png",
+        "file": "350_blog.png",
         "type": "other",
         "caption": null
       },
       {
-        "file": "MemoryOC02.JPG",
+        "file": "350_full.PNG",
         "type": "other",
         "caption": null
       }
@@ -7879,7 +7844,7 @@
     "notes": null,
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20040728_349/",
+    "_asset_base": "/assets/memory/20040722_350/",
     "_genuine_overall": true,
     "_genuine_in": [
       "ddr"
@@ -7949,13 +7914,15 @@
     ],
     "achieved_at": "2004-07-30",
     "achieved_at_approximate": false,
-    "value_mhz": 360.4,
+    "value_mhz": 360.28,
     "hardware": {
       "primary": "A-Data",
       "motherboard": "GIGABYTE GA-K8N Pro",
       "memory": null,
       "cooling": null
     },
+    "hero": "360.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Cal930",
@@ -7967,18 +7934,32 @@
     ],
     "sources": [
       {
-        "label": "CPU-Z Validation",
+        "label": "Cal930",
         "url": "http://cal930.hp.infoseek.co.jp:80/memoryocranking.htm",
         "archived_url": null
       }
     ],
-    "assets": [],
-    "hero": null,
+    "assets": [
+      {
+        "file": "360_blog.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "360.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "360_full.PNG",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20040730_360/",
@@ -7988,67 +7969,22 @@
     ]
   },
   {
-    "uid": "20040730_350",
+    "uid": "20040801_366",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
-    "achieved_at": "2004-07-30",
+    "achieved_at": "2004-08-01",
     "achieved_at_approximate": false,
-    "value_mhz": 350,
-    "hardware": {
-      "primary": "A-Data",
-      "motherboard": "GIGABYTE GA-K8N Pro",
-      "memory": null,
-      "cooling": null
-    },
-    "overclockers": [
-      {
-        "handle": "Cal930",
-        "real_name": null,
-        "aliases": [],
-        "country": "JP",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "http://cal930.hp.infoseek.co.jp:80/memoryocranking.htm",
-        "archived_url": null
-      }
-    ],
-    "assets": [],
-    "hero": null,
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "not_a_record": false,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20040730_350/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
-    "uid": "20040731_366",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2004-07-31",
-    "achieved_at_approximate": false,
-    "value_mhz": 366.4,
+    "value_mhz": 366.35,
     "hardware": {
       "primary": "A-DATA D68001H",
-      "motherboard": "GA-K8N PRO",
+      "motherboard": "GIGABYTE GA-K8N Pro",
       "memory": "A-DATA D68001H",
       "cooling": null
     },
-    "hero": "FSB366.PNG",
+    "hero": "366.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Cal930",
@@ -8059,6 +7995,11 @@
       }
     ],
     "sources": [
+      {
+        "label": "Cal930",
+        "url": "http://cal930.hp.infoseek.co.jp:80/memoryocranking.htm",
+        "archived_url": null
+      },
       {
         "label": "Biwa Memory OC Ranking",
         "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC.htm",
@@ -8067,12 +8008,17 @@
     ],
     "assets": [
       {
+        "file": "FSB366.PNG",
+        "type": "other",
+        "caption": null
+      },
+      {
         "file": "36640_biwa.png",
         "type": "other",
         "caption": null
       },
       {
-        "file": "FSB366.PNG",
+        "file": "366.png",
         "type": "other",
         "caption": null
       }
@@ -8081,9 +8027,9 @@
       "DDR"
     ],
     "notes": null,
-    "verified": false,
+    "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20040731_366/",
+    "_asset_base": "/assets/memory/20040801_366/",
     "_genuine_overall": true,
     "_genuine_in": [
       "ddr"
@@ -10251,7 +10197,7 @@
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "710.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -10269,7 +10215,18 @@
         "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "710.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "710_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR2"
     ],
@@ -11251,6 +11208,207 @@
     ]
   },
   {
+    "uid": "20070529_1124",
+    "category": "memory",
+    "subcategory": [
+      "ddr3"
+    ],
+    "achieved_at": "2007-05-29",
+    "achieved_at_approximate": false,
+    "value_mhz": 1124.8,
+    "hardware": {
+      "primary": "Micron 1GB PC3-8500F",
+      "motherboard": "ASUS P5K3 Deluxe",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "1124.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "X-965",
+        "real_name": null,
+        "aliases": [],
+        "country": null,
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=202872",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20070530211859/http://valid.x86-secret.com/records.php"
+      }
+    ],
+    "assets": [
+      {
+        "file": "1124.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1124_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1124_cpuzHof.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR3"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20070529_1124/",
+    "_genuine_overall": true,
+    "_genuine_in": [
+      "ddr3"
+    ]
+  },
+  {
+    "uid": "20070530_1133",
+    "category": "memory",
+    "subcategory": [
+      "ddr3"
+    ],
+    "achieved_at": "2007-05-30",
+    "achieved_at_approximate": false,
+    "value_mhz": 1133.7,
+    "hardware": {
+      "primary": "Micron 1GB PC3-8500F",
+      "motherboard": "ASUS P5K3 Deluxe",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "1133.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "X-965",
+        "real_name": null,
+        "aliases": [],
+        "country": null,
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=203249",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20070531055746/http://valid.x86-secret.com/records.php"
+      }
+    ],
+    "assets": [
+      {
+        "file": "1133.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1133_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1133_cpuzHof.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR3"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20070530_1133/",
+    "_genuine_overall": true,
+    "_genuine_in": [
+      "ddr3"
+    ]
+  },
+  {
+    "uid": "20070530_1130",
+    "category": "memory",
+    "subcategory": [
+      "ddr3"
+    ],
+    "achieved_at": "2007-05-30",
+    "achieved_at_approximate": false,
+    "value_mhz": 1130,
+    "hardware": {
+      "primary": "Micron 1GB PC3-8500F",
+      "motherboard": "GIGABYTE GA-P35T-DQ6",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "1130.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "David",
+        "real_name": null,
+        "aliases": [],
+        "country": null,
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=203098",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20070531055746/http://valid.x86-secret.com/records.php"
+      }
+    ],
+    "assets": [
+      {
+        "file": "1130.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1130_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1130_cpuzHof.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR3"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20070530_1130/",
+    "_genuine_overall": true,
+    "_genuine_in": [
+      "ddr3"
+    ]
+  },
+  {
     "uid": "20070531_1140",
     "category": "memory",
     "subcategory": [
@@ -11260,8 +11418,8 @@
     "achieved_at_approximate": false,
     "value_mhz": 1140,
     "hardware": {
-      "primary": "Micron",
-      "motherboard": null,
+      "primary": "Micron 1GB PC3-8500F",
+      "motherboard": "GIGABYTE GA-P35T-DQ6",
       "memory": null,
       "cooling": null
     },
@@ -11284,19 +11442,24 @@
       },
       {
         "label": "CPU-Z",
-        "url": "http://valid.x86-secret.com/show_oc.php?id=203418",
+        "url": "https://valid.x86.fr/show_oc.php?id=203418",
         "archived_url": null
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20070531055746/http://valid.x86-secret.com/records.php"
       }
     ],
     "assets": [
       {
-        "file": "1140_cpuz.png",
-        "type": "cpuz",
+        "file": "1140.png",
+        "type": "other",
         "caption": null
       },
       {
-        "file": "1140.png",
-        "type": "other",
+        "file": "1140_cpuzHof.png",
+        "type": "cpuz",
         "caption": null
       }
     ],
@@ -12650,12 +12813,12 @@
     "achieved_at_approximate": false,
     "value_mhz": 1341.2,
     "hardware": {
-      "primary": "Kingmax",
-      "motherboard": null,
+      "primary": "Kingmax 1GB PC3-10700H",
+      "motherboard": "ASUS Rampage Extreme",
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "1341.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -12671,9 +12834,40 @@
         "label": "XtremeSystems",
         "url": "http://www.xtremesystems.org/forums/showthread.php?203672-WR-DDR3-2682-4Mhz-CL9-9-9-34",
         "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "http://valid.x86-secret.com/show_oc.php?id=427168",
+        "archived_url": null
+      },
+      {
+        "label": "OCTeamHungary",
+        "url": "http://www.octeamhungary.hu/?p=261",
+        "archived_url": null
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "1341.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1341_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1341_ochu.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1341_xs.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR3"
     ],
@@ -13159,15 +13353,15 @@
     "hardware": {
       "primary": "Crucial",
       "motherboard": "GIGABYTE GA-EP45-UD3R",
-      "memory": null,
+      "memory": "Crucial",
       "cooling": null
     },
-    "hero": null,
+    "hero": "890.png",
     "not_a_record": false,
     "overclockers": [
       {
         "handle": "YoungPro",
-        "real_name": null,
+        "real_name": "James Trevaskis",
         "aliases": [],
         "country": "AU",
         "profile_url": null
@@ -13175,16 +13369,37 @@
     ],
     "sources": [
       {
-        "label": "CPU-Z Validation",
-        "url": "http://ddr2-1508.gigabyte.com.tw/",
-        "archived_url": null
+        "label": "CPU-Z",
+        "url": "http://valid.canardpc.com/show_oc.php?id=506404",
+        "archived_url": "https://web.archive.org/web/20090315003555/http://valid.canardpc.com:80/show_oc.php?id=506404"
+      },
+      {
+        "label": "GIGABYTE Beat the Pros",
+        "url": "http://ddr2-1508.gigabyte.com.tw/beat_the_pros-record.htm",
+        "archived_url": "https://web.archive.org/web/20090312051734/http://ddr2-1508.gigabyte.com.tw:80/beat_the_pros-record.htm"
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "file": "890.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "890_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "890_gigabyte.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "DDR2"
     ],
-    "notes": null,
+    "notes": "Part of GIGABYTE's Beat the Pros online competition",
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20090213_890/",
@@ -13213,7 +13428,7 @@
     "overclockers": [
       {
         "handle": "Shahryar_Neo",
-        "real_name": null,
+        "real_name": "Shahryar Barani",
         "aliases": [],
         "country": "IR",
         "profile_url": null
@@ -13228,7 +13443,12 @@
       {
         "label": "CPU-Z",
         "url": "https://valid.x86.fr/507623",
-        "archived_url": null
+        "archived_url": "https://web.archive.org/web/20090313042328/http://valid.canardpc.com:80/show_oc.php?id=507623"
+      },
+      {
+        "label": "GIGABYTE Beat the Pros",
+        "url": "http://ddr2-1508.gigabyte.com.tw/beat_the_pros-record.htm",
+        "archived_url": "https://web.archive.org/web/20090312051734/http://ddr2-1508.gigabyte.com.tw:80/beat_the_pros-record.htm"
       }
     ],
     "assets": [
@@ -13246,12 +13466,17 @@
         "file": "900_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "900_gigabyte.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
       "DDR2"
     ],
-    "notes": null,
+    "notes": "Part of GIGABYTE's Beat the Pros online competition",
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20090214_900/",
@@ -15109,7 +15334,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 83.31,
     "hardware": {
-      "primary": null,
+      "primary": "16MB EDO",
       "motherboard": "i430TX-NS309",
       "memory": null,
       "cooling": null
@@ -15176,8 +15401,8 @@
     "achieved_at_approximate": false,
     "value_mhz": 100.23,
     "hardware": {
-      "primary": null,
-      "motherboard": "VA-503+",
+      "primary": "32MB EDO",
+      "motherboard": "FIC VA-503+",
       "memory": null,
       "cooling": null
     },
@@ -15243,11 +15468,13 @@
     "achieved_at_approximate": false,
     "value_mhz": 224.9,
     "hardware": {
-      "primary": null,
+      "primary": "128MB SDRAM PC133",
       "motherboard": "Gigabyte i815-ITE8712",
       "memory": null,
       "cooling": null
     },
+    "hero": "229.png",
+    "not_a_record": false,
     "overclockers": [
       {
         "handle": "Gradus",
@@ -15264,13 +15491,22 @@
         "archived_url": null
       }
     ],
-    "assets": [],
-    "hero": null,
+    "assets": [
+      {
+        "file": "229.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "229_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
     "tags": [
       "SDR"
     ],
     "notes": null,
-    "not_a_record": false,
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20100725_224/",
@@ -17632,7 +17868,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 125.09,
     "hardware": {
-      "primary": null,
+      "primary": "64MB EDO",
       "motherboard": "AX59 Pro",
       "memory": null,
       "cooling": null
@@ -17699,7 +17935,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 112.93,
     "hardware": {
-      "primary": null,
+      "primary": "64MB EDO",
       "motherboard": "AX59 Pro",
       "memory": null,
       "cooling": null
@@ -17823,7 +18059,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 441.6,
     "hardware": {
-      "primary": null,
+      "primary": "256MB DDR",
       "motherboard": null,
       "memory": null,
       "cooling": null
@@ -17947,7 +18183,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 133.61,
     "hardware": {
-      "primary": null,
+      "primary": "128MB EDO",
       "motherboard": "P2B",
       "memory": null,
       "cooling": null
@@ -23422,6 +23658,83 @@
     ]
   },
   {
+    "uid": "20170701_910",
+    "category": "memory",
+    "subcategory": [
+      "ddr2"
+    ],
+    "achieved_at": "2017-07-01",
+    "achieved_at_approximate": false,
+    "value_mhz": 910.1,
+    "hardware": {
+      "primary": "Crucial",
+      "motherboard": "ASUS P5Q-E",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "910.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "Noxinite",
+        "real_name": null,
+        "aliases": [],
+        "country": "GB",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/submission/3589779_noxinite_memory_frequency_ddr2_sdram_910.1_mhz",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/evb9z5",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "910.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "910_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "910_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR2"
+    ],
+    "notes": "Set during HWBOT Team Cup 2017 (SC3: Misc 1 - Memory Frequency DDR1-4).",
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20170701_910/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr2"
+    ]
+  },
+  {
     "uid": "20170920_2764",
     "category": "memory",
     "subcategory": [
@@ -24234,83 +24547,6 @@
     ]
   },
   {
-    "uid": "20190701_910",
-    "category": "memory",
-    "subcategory": [
-      "ddr2"
-    ],
-    "achieved_at": "2019-07-01",
-    "achieved_at_approximate": false,
-    "value_mhz": 910.1,
-    "hardware": {
-      "primary": "Crucial",
-      "motherboard": "ASUS P5Q-E",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "910.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "Noxinite",
-        "real_name": null,
-        "aliases": [],
-        "country": "GB",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "HWBOT",
-        "url": "https://hwbot.org/submission/3589779_noxinite_memory_frequency_ddr2_sdram_910.1_mhz",
-        "archived_url": null
-      },
-      {
-        "label": "CPU-Z",
-        "url": "https://valid.x86.fr/evb9z5",
-        "archived_url": null
-      }
-    ],
-    "assets": [
-      {
-        "file": "910.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "910_1.jpg",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "910_2.jpg",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "910_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      },
-      {
-        "file": "910_hwbot.png",
-        "type": "other",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR2"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20190701_910/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr2"
-    ]
-  },
-  {
     "uid": "20190731_2950",
     "category": "memory",
     "subcategory": [
@@ -24437,12 +24673,12 @@
     ]
   },
   {
-    "uid": "20191024_3012",
+    "uid": "20191023_3012",
     "category": "memory",
     "subcategory": [
       "ddr4"
     ],
-    "achieved_at": "2019-10-24",
+    "achieved_at": "2019-10-23",
     "achieved_at_approximate": false,
     "value_mhz": 3012.2,
     "hardware": {
@@ -24497,7 +24733,7 @@
     "notes": null,
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20191024_3012/",
+    "_asset_base": "/assets/memory/20191023_3012/",
     "_genuine_overall": true,
     "_genuine_in": [
       "ddr4"
@@ -24844,7 +25080,7 @@
     "value_mhz": 3333.3,
     "hardware": {
       "primary": "Crucial BLM8G51C19U4B.M8FB1",
-      "motherboard": "vASUS ROG Strix B550-I Gaming",
+      "motherboard": "ASUS ROG Strix B550-I Gaming",
       "memory": null,
       "cooling": null
     },
@@ -28144,7 +28380,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 5806.5,
     "hardware": {
-      "primary": "SK Hynix",
+      "primary": "SK Hynix HMCG78AGBUA081N",
       "motherboard": null,
       "memory": null,
       "cooling": null
@@ -29638,7 +29874,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 6363,
     "hardware": {
-      "primary": "V-Color Technology 24576 MB (DDR5-4800) P/N: TMXFL2496846KWK",
+      "primary": "V-Color TMXFL2496846KWK",
       "motherboard": "Gigabyte Z890 AORUS TACHYON ICE",
       "memory": null,
       "cooling": "Liquid Nitrogen"
@@ -29772,7 +30008,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 6375.8,
     "hardware": {
-      "primary": "V-Color Technology 24576 MB (DDR5-4800) TMXFL2496846KWK",
+      "primary": "V-Color TMXFL2496846KWK",
       "motherboard": "Gigabyte Z890 AORUS TACHYON ICE",
       "memory": null,
       "cooling": "Liquid Nitrogen"
