@@ -1,0 +1,62 @@
+{
+  "uid": "20070928_1195",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2007-09-28",
+  "achieved_at_approximate": false,
+  "value_mhz": 1195.6,
+  "hardware": {
+    "primary": "Micron 1GB PC3-8500",
+    "motherboard": "ASUS P5E3 Deluxe",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1195.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "JtChen2002",
+      "real_name": null,
+      "aliases": [],
+      "country": "TW",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86-secret.com/show_oc.php?id=247859",
+      "archived_url": "https://web.archive.org/web/20080317075305/http://valid.x86-secret.com:80/show_oc.php?id=247859"
+    },
+    {
+      "label": "CPU-Z HOF",
+      "url": "http://valid.x86-secret.com/records.php",
+      "archived_url": "https://web.archive.org/web/20080107035700/http://valid.x86-secret.com/records.php"
+    }
+  ],
+  "assets": [
+    {
+      "file": "1195.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1195_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1195_cpuzHof.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
