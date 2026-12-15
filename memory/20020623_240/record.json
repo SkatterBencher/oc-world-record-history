@@ -13,7 +13,8 @@
     "memory": "Samsung TCB3",
     "cooling": null
   },
-  "hero": null,
+  "hero": "240.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Aguri",
@@ -38,6 +39,11 @@
   "assets": [
     {
       "file": "24000_biwa.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "240.png",
       "type": "other",
       "caption": null
     }

@@ -1,0 +1,62 @@
+{
+  "uid": "20070529_1124",
+  "category": "memory",
+  "subcategory": [
+    "ddr3"
+  ],
+  "achieved_at": "2007-05-29",
+  "achieved_at_approximate": false,
+  "value_mhz": 1124.8,
+  "hardware": {
+    "primary": "Micron 1GB PC3-8500F",
+    "motherboard": "ASUS P5K3 Deluxe",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "1124.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "X-965",
+      "real_name": null,
+      "aliases": [],
+      "country": null,
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=202872",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z HOF",
+      "url": "http://valid.x86-secret.com/records.php",
+      "archived_url": "https://web.archive.org/web/20070530211859/http://valid.x86-secret.com/records.php"
+    }
+  ],
+  "assets": [
+    {
+      "file": "1124.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1124_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1124_cpuzHof.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR3"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 203.25,
   "hardware": {
-    "primary": null,
-    "motherboard": null,
-    "memory": null,
+    "primary": "MT-7E 128MB ALL0008",
+    "motherboard": "BH6 Rev1.2 + TurboPLL",
+    "memory": "MT-7E 128MB ALL0008",
     "cooling": null
   },
-  "hero": null,
+  "hero": "203_holichoEntry.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,9 +29,25 @@
       "label": "Holicho WCPUID",
       "url": "http://holicho.lib.net/wcpuid/wcpuid.htm",
       "archived_url": null
+    },
+    {
+      "label": "Holicho",
+      "url": "http://holicho.lib.net/wcpuid/form/img1/62.gif",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "203_holicho.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "203_holichoEntry.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],

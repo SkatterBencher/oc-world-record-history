@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 100.23,
   "hardware": {
-    "primary": null,
-    "motherboard": "VA-503+",
+    "primary": "32MB EDO",
+    "motherboard": "FIC VA-503+",
     "memory": null,
     "cooling": null
   },
+  "hero": "100.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Frag",
@@ -39,14 +41,22 @@
       "file": "100_hwbot.png",
       "type": "other",
       "caption": null
+    },
+    {
+      "file": "100.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "100_cpuz.png",
+      "type": "cpuz",
+      "caption": null
     }
   ],
-  "hero": null,
   "tags": [
     "EDO"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

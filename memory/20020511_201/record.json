@@ -1,0 +1,57 @@
+{
+  "uid": "20020511_201",
+  "category": "memory",
+  "subcategory": [
+    "ddr"
+  ],
+  "achieved_at": "2002-05-11",
+  "achieved_at_approximate": false,
+  "value_mhz": 201.48,
+  "hardware": {
+    "primary": "VM PC2100 CL2.5 128MB (VT64DD8M8PC-7)",
+    "motherboard": "EPoX EP-8K3A",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "201.png",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Kubokubo",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Kubokubo",
+      "url": "http://kubokubo.jp/memory/vm_pc2100_128mb/vm_pc2100_128mb.html",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "201-n.gif",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "20148_blog.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "201.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR"
+  ],
+  "notes": null,
+  "verified": false,
+  "submitted_by": "skatterbencher"
+}

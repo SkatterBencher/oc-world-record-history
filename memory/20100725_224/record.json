@@ -8,11 +8,13 @@
   "achieved_at_approximate": false,
   "value_mhz": 224.9,
   "hardware": {
-    "primary": null,
+    "primary": "128MB SDRAM PC133",
     "motherboard": "Gigabyte i815-ITE8712",
     "memory": null,
     "cooling": null
   },
+  "hero": "229.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Gradus",
@@ -29,13 +31,22 @@
       "archived_url": null
     }
   ],
-  "assets": [],
-  "hero": null,
+  "assets": [
+    {
+      "file": "229.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "229_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
   "tags": [
     "SDR"
   ],
   "notes": null,
-  "not_a_record": false,
   "verified": true,
   "submitted_by": "skatterbencher"
 }

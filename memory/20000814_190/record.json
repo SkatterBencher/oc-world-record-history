@@ -13,6 +13,8 @@
     "memory": "モセルVCT7 64MB",
     "cooling": "Fridge"
   },
+  "hero": "190.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "Juntake",
@@ -37,6 +39,16 @@
   "assets": [
     {
       "file": "19043_holicho.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "190.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "190_blog.png",
       "type": "other",
       "caption": null
     }

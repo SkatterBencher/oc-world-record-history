@@ -6,19 +6,26 @@
   ],
   "achieved_at": "2010-08-21",
   "achieved_at_approximate": false,
-  "value_mhz": 1534,
+  "value_mhz": 1534.4,
   "hardware": {
-    "primary": "Corsair",
-    "motherboard": null,
+    "primary": "Kingston",
+    "motherboard": "GIGABYE P55-UD6",
     "memory": null,
-    "cooling": null
+    "cooling": "Liquid Nitrogen"
   },
-  "hero": null,
+  "hero": "1534_.png",
   "not_a_record": false,
   "overclockers": [
     {
       "handle": "Marmott",
-      "real_name": null,
+      "real_name": "Benjamin Bioux",
+      "aliases": [],
+      "country": "FR",
+      "profile_url": null
+    },
+    {
+      "handle": "Benji Tshi",
+      "real_name": "Jean-Baptiste Gerard",
       "aliases": [],
       "country": "FR",
       "profile_url": null
@@ -29,9 +36,50 @@
       "label": "Hexus",
       "url": "http://hexus.net/tech/news/ram/26080-kingston-breaks-memory-speed-record/",
       "archived_url": null
+    },
+    {
+      "label": "XtremeSystems",
+      "url": "http://www.xtremesystems.org/forums/showthread.php?t=257819",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.canardpc.com/show_oc.php?id=1355669",
+      "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "1534_.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1534_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1534_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1534_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1534_hexus.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1534_xs.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "DDR3"
   ],

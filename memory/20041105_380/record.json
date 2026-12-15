@@ -13,7 +13,8 @@
     "memory": "Crucial 0275 B",
     "cooling": null
   },
-  "hero": null,
+  "hero": "380.png",
+  "not_a_record": false,
   "overclockers": [
     {
       "handle": "ま～",
@@ -28,11 +29,21 @@
       "label": "Biwa OC Ranking",
       "url": "http://www.biwa.ne.jp:80/~yok/Memory-OC-DDR2.htm",
       "archived_url": null
+    },
+    {
+      "label": "Geocities",
+      "url": "http://www.geocities.jp/bochibochiyarimasu/mem380.4.png",
+      "archived_url": null
     }
   ],
   "assets": [
     {
       "file": "38040_biwa.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "380.png",
       "type": "other",
       "caption": null
     }

@@ -8,12 +8,12 @@
   "achieved_at_approximate": false,
   "value_mhz": 1140,
   "hardware": {
-    "primary": "Micron",
-    "motherboard": null,
+    "primary": "Micron 1GB PC3-8500F",
+    "motherboard": "GIGABYTE GA-P35T-DQ6",
     "memory": null,
     "cooling": null
   },
-  "hero": null,
+  "hero": "1140.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -29,11 +29,26 @@
       "label": "CPU-Z HOF",
       "url": "http://valid.x86-secret.com:80/records.php",
       "archived_url": "https://web.archive.org/web/20081206164127/http://valid.canardpc.com:80/records.php"
+    },
+    {
+      "label": "CPU-Z",
+      "url": "https://valid.x86.fr/show_oc.php?id=203418",
+      "archived_url": null
+    },
+    {
+      "label": "CPU-Z HOF",
+      "url": "http://valid.x86-secret.com/records.php",
+      "archived_url": "https://web.archive.org/web/20070531055746/http://valid.x86-secret.com/records.php"
     }
   ],
   "assets": [
     {
-      "file": "1140_cpuz.png",
+      "file": "1140.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1140_cpuzHof.png",
       "type": "cpuz",
       "caption": null
     }
