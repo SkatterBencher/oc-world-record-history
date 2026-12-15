@@ -26,9 +26,14 @@
   ],
   "sources": [
     {
-      "label": "CPU-Z Validation",
+      "label": "CPU-Z",
       "url": "http://valid.canardpc.com/show_oc.php?id=1599098",
       "archived_url": "https://web.archive.org/web/20140911064007/http://valid.canardpc.com/show_oc.php?id=1599098"
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2236871",
+      "archived_url": null
     }
   ],
   "assets": [
@@ -40,6 +45,11 @@
     {
       "file": "416_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "416_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],

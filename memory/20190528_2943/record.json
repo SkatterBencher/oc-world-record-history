@@ -27,7 +27,7 @@
   "sources": [
     {
       "label": "CPU-Z",
-      "url": "http://valid.x86.fr/27ll9p?fbclid=IwAR2SgfnD3TWB7fmmfje3aeoLSTALZ52mLzKqpd3spYzfYjPoR_9r32jOUFE",
+      "url": "http://valid.x86.fr/27ll9p",
       "archived_url": null
     },
     {
@@ -45,6 +45,21 @@
     {
       "file": "2943_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "2943_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2943_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2943_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],

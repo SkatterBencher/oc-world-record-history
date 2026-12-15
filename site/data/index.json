@@ -10955,8 +10955,13 @@
     ],
     "sources": [
       {
-        "label": "CPU-Z Validation",
+        "label": "CPU-Z",
         "url": "https://valid.x86.fr/show_oc.php?id=198379",
+        "archived_url": null
+      },
+      {
+        "label": "Jmax-hardware",
+        "url": "https://www.jmax-hardware.com/news/wr-jmh-record-du-monde-de-frequence-ddr2.html",
         "archived_url": null
       }
     ],
@@ -10969,6 +10974,11 @@
       {
         "file": "742_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "742_jmax.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -15583,6 +15593,16 @@
         "file": "100_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "100_1.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "100_2.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -15625,8 +15645,13 @@
     ],
     "sources": [
       {
-        "label": "CPU-Z Validation",
+        "label": "CPU-Z",
         "url": "https://valid.x86.fr/show_oc.php?id=1313550",
+        "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2515021",
         "archived_url": null
       }
     ],
@@ -15639,6 +15664,11 @@
       {
         "file": "229_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "224_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -17221,6 +17251,21 @@
         "file": "1733_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "1733_3.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1733_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1733_1.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -17286,6 +17331,26 @@
       },
       {
         "file": "1800_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1800_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1800_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1800_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1800_1.jpg",
         "type": "other",
         "caption": null
       }
@@ -17465,6 +17530,31 @@
       },
       {
         "file": "1868_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1868_5.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1868_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1868_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1868_2.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1868_1.png",
         "type": "other",
         "caption": null
       }
@@ -17678,6 +17768,21 @@
         "file": "1918_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "1918_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1918_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1918_1.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -17743,6 +17848,31 @@
       },
       {
         "file": "1922_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1922_5.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1922_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1922_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1922_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1922_1.jpg",
         "type": "other",
         "caption": null
       }
@@ -17879,6 +18009,21 @@
         "file": "125_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "125_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "125_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "125_1.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -17944,6 +18089,21 @@
       },
       {
         "file": "112_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "112_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "112_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "112_1.png",
         "type": "other",
         "caption": null
       }
@@ -18013,6 +18173,31 @@
         "file": "1937_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "1937_5.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1937_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1937_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1937_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1937_1.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -18079,6 +18264,16 @@
       {
         "file": "133_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "133_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "133_1.jpg",
+        "type": "other",
         "caption": null
       }
     ],
@@ -18281,6 +18476,26 @@
         "file": "228_hwbot.png",
         "type": "other",
         "caption": null
+      },
+      {
+        "file": "228_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "228_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2282_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "228_1.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -18346,6 +18561,21 @@
       },
       {
         "file": "1950_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1950_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1950_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1950_1.png",
         "type": "other",
         "caption": null
       }
@@ -18916,6 +19146,16 @@
         "file": "2115_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2115_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2115_1.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19035,6 +19275,31 @@
         "file": "230_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "230_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "230_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "230_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "230_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "240_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19073,6 +19338,20 @@
         "aliases": [],
         "country": "TW",
         "profile_url": null
+      },
+      {
+        "handle": "Splave",
+        "real_name": "Allen Golibersuch",
+        "aliases": [],
+        "country": "US",
+        "profile_url": null
+      },
+      {
+        "handle": "John Lam",
+        "real_name": null,
+        "aliases": [],
+        "country": "HK",
+        "profile_url": null
       }
     ],
     "sources": [
@@ -19096,6 +19375,26 @@
       {
         "file": "2142_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2142_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2142_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2142_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2142_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -19159,6 +19458,16 @@
         "file": "2141_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2141_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2141_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19221,6 +19530,26 @@
         "file": "2144_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2144_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2144_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2144_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2144_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19259,6 +19588,20 @@
         "aliases": [],
         "country": "TW",
         "profile_url": null
+      },
+      {
+        "handle": "Splave",
+        "real_name": null,
+        "aliases": [],
+        "country": "US",
+        "profile_url": null
+      },
+      {
+        "handle": "John Lam",
+        "real_name": null,
+        "aliases": [],
+        "country": "HK",
+        "profile_url": null
       }
     ],
     "sources": [
@@ -19282,6 +19625,21 @@
       {
         "file": "2145_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2145_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2145_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2145_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -19402,6 +19760,31 @@
         "file": "2202_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2202_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2202_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2202_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2202_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2202_hwbot (2).png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19464,6 +19847,11 @@
         "file": "2282_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2282_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -19514,6 +19902,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2573743",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=2r9JWj2avOs",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -19525,6 +19918,26 @@
       {
         "file": "2310_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2310_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2310_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2310_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2310_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -19587,6 +20000,11 @@
       {
         "file": "1912_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1912_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -19799,6 +20217,11 @@
         "label": "CPU-Z Validation",
         "url": "https://valid.x86.fr/bpph2x",
         "archived_url": null
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2638757",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -19810,6 +20233,26 @@
       {
         "file": "445_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "445_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "445_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "445_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "445_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -20032,6 +20475,16 @@
         "file": "1919_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "1919_1.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1919_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20253,6 +20706,11 @@
         "file": "2007_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2007_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20315,6 +20773,11 @@
         "file": "2016_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2016_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20365,6 +20828,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2715533",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=IbCzKPemTkQ",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -20376,6 +20844,26 @@
       {
         "file": "2092_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2092_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2092_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2092_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2092_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -20439,6 +20927,11 @@
         "file": "2126_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2126_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20496,6 +20989,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2730093",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=GJ4hgZ1wir8",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -20507,6 +21005,11 @@
       {
         "file": "2127_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2127_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -20570,6 +21073,11 @@
         "file": "2132_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2132_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20620,6 +21128,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2740811",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=Qsk9MNBIY48",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -20631,6 +21144,11 @@
       {
         "file": "2135_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2135_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -20682,6 +21200,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2745882",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=HiJc8XGTCkk",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -20693,6 +21216,16 @@
       {
         "file": "2163_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2163_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2163_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -20756,6 +21289,11 @@
         "file": "2175_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2175_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -20817,6 +21355,11 @@
       {
         "file": "2177_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2177_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21131,6 +21674,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2799019",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=VIRLoW6GxP8",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -21142,6 +21690,26 @@
       {
         "file": "2182_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2182_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2182_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2182_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2182_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21205,6 +21773,16 @@
         "file": "2202_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2202_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2202_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21266,6 +21844,11 @@
       {
         "file": "2201_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2201_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21329,6 +21912,21 @@
         "file": "2210_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2210_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2210_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2210_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21390,6 +21988,26 @@
       {
         "file": "2215_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2215_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2215_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2215_1.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2215_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21453,6 +22071,11 @@
         "file": "2419_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2419_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21514,6 +22137,16 @@
       {
         "file": "2302_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2302_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2302_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21577,6 +22210,21 @@
         "file": "2450_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2450_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2450_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2450_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21638,6 +22286,11 @@
       {
         "file": "235_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "235_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21701,6 +22354,11 @@
         "file": "238_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "238_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21762,6 +22420,11 @@
       {
         "file": "241_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "241_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21825,6 +22488,11 @@
         "file": "242_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "242_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -21886,6 +22554,11 @@
       {
         "file": "243_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "243_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -21949,6 +22622,21 @@
         "file": "2451_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2451_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2451_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2451_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -22010,6 +22698,16 @@
       {
         "file": "2501_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2501_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2501_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -22073,6 +22771,11 @@
         "file": "2515_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2515_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -22134,6 +22837,16 @@
       {
         "file": "2594_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2594_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2594_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -22939,6 +23652,11 @@
         "file": "2630_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2630_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23000,6 +23718,16 @@
       {
         "file": "2631_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2631_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2631_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23125,6 +23853,16 @@
         "file": "2640_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2640_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2640_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23186,6 +23924,11 @@
       {
         "file": "2644_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2644_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23249,6 +23992,16 @@
         "file": "2700_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2700.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2700_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23310,6 +24063,11 @@
       {
         "file": "2699_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2699_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23373,6 +24131,16 @@
         "file": "2734_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2734_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2734_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23400,7 +24168,7 @@
       "primary": "G.SKILL F4-3200C14-8GVR",
       "motherboard": "ASRock X299 OC Formula",
       "memory": null,
-      "cooling": null
+      "cooling": "Liquid Nitrogen"
     },
     "hero": "2731.png",
     "not_a_record": false,
@@ -23410,6 +24178,20 @@
         "real_name": null,
         "aliases": [],
         "country": "TW",
+        "profile_url": null
+      },
+      {
+        "handle": "Shimizu",
+        "real_name": null,
+        "aliases": [],
+        "country": "JP",
+        "profile_url": null
+      },
+      {
+        "handle": "Kaito",
+        "real_name": null,
+        "aliases": [],
+        "country": "JP",
         "profile_url": null
       }
     ],
@@ -23434,6 +24216,26 @@
       {
         "file": "2731_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2731_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2731_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2731_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2731_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23496,6 +24298,21 @@
       {
         "file": "2750_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2750_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2750_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2750_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23636,6 +24453,11 @@
         "file": "2764_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2764_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23700,6 +24522,16 @@
         "file": "2765_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2765_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2765_1.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23761,6 +24593,11 @@
       {
         "file": "2771_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2771_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23826,6 +24663,11 @@
         "file": "2770_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2770_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -23887,6 +24729,11 @@
       {
         "file": "2782_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2782_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -23950,6 +24797,16 @@
         "file": "2791_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2791_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2791_hwbot'.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24011,6 +24868,16 @@
       {
         "file": "2804_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2804_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2804_1.jpg",
+        "type": "other",
         "caption": null
       }
     ],
@@ -24074,6 +24941,11 @@
         "file": "2817_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2817_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24135,6 +25007,26 @@
       {
         "file": "2863_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2863_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2863_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2863_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2863_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -24198,6 +25090,11 @@
         "file": "2868_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2868_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24260,6 +25157,21 @@
         "file": "2879_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2879_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2879_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2879_1.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24303,7 +25215,7 @@
     "sources": [
       {
         "label": "CPU-Z",
-        "url": "http://valid.x86.fr/27ll9p?fbclid=IwAR2SgfnD3TWB7fmmfje3aeoLSTALZ52mLzKqpd3spYzfYjPoR_9r32jOUFE",
+        "url": "http://valid.x86.fr/27ll9p",
         "archived_url": null
       },
       {
@@ -24321,6 +25233,21 @@
       {
         "file": "2943_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2943_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2943_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2943_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -24386,6 +25313,11 @@
         "file": "2901_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2901_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24450,6 +25382,16 @@
         "file": "2950_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2950_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2950_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24511,6 +25453,16 @@
       {
         "file": "3008_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "3008_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "3008_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -24708,6 +25660,11 @@
         "file": "3018_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "3018_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -24836,6 +25793,36 @@
       {
         "file": "245_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "245_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "245_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "245_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "245_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2454.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "245_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -25105,6 +26092,11 @@
         "file": "3453_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "3553_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -25166,6 +26158,11 @@
       {
         "file": "3536_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "3536_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -25231,6 +26228,16 @@
         "file": "3578_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "3578_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "3578_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -25294,6 +26301,11 @@
       {
         "file": "3600_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "3600_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -25491,6 +26503,36 @@
         "file": "250_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "250_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "250_5.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "250_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "250_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "250_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "250_2.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -25552,6 +26594,11 @@
       {
         "file": "257_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "257_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -25870,6 +26917,11 @@
         "file": "4335_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "4335_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -25931,6 +26983,11 @@
       {
         "file": "4352_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "4352_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -25994,6 +27051,21 @@
         "file": "140_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "2598036.bmp",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "140_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2598036.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -26055,6 +27127,36 @@
       {
         "file": "150_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "2598356.bmp",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "150_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "150_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "150_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "150_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "2598356.jpg",
+        "type": "other",
         "caption": null
       }
     ],
@@ -26336,6 +27438,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5025084",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=5as3BNBuXvI",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -26347,6 +27454,16 @@
       {
         "file": "5111_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5111_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "5111_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -26469,6 +27586,11 @@
         "file": "5254_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "5254_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -26519,6 +27641,11 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5039512",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=h1WJX9E4IiY",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -26530,6 +27657,11 @@
       {
         "file": "5300_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5300_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -26751,6 +27883,11 @@
       {
         "file": "5564_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5564_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -27109,6 +28246,16 @@
         "label": "HWBOT",
         "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/5174984",
         "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/shorts/Cmhn2owm7Lo ",
+        "archived_url": null
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/shorts/CJNtzKkWbnI ",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -27120,6 +28267,11 @@
       {
         "file": "5567_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5567_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -27182,6 +28334,16 @@
       {
         "file": "5612_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5612_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "5612_hwbot.png",
+        "type": "other",
         "caption": null
       }
     ],
@@ -27660,6 +28822,16 @@
         "file": "5613_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "5613_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "5613_hwbot.png",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -27723,6 +28895,16 @@
       {
         "file": "5626_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "5626_hwbot.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "5626_1.jpg",
+        "type": "other",
         "caption": null
       }
     ],
@@ -28878,6 +30060,11 @@
         "file": "6020_cpuz.png",
         "type": "cpuz",
         "caption": null
+      },
+      {
+        "file": "6020_1.jpg",
+        "type": "other",
+        "caption": null
       }
     ],
     "tags": [
@@ -28939,6 +30126,21 @@
       {
         "file": "6032_cpuz.png",
         "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "6032_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6032_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "6032_3.jpg",
+        "type": "other",
         "caption": null
       }
     ],
@@ -29129,7 +30331,7 @@
         "caption": null
       },
       {
-        "file": "6053_cpuz.png",
+        "file": "6053_cpuz2.png",
         "type": "cpuz",
         "caption": null
       }

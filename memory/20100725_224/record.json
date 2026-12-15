@@ -26,8 +26,13 @@
   ],
   "sources": [
     {
-      "label": "CPU-Z Validation",
+      "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=1313550",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2515021",
       "archived_url": null
     }
   ],
@@ -40,6 +45,11 @@
     {
       "file": "229_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "224_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],

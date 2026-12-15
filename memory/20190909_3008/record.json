@@ -46,6 +46,16 @@
       "file": "3008_cpuz.png",
       "type": "cpuz",
       "caption": null
+    },
+    {
+      "file": "3008_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "3008_hwbot.png",
+      "type": "other",
+      "caption": null
     }
   ],
   "tags": [

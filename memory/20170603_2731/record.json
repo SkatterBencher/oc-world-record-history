@@ -11,7 +11,7 @@
     "primary": "G.SKILL F4-3200C14-8GVR",
     "motherboard": "ASRock X299 OC Formula",
     "memory": null,
-    "cooling": null
+    "cooling": "Liquid Nitrogen"
   },
   "hero": "2731.png",
   "not_a_record": false,
@@ -21,6 +21,20 @@
       "real_name": null,
       "aliases": [],
       "country": "TW",
+      "profile_url": null
+    },
+    {
+      "handle": "Shimizu",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
+      "profile_url": null
+    },
+    {
+      "handle": "Kaito",
+      "real_name": null,
+      "aliases": [],
+      "country": "JP",
       "profile_url": null
     }
   ],
@@ -45,6 +59,26 @@
     {
       "file": "2731_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "2731_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2731_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2731_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2731_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],
