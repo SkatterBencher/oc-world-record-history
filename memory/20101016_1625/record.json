@@ -18,7 +18,7 @@
   "overclockers": [
     {
       "handle": "_mat_",
-      "real_name": null,
+      "real_name": "Matthias Zronek",
       "aliases": [],
       "country": "AT",
       "profile_url": null
@@ -28,6 +28,11 @@
     {
       "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=1435533",
+      "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2144393",
       "archived_url": null
     }
   ],

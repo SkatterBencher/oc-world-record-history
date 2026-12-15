@@ -34,6 +34,11 @@
       "label": "HWBOT",
       "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2745882",
       "archived_url": null
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/watch?v=HiJc8XGTCkk",
+      "archived_url": null
     }
   ],
   "assets": [
@@ -45,6 +50,16 @@
     {
       "file": "2163_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "2163_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2163_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],

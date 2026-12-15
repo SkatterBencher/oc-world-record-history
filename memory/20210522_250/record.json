@@ -46,6 +46,36 @@
       "file": "250_cpuz.png",
       "type": "cpuz",
       "caption": null
+    },
+    {
+      "file": "250_hwbot.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_5.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_4.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "250_2.jpg",
+      "type": "other",
+      "caption": null
     }
   ],
   "tags": [

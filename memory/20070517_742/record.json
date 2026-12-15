@@ -26,8 +26,13 @@
   ],
   "sources": [
     {
-      "label": "CPU-Z Validation",
+      "label": "CPU-Z",
       "url": "https://valid.x86.fr/show_oc.php?id=198379",
+      "archived_url": null
+    },
+    {
+      "label": "Jmax-hardware",
+      "url": "https://www.jmax-hardware.com/news/wr-jmh-record-du-monde-de-frequence-ddr2.html",
       "archived_url": null
     }
   ],
@@ -40,6 +45,11 @@
     {
       "file": "742_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "742_jmax.png",
+      "type": "other",
       "caption": null
     }
   ],

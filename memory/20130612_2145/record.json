@@ -22,6 +22,20 @@
       "aliases": [],
       "country": "TW",
       "profile_url": null
+    },
+    {
+      "handle": "Splave",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    },
+    {
+      "handle": "John Lam",
+      "real_name": null,
+      "aliases": [],
+      "country": "HK",
+      "profile_url": null
     }
   ],
   "sources": [
@@ -45,6 +59,21 @@
     {
       "file": "2145_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "2145_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2145_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "2145_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],

@@ -46,6 +46,11 @@
       "file": "2201_cpuz.png",
       "type": "cpuz",
       "caption": null
+    },
+    {
+      "file": "2201_hwbot.png",
+      "type": "other",
+      "caption": null
     }
   ],
   "tags": [

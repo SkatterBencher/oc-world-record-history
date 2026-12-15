@@ -29,6 +29,11 @@
       "label": "CPU-Z Validation",
       "url": "https://valid.x86.fr/bpph2x",
       "archived_url": null
+    },
+    {
+      "label": "HWBOT",
+      "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2638757",
+      "archived_url": null
     }
   ],
   "assets": [
@@ -40,6 +45,26 @@
     {
       "file": "445_cpuz.png",
       "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "445_1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "445_2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "445_3.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "445_hwbot.png",
+      "type": "other",
       "caption": null
     }
   ],
