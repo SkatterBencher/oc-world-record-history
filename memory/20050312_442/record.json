@@ -14,7 +14,7 @@
     "cooling": null
   },
   "hero": null,
-  "not_a_record": false,
+  "not_a_record": true,
   "overclockers": [
     {
       "handle": "Bjoern Karl",
@@ -46,7 +46,7 @@
   "tags": [
     "DDR"
   ],
-  "notes": null,
+  "notes": "Not counted as a record. The validation shows noname PC3200 at 442.2 MHz 2.5-3-3-8 (1:1, CPU/5) on an Athlon 64 at 442 HTT x5, a 76 MHz jump over the previous 366 MHz record. Later DDR records (405.7 MHz in March 2005 up to 441.6 MHz in 2012) stay below it, and 442 MHz was not passed until 2014, so the community never counted it. Most likely CPU-Z 1.27 misreported the Athlon 64 memory divider.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
