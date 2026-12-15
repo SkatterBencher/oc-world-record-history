@@ -1,0 +1,52 @@
+{
+  "uid": "20050312_442",
+  "category": "memory",
+  "subcategory": [
+    "ddr"
+  ],
+  "achieved_at": "2005-03-12",
+  "achieved_at_approximate": false,
+  "value_mhz": 442.2,
+  "hardware": {
+    "primary": "2x 512MB (PC3200)",
+    "motherboard": "ASUS A8N-SLI Deluxe",
+    "memory": null,
+    "cooling": null
+  },
+  "hero": null,
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Bjoern Karl",
+      "real_name": null,
+      "aliases": [],
+      "country": null,
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "CPU-Z",
+      "url": "http://valid.x86-secret.com/show_oc.php?id=6470",
+      "archived_url": "https://web.archive.org/web/20051123082610/http://valid.x86-secret.com:80/show_oc.php?id=6470"
+    },
+    {
+      "label": "CPU-Z HOF",
+      "url": "http://valid.x86-secret.com/records.php",
+      "archived_url": "https://web.archive.org/web/20050407220844/http://valid.x86-secret.com/records.php"
+    }
+  ],
+  "assets": [
+    {
+      "file": "442_cpuz.png",
+      "type": "cpuz",
+      "caption": null
+    }
+  ],
+  "tags": [
+    "DDR"
+  ],
+  "notes": null,
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

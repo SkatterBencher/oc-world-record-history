@@ -9030,46 +9030,46 @@
     "_genuine_in": []
   },
   {
-    "uid": "20050322_405",
+    "uid": "20050312_442",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
-    "achieved_at": "2005-03-22",
+    "achieved_at": "2005-03-12",
     "achieved_at_approximate": false,
-    "value_mhz": 405.7,
+    "value_mhz": 442.2,
     "hardware": {
-      "primary": "256MB (PC4800)",
-      "motherboard": null,
+      "primary": "2x 512MB (PC3200)",
+      "motherboard": "ASUS A8N-SLI Deluxe",
       "memory": null,
       "cooling": null
     },
-    "hero": "405.png",
+    "hero": null,
     "not_a_record": false,
     "overclockers": [
       {
-        "handle": "Tanuki",
+        "handle": "Bjoern Karl",
         "real_name": null,
         "aliases": [],
-        "country": "JP",
+        "country": null,
         "profile_url": null
       }
     ],
     "sources": [
       {
-        "label": "CPU-Z Validation",
-        "url": "https://valid.x86.fr/show_oc.php?id=7928",
-        "archived_url": null
+        "label": "CPU-Z",
+        "url": "http://valid.x86-secret.com/show_oc.php?id=6470",
+        "archived_url": "https://web.archive.org/web/20051123082610/http://valid.x86-secret.com:80/show_oc.php?id=6470"
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20050407220844/http://valid.x86-secret.com/records.php"
       }
     ],
     "assets": [
       {
-        "file": "405.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "405_cpuz.png",
+        "file": "442_cpuz.png",
         "type": "cpuz",
         "caption": null
       }
@@ -9080,7 +9080,7 @@
     "notes": null,
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20050322_405/",
+    "_asset_base": "/assets/memory/20050312_442/",
     "_genuine_overall": false,
     "_genuine_in": [
       "ddr"
@@ -10177,6 +10177,68 @@
     "verified": true,
     "submitted_by": "skatterbencher",
     "_asset_base": "/assets/memory/20060908_697/",
+    "_genuine_overall": true,
+    "_genuine_in": [
+      "ddr2"
+    ]
+  },
+  {
+    "uid": "20060909_700",
+    "category": "memory",
+    "subcategory": [
+      "ddr2"
+    ],
+    "achieved_at": "2006-09-09",
+    "achieved_at_approximate": false,
+    "value_mhz": 700,
+    "hardware": {
+      "primary": "G.Skill 512MB (PC2-6400)",
+      "motherboard": "ASUS P5B Deluxe",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "700.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "EC Chen",
+        "real_name": null,
+        "aliases": [],
+        "country": null,
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=119774",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z HOF",
+        "url": "http://valid.x86-secret.com/records.php",
+        "archived_url": "https://web.archive.org/web/20061023032052/http://valid.x86-secret.com/records.php"
+      }
+    ],
+    "assets": [
+      {
+        "file": "700.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "700_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR2"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20060909_700/",
     "_genuine_overall": true,
     "_genuine_in": [
       "ddr2"
@@ -11423,7 +11485,7 @@
       "memory": null,
       "cooling": null
     },
-    "hero": "1140.png",
+    "hero": "1140_2.png",
     "not_a_record": false,
     "overclockers": [
       {
@@ -11459,6 +11521,16 @@
       },
       {
         "file": "1140_cpuzHof.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "1140_2.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "1140_cpuz.png",
         "type": "cpuz",
         "caption": null
       }
@@ -15583,63 +15655,6 @@
     ]
   },
   {
-    "uid": "20100906_406",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2010-09-06",
-    "achieved_at_approximate": false,
-    "value_mhz": 406.4,
-    "hardware": {
-      "primary": "512MB (4800)",
-      "motherboard": "DFI LP NF4 Series",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "406.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "TaPaKaH",
-        "real_name": null,
-        "aliases": [],
-        "country": "LV",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "https://valid.x86.fr/show_oc.php?id=1378852",
-        "archived_url": "https://web.archive.org/web/20140618055325/http://valid.canardpc.com:80/show_oc.php?id=1378852"
-      }
-    ],
-    "assets": [
-      {
-        "file": "406.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "406_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20100906_406/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
     "uid": "20100923_8242",
     "category": "cpu",
     "subcategory": [],
@@ -16137,63 +16152,6 @@
     "_genuine_overall": true,
     "_genuine_in": [
       "igp-cpu"
-    ]
-  },
-  {
-    "uid": "20110116_416",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2011-01-16",
-    "achieved_at_approximate": false,
-    "value_mhz": 416.9,
-    "hardware": {
-      "primary": "G.SKILL",
-      "motherboard": "DFI LANParty UT nF4 SLI-DR Venus",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "416.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "MaSell",
-        "real_name": null,
-        "aliases": [],
-        "country": "PL",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "http://valid.canardpc.com/show_oc.php?id=1599098",
-        "archived_url": "https://web.archive.org/web/20140911064007/http://valid.canardpc.com/show_oc.php?id=1599098"
-      }
-    ],
-    "assets": [
-      {
-        "file": "416.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "416_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20110116_416/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
     ]
   },
   {
@@ -17668,63 +17626,6 @@
     ]
   },
   {
-    "uid": "20120415_417",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2012-04-15",
-    "achieved_at_approximate": false,
-    "value_mhz": 417,
-    "hardware": {
-      "primary": "512MB (4600)",
-      "motherboard": "DFI LP NF4 Series",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "417.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "cold_redcobra",
-        "real_name": null,
-        "aliases": [],
-        "country": null,
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "https://valid.x86.fr/show_oc.php?id=2332673",
-        "archived_url": "https://web.archive.org/web/20220607214521/https://valid.x86.fr/show_oc.php?id=2332673"
-      }
-    ],
-    "assets": [
-      {
-        "file": "417.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "417_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20120415_417/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
     "uid": "20120511_1918",
     "category": "memory",
     "subcategory": [
@@ -18057,120 +17958,6 @@
     "_genuine_overall": false,
     "_genuine_in": [
       "edo"
-    ]
-  },
-  {
-    "uid": "20120819_440",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2012-08-19",
-    "achieved_at_approximate": false,
-    "value_mhz": 440.5,
-    "hardware": {
-      "primary": "Team Group",
-      "motherboard": "DFI LP NF4 Series",
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "440.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "I.nfraR.ed",
-        "real_name": null,
-        "aliases": [],
-        "country": "BG",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "https://valid.x86.fr/show_oc.php?id=2482084",
-        "archived_url": "https://web.archive.org/web/20140612180701/http://valid.canardpc.com:80/show_oc.php?id=2482084"
-      }
-    ],
-    "assets": [
-      {
-        "file": "440.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "440_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20120819_440/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
-    ]
-  },
-  {
-    "uid": "20120824_441",
-    "category": "memory",
-    "subcategory": [
-      "ddr"
-    ],
-    "achieved_at": "2012-08-24",
-    "achieved_at_approximate": false,
-    "value_mhz": 441.6,
-    "hardware": {
-      "primary": "256MB DDR",
-      "motherboard": null,
-      "memory": null,
-      "cooling": null
-    },
-    "hero": "441.png",
-    "not_a_record": false,
-    "overclockers": [
-      {
-        "handle": "Christian Ney",
-        "real_name": null,
-        "aliases": [],
-        "country": "CH",
-        "profile_url": null
-      }
-    ],
-    "sources": [
-      {
-        "label": "CPU-Z Validation",
-        "url": "https://valid.x86.fr/show_oc.php?id=2488442",
-        "archived_url": "https://web.archive.org/web/20140705172902/http://valid.canardpc.com/show_oc.php?id=2488442"
-      }
-    ],
-    "assets": [
-      {
-        "file": "441.png",
-        "type": "other",
-        "caption": null
-      },
-      {
-        "file": "441_cpuz.png",
-        "type": "cpuz",
-        "caption": null
-      }
-    ],
-    "tags": [
-      "DDR"
-    ],
-    "notes": null,
-    "verified": true,
-    "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20120824_441/",
-    "_genuine_overall": false,
-    "_genuine_in": [
-      "ddr"
     ]
   },
   {

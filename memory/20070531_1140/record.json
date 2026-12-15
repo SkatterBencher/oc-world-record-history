@@ -13,7 +13,7 @@
     "memory": null,
     "cooling": null
   },
-  "hero": "1140.png",
+  "hero": "1140_2.png",
   "not_a_record": false,
   "overclockers": [
     {
@@ -49,6 +49,16 @@
     },
     {
       "file": "1140_cpuzHof.png",
+      "type": "cpuz",
+      "caption": null
+    },
+    {
+      "file": "1140_2.png",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "1140_cpuz.png",
       "type": "cpuz",
       "caption": null
     }
