@@ -6,7 +6,7 @@
   "achieved_at_approximate": false,
   "value_mhz": 8179.89,
   "hardware": {
-    "primary": "Intel Celeron D 360",
+    "primary": "Intel Pentium 4 631",
     "motherboard": "ASUS Commando",
     "memory": null,
     "cooling": "Liquid Nitrogen"
