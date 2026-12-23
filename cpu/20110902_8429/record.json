@@ -65,6 +65,11 @@
       "label": "YouTube",
       "url": "https://www.youtube.com/watch?v=UKN4VMOenNM",
       "archived_url": null
+    },
+    {
+      "label": "Overclockers.com",
+      "url": "https://www.overclockers.com/amd-fx-bulldozer-breaks-cpu-frequency-world-record/",
+      "archived_url": null
     }
   ],
   "assets": [
@@ -85,6 +90,71 @@
     },
     {
       "file": "image_id_653998.jpeg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "223C-Probe.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "8.140MHz-at-1.944V.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "8GHz-Bulldozer1.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Bulldozer-OC-Voltages-Freqs-VID.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Cooling-Apparatus.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Custom-Fabricated-Motherboard-Box-Fog-Retention-Mechanism-on-LN2.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Fog-After-Installing-LHe-Feed.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Fog-Plume-Used-to-Judge-Flowrate-of-LHe.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "LHe-Coolant-Hose-and-Pipe.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "LN2-Evaporator.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Motherboard-bowing-from-extreme-temperatures.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Starting-Flow-of-LHe.jpg",
+      "type": "other",
+      "caption": null
+    },
+    {
+      "file": "Welcome-to-AMD-HQ.jpg",
       "type": "other",
       "caption": null
     }
