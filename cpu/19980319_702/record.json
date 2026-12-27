@@ -3,7 +3,7 @@
   "category": "cpu",
   "subcategory": [],
   "achieved_at": "1998-03-19",
-  "achieved_at_approximate": true,
+  "achieved_at_approximate": false,
   "value_mhz": 702,
   "hardware": {
     "primary": "Intel Pentium II",
@@ -31,6 +31,11 @@
   ],
   "sources": [
     {
+      "label": "Intel keynote transcript",
+      "url": "https://www.intel.com/pressroom/archive/speeches/ay031998.htm",
+      "archived_url": "https://web.archive.org/web/19990202103311/http://www1.intel.com/pressroom/archive/speeches/ay031998.htm"
+    },
+    {
       "label": "Tech Monitor (April 1998)",
       "url": "https://techmonitor.ai/?p=76953",
       "archived_url": null
@@ -55,7 +60,7 @@
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo by Albert Yu at CeBIT 98, using a lab sample and an animated underwater scene. HPCwire, citing Reuters, says a speed-measuring program showed 702 MHz afterwards. Tech Monitor says the system used KryoTech cooling. The exact day is unknown; the date is the opening day of the fair (19-25 March 1998).",
+  "notes": "Vendor demo during Albert Yu's CeBIT 98 keynote, using a specially selected 0.25 micron Pentium II and an animated underwater scene. Yu says 700 MHz on stage; HPCwire (citing Reuters), heise and Tech Monitor give 702 MHz. Tech Monitor says the system used KryoTech cooling.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }

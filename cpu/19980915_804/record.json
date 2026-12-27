@@ -1,17 +1,17 @@
 {
-  "uid": "19980915_800",
+  "uid": "19980915_804",
   "category": "cpu",
   "subcategory": [],
   "achieved_at": "1998-09-15",
   "achieved_at_approximate": false,
-  "value_mhz": 800,
+  "value_mhz": 804,
   "hardware": {
     "primary": "Intel Pentium II",
     "motherboard": null,
     "memory": null,
     "cooling": null
   },
-  "hero": "800_pcwatch.jpg",
+  "hero": "804_pcwatch.jpg",
   "not_a_record": false,
   "overclockers": [
     {
@@ -23,6 +23,11 @@
     }
   ],
   "sources": [
+    {
+      "label": "Intel keynote transcript",
+      "url": "https://www.intel.com/pressroom/archive/speeches/ay091598.htm",
+      "archived_url": "https://web.archive.org/web/19990506005041/http://www.intel.com/pressroom/archive/speeches/ay091598.htm"
+    },
     {
       "label": "PC Watch (September 1998)",
       "url": "https://pc.watch.impress.co.jp/docs/article/980916/kaigai01.htm",
@@ -41,15 +46,15 @@
   ],
   "assets": [
     {
-      "file": "800_pcwatch.jpg",
+      "file": "804_pcwatch.jpg",
       "type": "photo",
-      "caption": "Pentium II running at 800 MHz on stage at the Intel Developer Forum"
+      "caption": "The Pentium II demo on stage at the Intel Developer Forum"
     }
   ],
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. PC Watch gives 800 MHz; iXBT says \"about 800 MHz\". The exact frequency and cooling are not known.",
+  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. In Intel's transcript the speed is raised live from 765 MHz until Yu reads out 804 MHz, then a banking application prototype is run. PC Watch gives 800 MHz and iXBT \"about 800 MHz\". The cooling is not known.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
