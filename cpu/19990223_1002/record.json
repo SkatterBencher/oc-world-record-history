@@ -1,0 +1,65 @@
+{
+  "uid": "19990223_1002",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1999-02-23",
+  "achieved_at_approximate": false,
+  "value_mhz": 1002,
+  "hardware": {
+    "primary": "Intel Pentium III",
+    "motherboard": null,
+    "memory": null,
+    "cooling": "Liquid Nitrogen"
+  },
+  "hero": "996_pcwatch.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Intel",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Intel press release",
+      "url": "https://www.intel.com/pressroom/archive/releases/1999/cn22399d.htm",
+      "archived_url": "https://web.archive.org/web/20260307125016/https://www.intel.com/pressroom/archive/releases/1999/cn22399d.htm"
+    },
+    {
+      "label": "The Register",
+      "url": "https://www.theregister.co.uk/1999/02/23/yu_demonstrates_1ghz_chip_talks/",
+      "archived_url": "https://web.archive.org/web/20121003003104/http://www.theregister.co.uk/1999/02/23/yu_demonstrates_1ghz_chip_talks/"
+    },
+    {
+      "label": "PC Watch",
+      "url": "https://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420011222/http://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm"
+    },
+    {
+      "label": "Microprocessor Report",
+      "url": "https://www.cecs.uci.edu/~papers/mpr/MPR/19990329/130404.pdf",
+      "archived_url": "https://web.archive.org/web/20221219034554/https://www.cecs.uci.edu/~papers/mpr/MPR/19990329/130404.pdf"
+    },
+    {
+      "label": "Computable",
+      "url": "https://www.computable.nl/?p=166214",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "996_pcwatch.jpg",
+      "type": "photo",
+      "caption": "Demo screen at 996 MHz; PC Watch says it reached 1,002 MHz after this photo"
+    }
+  ],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Vendor demo with a 0.25 micron Pentium III during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. Microprocessor Report says it held 1.002 GHz for only a few seconds. Intel only mentions special cooling; a spokesperson told Computable it was liquid nitrogen.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
