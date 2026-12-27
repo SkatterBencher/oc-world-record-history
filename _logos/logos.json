@@ -1,0 +1,188 @@
+{
+  "3dfx": {
+    "file": "3dfx.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:3dfx_logo.svg",
+    "author": "3dfx Interactive, Inc.",
+    "license": "Public domain"
+  },
+  "abit": {
+    "file": "abit.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:ABIT_Logo.svg",
+    "author": "Universal Abit",
+    "license": "Public domain"
+  },
+  "adata": {
+    "file": "adata.png",
+    "source": "https://commons.wikimedia.org/wiki/File:ADATA_Technology_logo_svg.png",
+    "author": "ADATA Technology",
+    "license": "CC BY 2.5"
+  },
+  "amd": {
+    "file": "amd.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Logo.svg",
+    "author": "Advanced Micro Devices, Inc.",
+    "license": "Public domain"
+  },
+  "aopen": {
+    "file": "aopen.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AOpen_logo_20060707.svg",
+    "author": "AOpen, Inc.",
+    "license": "Public domain"
+  },
+  "asrock": {
+    "file": "asrock.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:ASRock_logo.svg",
+    "author": "Original: ASRock Vectorization: Carnby",
+    "license": "Public domain"
+  },
+  "asus": {
+    "file": "asus.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:ASUS_Corporate_Logo.svg",
+    "author": "Asus",
+    "license": "Public domain"
+  },
+  "ati": {
+    "file": "ati.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:ATI_Technologies_(logo).svg",
+    "author": "Brad Walker, ATI Technologies",
+    "license": "Public domain"
+  },
+  "corsair": {
+    "file": "corsair.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corsair_2020_logo.svg",
+    "author": "Corsair",
+    "license": "Public domain"
+  },
+  "crucial": {
+    "file": "crucial.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Crucial_Logo.png",
+    "author": "Micron Technology, Inc.",
+    "license": "Public domain"
+  },
+  "dfi": {
+    "file": "dfi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dfi-logo.svg",
+    "author": "DFI",
+    "license": "Public domain"
+  },
+  "epox": {
+    "file": "epox.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:EPoX_wordmark.svg",
+    "author": "EPoX Ltd.",
+    "license": "Public domain"
+  },
+  "evga": {
+    "file": "evga.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Evga_logo.svg",
+    "author": "Evga Corporation",
+    "license": "Public domain"
+  },
+  "fic": {
+    "file": "fic.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:First_International_Computer_2022_logo.svg",
+    "author": "First International Computer, Inc",
+    "license": "Public domain"
+  },
+  "foxconn": {
+    "file": "foxconn.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Foxconn_logo.svg",
+    "author": "Foxconn",
+    "license": "Public domain"
+  },
+  "gigabyte": {
+    "file": "gigabyte.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gigabyte_Technology_Logo.svg",
+    "author": "",
+    "license": "Public domain"
+  },
+  "hyundai": {
+    "file": "hyundai.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_logo_(english).svg",
+    "author": "Hyundai Group",
+    "license": "Public domain"
+  },
+  "infineon": {
+    "file": "infineon.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Infineon-Logo.svg",
+    "author": "Infineon Technologies AG",
+    "license": "Public domain"
+  },
+  "intel": {
+    "file": "intel.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Intel_logo_2023.svg",
+    "author": "Intel",
+    "license": "Public domain"
+  },
+  "kingston": {
+    "file": "kingston.png",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87_Kingston_WhiteHead_Black.png",
+    "author": "Nzest1981",
+    "license": "Public domain"
+  },
+  "matrox": {
+    "file": "matrox.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Matrox_Electronic_Systems_logo.svg",
+    "author": "",
+    "license": "Public domain"
+  },
+  "micron": {
+    "file": "micron.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Micron_Technology_logo_2024.svg",
+    "author": "Micron Technology, Inc.",
+    "license": "Public domain"
+  },
+  "msi": {
+    "file": "msi.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Micro-Star_International_logo2020.svg",
+    "author": "MSI",
+    "license": "Public domain"
+  },
+  "mushkin": {
+    "file": "mushkin.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mushkin_logo.svg",
+    "author": "Mushkin Enhanced MFG",
+    "license": "Public domain"
+  },
+  "nvidia": {
+    "file": "nvidia.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_logo.svg",
+    "author": "Nvidia",
+    "license": "Apache License 2.0"
+  },
+  "ocz": {
+    "file": "ocz.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:OCZ_Technology_Logo.svg",
+    "author": "OCZ Technology",
+    "license": "Public domain"
+  },
+  "patriot": {
+    "file": "patriot.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Patriot_Memory_2012_logo.svg",
+    "author": "Patriot Memory, Inc.",
+    "license": "Public domain"
+  },
+  "rendition": {
+    "file": "rendition.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rendition_logo.svg",
+    "author": "Rendition, Inc.",
+    "license": "Public domain"
+  },
+  "samsung": {
+    "file": "samsung.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samsung_wordmark.svg",
+    "author": "Samsung",
+    "license": "Public domain"
+  },
+  "shuttle": {
+    "file": "shuttle.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shuttle_logo.svg",
+    "author": "Shuttle europe",
+    "license": "CC BY-SA 3.0"
+  },
+  "sk-hynix": {
+    "file": "sk-hynix.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:SK_Hynix.svg",
+    "author": "SK Hynix Inc.",
+    "license": "Public domain"
+  }
+}

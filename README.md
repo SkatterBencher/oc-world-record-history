@@ -18,10 +18,12 @@ oc-world-record-history/
 ├── _template/              # Copy this to create a new record
 ├── _schema/                # JSON schema for validation
 ├── site/                   # Static frontend (deployed to GitHub Pages)
-├── build.py                # Generates site/data/, record pages (site/r/) and preview cards
+├── build.py                # Generates site/data/, record and profile pages, and preview cards
+├── profiles.py             # Groups records by overclocker, vendor and country (used by build.py)
 ├── share_cards.py          # Renders 1200×630 social preview images (used by build.py)
 ├── _fonts/                 # OFL fonts used to render preview cards
 ├── _flags/                 # Twemoji country flags used on preview cards (CC-BY 4.0)
+├── _logos/                 # Vendor logos used on the vendor pages
 └── CONTRIBUTING.md         # How to submit records
 ```
 
