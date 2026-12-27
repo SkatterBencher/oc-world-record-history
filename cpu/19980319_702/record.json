@@ -54,13 +54,18 @@
       "label": "heise online",
       "url": "https://www.heise.de/news/CeBIT-1998-Die-Computermesse-der-grossen-Versprechen-183208.html",
       "archived_url": "https://web.archive.org/web/20091126203627/http://www.heise.de/newsticker/meldung/CeBIT-1998-Die-Computermesse-der-grossen-Versprechen-183208.html"
+    },
+    {
+      "label": "KryoTech Super-G Q&A",
+      "url": "http://www.kryotech.com/articles/sgQA.asp",
+      "archived_url": "https://web.archive.org/web/19991109063446/http://www.kryotech.com/articles/sgQA.asp"
     }
   ],
   "assets": [],
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo during Albert Yu's CeBIT 98 keynote, using a specially selected 0.25 micron Pentium II and an animated underwater scene. Yu says 700 MHz on stage; HPCwire (citing Reuters), heise and Tech Monitor give 702 MHz. Tech Monitor says the system used KryoTech cooling.",
+  "notes": "Vendor demo during Albert Yu's CeBIT 98 keynote, using a specially selected 0.25 micron Pentium II and an animated underwater scene. Yu says 700 MHz on stage; HPCwire (citing Reuters), heise and Tech Monitor give 702 MHz. Tech Monitor says the system used KryoTech cooling, and KryoTech says Intel used its prototype coolers at CeBIT.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }

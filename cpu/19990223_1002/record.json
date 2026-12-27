@@ -62,6 +62,11 @@
       "label": "ASCII",
       "url": "https://ascii.jp/elem/000/000/314/314810/",
       "archived_url": "https://web.archive.org/web/20180112165324/http://ascii.jp/elem/000/000/314/314810/"
+    },
+    {
+      "label": "KryoTech Super-G Q&A",
+      "url": "http://www.kryotech.com/articles/sgQA.asp",
+      "archived_url": "https://web.archive.org/web/19991109063446/http://www.kryotech.com/articles/sgQA.asp"
     }
   ],
   "assets": [
@@ -79,7 +84,7 @@
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo with a 0.25 micron Pentium III during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. In Intel's transcript the speed is raised live from 900 to 1002 MHz. Microprocessor Report says it held 1.002 GHz for only a few seconds. Intel's press release only mentions special cooling; a spokesperson told Computable it was liquid nitrogen.",
+  "notes": "Vendor demo with a 0.25 micron Pentium III during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. In Intel's transcript the speed is raised live from 900 to 1002 MHz. Microprocessor Report says it held 1.002 GHz for only a few seconds. Intel's press release only mentions special cooling; a spokesperson told Computable it was liquid nitrogen. KryoTech says the machine was hidden behind a curtain, and that Intel said the cooling was not KryoTech's.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
