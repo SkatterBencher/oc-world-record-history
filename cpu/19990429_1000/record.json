@@ -1,0 +1,72 @@
+{
+  "uid": "19990429_1000",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1999-04-29",
+  "achieved_at_approximate": false,
+  "value_mhz": 1000,
+  "hardware": {
+    "primary": "AMD K7",
+    "motherboard": null,
+    "memory": null,
+    "cooling": "Single Stage"
+  },
+  "hero": "1000_superg.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Kryotech",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    },
+    {
+      "handle": "AMD",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "KryoTech press release",
+      "url": "http://www.kryotech.com/articles/sgpress1.asp",
+      "archived_url": "https://web.archive.org/web/19990508092059/http://www.kryotech.com/articles/sgpress1.asp"
+    },
+    {
+      "label": "KryoTech Super-G Q&A",
+      "url": "http://www.kryotech.com/articles/sgQA.asp",
+      "archived_url": "https://web.archive.org/web/19991109063446/http://www.kryotech.com/articles/sgQA.asp"
+    },
+    {
+      "label": "HPCwire",
+      "url": "https://www.hpcwire.com/1999/05/07/kryotech-amd-demonstrate-gigahertz-computer/",
+      "archived_url": "https://web.archive.org/web/20170203114334/https://www.hpcwire.com/1999/05/07/kryotech-amd-demonstrate-gigahertz-computer/"
+    },
+    {
+      "label": "Slashdot",
+      "url": "https://slashdot.org/story/99/04/29/1723215",
+      "archived_url": "https://web.archive.org/web/20001206133300/http://slashdot.org/articles/99/04/29/1723215.shtml"
+    },
+    {
+      "label": "iXBT",
+      "url": "https://www.ixbt.com/short/300499.shtml",
+      "archived_url": "https://web.archive.org/web/20060316210124/http://www.ixbt.com/short/300499.shtml"
+    }
+  ],
+  "assets": [
+    {
+      "file": "1000_superg.jpg",
+      "type": "photo",
+      "caption": "KryoTech product photo of the Super-G, not taken at the demo"
+    }
+  ],
+  "tags": [
+    "AMD"
+  ],
+  "notes": "Vendor demo of the KryoTech Super-G at AMD's 1999 shareholders' meeting in New York. KryoTech's Q&A gives exactly 1,000 MHz, a standard 0.25 micron AMD processor and vapor phase refrigeration.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

@@ -1,0 +1,60 @@
+{
+  "uid": "19980915_804",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1998-09-15",
+  "achieved_at_approximate": false,
+  "value_mhz": 804,
+  "hardware": {
+    "primary": "Intel Pentium II",
+    "motherboard": null,
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "804_pcwatch.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Intel",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Intel keynote transcript",
+      "url": "https://www.intel.com/pressroom/archive/speeches/ay091598.htm",
+      "archived_url": "https://web.archive.org/web/19990506005041/http://www.intel.com/pressroom/archive/speeches/ay091598.htm"
+    },
+    {
+      "label": "PC Watch (September 1998)",
+      "url": "https://pc.watch.impress.co.jp/docs/article/980916/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420033102/http://pc.watch.impress.co.jp/docs/article/980916/kaigai01.htm"
+    },
+    {
+      "label": "PC Watch (February 1999)",
+      "url": "https://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420011222/http://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm"
+    },
+    {
+      "label": "iXBT",
+      "url": "https://www.ixbt.com/short/160998.shtml",
+      "archived_url": "https://web.archive.org/web/19981206061442/http://www.ixbt.com/short/160998.shtml"
+    }
+  ],
+  "assets": [
+    {
+      "file": "804_pcwatch.jpg",
+      "type": "photo",
+      "caption": "The Pentium II demo on stage at the Intel Developer Forum"
+    }
+  ],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. In Intel's transcript the speed is raised live from 765 MHz until Yu reads out 804 MHz, then a banking application prototype is run. PC Watch gives 800 MHz and iXBT \"about 800 MHz\". The cooling is not known.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

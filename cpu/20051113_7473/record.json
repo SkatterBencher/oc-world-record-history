@@ -32,6 +32,16 @@
       "label": "CPU-Z HOF",
       "url": "http://valid.x86-secret.com/records.php",
       "archived_url": null
+    },
+    {
+      "label": "XtremeSystems",
+      "url": "http://www.xtremesystems.org/forums/showthread.php?t=79877",
+      "archived_url": "https://web.archive.org/web/20070913142659/http://www.xtremesystems.org/forums/showthread.php?t=79877"
+    },
+    {
+      "label": "Sohu",
+      "url": "http://digi.it.sohu.com/20051114/n240710030.shtml",
+      "archived_url": "https://web.archive.org/web/20051125101718/http://digi.it.sohu.com/20051114/n240710030.shtml"
     }
   ],
   "assets": [

@@ -1,0 +1,90 @@
+{
+  "uid": "19990223_1002",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1999-02-23",
+  "achieved_at_approximate": false,
+  "value_mhz": 1002,
+  "hardware": {
+    "primary": "Intel Pentium III",
+    "motherboard": null,
+    "memory": null,
+    "cooling": "Liquid Nitrogen"
+  },
+  "hero": "996_pcwatch.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Intel",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Intel keynote transcript",
+      "url": "https://www.intel.com/pressroom/archive/speeches/cn022399.htm",
+      "archived_url": "https://web.archive.org/web/20001209085900/http://www.intel.com/pressroom/archive/speeches/cn022399.htm"
+    },
+    {
+      "label": "Intel press release",
+      "url": "https://www.intel.com/pressroom/archive/releases/1999/cn22399d.htm",
+      "archived_url": "https://web.archive.org/web/20260307125016/https://www.intel.com/pressroom/archive/releases/1999/cn22399d.htm"
+    },
+    {
+      "label": "The Register",
+      "url": "https://www.theregister.co.uk/1999/02/23/yu_demonstrates_1ghz_chip_talks/",
+      "archived_url": "https://web.archive.org/web/20121003003104/http://www.theregister.co.uk/1999/02/23/yu_demonstrates_1ghz_chip_talks/"
+    },
+    {
+      "label": "PC Watch",
+      "url": "https://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420011222/http://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm"
+    },
+    {
+      "label": "Microprocessor Report",
+      "url": "https://www.cecs.uci.edu/~papers/mpr/MPR/19990329/130404.pdf",
+      "archived_url": "https://web.archive.org/web/20221219034554/https://www.cecs.uci.edu/~papers/mpr/MPR/19990329/130404.pdf"
+    },
+    {
+      "label": "Computable",
+      "url": "https://www.computable.nl/?p=166214",
+      "archived_url": null
+    },
+    {
+      "label": "Tech Monitor",
+      "url": "https://www.techmonitor.ai/technology/intel_debuts_1ghz_pentium_iii_production_in_2000",
+      "archived_url": "https://web.archive.org/web/20230328210544/https://techmonitor.ai/technology/intel_debuts_1ghz_pentium_iii_production_in_2000"
+    },
+    {
+      "label": "ASCII",
+      "url": "https://ascii.jp/elem/000/000/314/314810/",
+      "archived_url": "https://web.archive.org/web/20180112165324/http://ascii.jp/elem/000/000/314/314810/"
+    },
+    {
+      "label": "KryoTech Super-G Q&A",
+      "url": "http://www.kryotech.com/articles/sgQA.asp",
+      "archived_url": "https://web.archive.org/web/19991109063446/http://www.kryotech.com/articles/sgQA.asp"
+    }
+  ],
+  "assets": [
+    {
+      "file": "996_pcwatch.jpg",
+      "type": "photo",
+      "caption": "Demo screen at 996 MHz; PC Watch says it reached 1,002 MHz after this photo"
+    },
+    {
+      "file": "1002_intel.gif",
+      "type": "photo",
+      "caption": "Intel press photo: Paul Otellini and Albert Yu watch the 1 GHz demo"
+    }
+  ],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Vendor demo with a 0.25 micron Pentium III during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. In Intel's transcript the speed is raised live from 900 to 1002 MHz. Microprocessor Report says it held 1.002 GHz for only a few seconds. Intel's press release only mentions special cooling; a spokesperson told Computable it was liquid nitrogen. KryoTech says the machine was hidden behind a curtain, and that Intel said the cooling was not KryoTech's.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
