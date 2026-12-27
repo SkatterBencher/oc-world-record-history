@@ -7,7 +7,7 @@
   "value_mhz": 4010.88,
   "hardware": {
     "primary": "Intel Pentium 4 2.4 GHz",
-    "motherboard": "ABIT TH7II",
+    "motherboard": "ASUS P4B266",
     "memory": null,
     "cooling": "Liquid Nitrogen"
   },
@@ -31,6 +31,11 @@
     {
       "label": "Muropaketti",
       "url": "http://www.muropaketti.com/arkisto/02/02_13.phtml",
+      "archived_url": null
+    },
+    {
+      "label": "Overclockers.ru",
+      "url": "https://overclockers.ru/hardnews/show/10278/Est_4_GGc",
       "archived_url": null
     }
   ],

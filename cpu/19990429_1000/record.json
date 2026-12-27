@@ -1,0 +1,56 @@
+{
+  "uid": "19990429_1000",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1999-04-29",
+  "achieved_at_approximate": false,
+  "value_mhz": 1000,
+  "hardware": {
+    "primary": "AMD K7",
+    "motherboard": null,
+    "memory": null,
+    "cooling": null
+  },
+  "hero": null,
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Kryotech",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    },
+    {
+      "handle": "AMD",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "HPCwire",
+      "url": "https://www.hpcwire.com/1999/05/07/kryotech-amd-demonstrate-gigahertz-computer/",
+      "archived_url": "https://web.archive.org/web/20170203114334/https://www.hpcwire.com/1999/05/07/kryotech-amd-demonstrate-gigahertz-computer/"
+    },
+    {
+      "label": "Slashdot",
+      "url": "https://slashdot.org/story/99/04/29/1723215",
+      "archived_url": "https://web.archive.org/web/20001206133300/http://slashdot.org/articles/99/04/29/1723215.shtml"
+    },
+    {
+      "label": "iXBT",
+      "url": "https://www.ixbt.com/short/300499.shtml",
+      "archived_url": "https://web.archive.org/web/20060316210124/http://www.ixbt.com/short/300499.shtml"
+    }
+  ],
+  "assets": [],
+  "tags": [
+    "AMD"
+  ],
+  "notes": "Vendor demo of the KryoTech Super-G at AMD's 1999 shareholders' meeting. Slashdot reported it the same day; the press release followed on 7 May 1999.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

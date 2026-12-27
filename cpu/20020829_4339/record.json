@@ -7,11 +7,11 @@
   "value_mhz": 4339,
   "hardware": {
     "primary": "Intel Pentium 4 2.8 GHz",
-    "motherboard": null,
+    "motherboard": "ASUS P4T533-C",
     "memory": null,
     "cooling": "Liquid Nitrogen"
   },
-  "hero": null,
+  "hero": "ln2_8.jpg",
   "not_a_record": false,
   "overclockers": [
     {
@@ -31,11 +31,42 @@
       "archived_url": null
     }
   ],
-  "assets": [],
+  "assets": [
+    {
+      "file": "ln2_2.jpg",
+      "type": "photo",
+      "caption": null
+    },
+    {
+      "file": "ln2_3.jpg",
+      "type": "photo",
+      "caption": null
+    },
+    {
+      "file": "ln2_7.jpg",
+      "type": "photo",
+      "caption": null
+    },
+    {
+      "file": "ln2_8.jpg",
+      "type": "photo",
+      "caption": null
+    },
+    {
+      "file": "ln2_superpi.jpg",
+      "type": "other",
+      "caption": "Super PI 1M at 3998 MHz, same session"
+    },
+    {
+      "file": "ln2_pifast.jpg",
+      "type": "other",
+      "caption": "PiFast at 3917 MHz, same session"
+    }
+  ],
   "tags": [
     "Intel"
   ],
-  "notes": null,
+  "notes": "Highest frequency reached according to the Overclockers.ru article; Windows would not boot at 4339 MHz. Benchmarks in the same session ran at 3917 and 3998 MHz.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
