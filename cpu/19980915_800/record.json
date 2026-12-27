@@ -1,0 +1,50 @@
+{
+  "uid": "19980915_800",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1998-09-15",
+  "achieved_at_approximate": false,
+  "value_mhz": 800,
+  "hardware": {
+    "primary": "Intel Pentium II",
+    "motherboard": null,
+    "memory": null,
+    "cooling": null
+  },
+  "hero": "800_pcwatch.jpg",
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Intel",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "PC Watch (September 1998)",
+      "url": "https://pc.watch.impress.co.jp/docs/article/980916/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420033102/http://pc.watch.impress.co.jp/docs/article/980916/kaigai01.htm"
+    },
+    {
+      "label": "PC Watch (February 1999)",
+      "url": "https://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm",
+      "archived_url": "https://web.archive.org/web/20030420011222/http://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm"
+    }
+  ],
+  "assets": [
+    {
+      "file": "800_pcwatch.jpg",
+      "type": "photo",
+      "caption": "Pentium II running at 800 MHz on stage at the Intel Developer Forum"
+    }
+  ],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs, reported by PC Watch. The exact frequency and cooling are not known.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}

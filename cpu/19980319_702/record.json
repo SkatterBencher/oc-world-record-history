@@ -1,0 +1,56 @@
+{
+  "uid": "19980319_702",
+  "category": "cpu",
+  "subcategory": [],
+  "achieved_at": "1998-03-19",
+  "achieved_at_approximate": true,
+  "value_mhz": 702,
+  "hardware": {
+    "primary": "Intel Pentium II",
+    "motherboard": null,
+    "memory": null,
+    "cooling": null
+  },
+  "hero": null,
+  "not_a_record": false,
+  "overclockers": [
+    {
+      "handle": "Intel",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    },
+    {
+      "handle": "Kryotech",
+      "real_name": null,
+      "aliases": [],
+      "country": "US",
+      "profile_url": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Tech Monitor (April 1998)",
+      "url": "https://techmonitor.ai/?p=76953",
+      "archived_url": null
+    },
+    {
+      "label": "Tech Monitor (September 1998)",
+      "url": "https://techmonitor.ai/technology/kryotechs_ambient_cooling_could_replace_chip_fans",
+      "archived_url": "https://web.archive.org/web/20221007155140/https://techmonitor.ai/technology/kryotechs_ambient_cooling_could_replace_chip_fans"
+    },
+    {
+      "label": "HPCwire",
+      "url": "https://www.hpcwire.com/1998/03/27/intel-demos-700-mhz-processor-cebit/",
+      "archived_url": "https://web.archive.org/web/20160606232352/http://www.hpcwire.com/1998/03/27/intel-demos-700-mhz-processor-cebit/"
+    }
+  ],
+  "assets": [],
+  "tags": [
+    "Intel"
+  ],
+  "notes": "Vendor demo at CeBIT 98 with KryoTech cooling. The exact day is unknown; the date is the opening day of the fair (19-25 March 1998). HPCwire, citing Reuters, rounds it to 700 MHz.",
+  "verified": true,
+  "submitted_by": "skatterbencher"
+}
