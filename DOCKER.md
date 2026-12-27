@@ -43,6 +43,7 @@ docker-compose down
   - Add/edit/delete records
   - Upload images
   - Manage overclockers
+  - Manage vendor logos
   - Bulk editing tools
 - **Volume Mount**: The entire repository is mounted, so all changes are saved to your local files
 

@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 import io
 
+import admin_logos
 import admin_sources
 
 ROOT = Path(__file__).parent.resolve()
@@ -282,7 +283,7 @@ class AdminHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
-    def serve_file(self, path: Path):
+    def serve_file(self, path: Path, headers=None):
         # FIX #1: path is already validated by the caller via safe_path
         if not path.exists() or not path.is_file():
             self.send_response(404)
@@ -292,7 +293,7 @@ class AdminHandler(BaseHTTPRequestHandler):
         types = {
             ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
             ".webp": "image/webp", ".gif": "image/gif", ".css": "text/css",
-            ".js": "application/javascript",
+            ".js": "application/javascript", ".svg": "image/svg+xml",
         }
         ct = types.get(ext, "application/octet-stream")
         data = path.read_bytes()
@@ -300,6 +301,8 @@ class AdminHandler(BaseHTTPRequestHandler):
         self.send_header("Content-Type", ct)
         self.send_header("Content-Length", len(data))
         self.send_header("Cache-Control", "no-cache")
+        for name, value in (headers or {}).items():
+            self.send_header(name, value)
         self.end_headers()
         self.wfile.write(data)
 
@@ -388,6 +391,35 @@ class AdminHandler(BaseHTTPRequestHandler):
             try:
                 self.send_private_json(admin_sources.list_sources())
             except (OSError, ValueError) as e:
+                self.send_private_json({"error": f"{type(e).__name__}: {e}"}, 500)
+            return
+
+        if path in ("/logos", "/logos/"):
+            self.send_html(admin_logos.LOGOS_HTML)
+            return
+
+        if path.startswith("/logo/"):
+            logo = admin_logos.logo_path(unquote(path[6:]))
+            if logo:
+                # An SVG opened directly must not run anything on this site
+                self.serve_file(logo, {"Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox"})
+            else:
+                self.send_response(404)
+                self.end_headers()
+            return
+
+        if path in ("/api/logos", "/api/logos/search"):
+            if not admin_sources.request_allowed(self.headers):
+                self.send_private_json({"error": "not allowed"}, 403)
+                return
+            try:
+                if path == "/api/logos":
+                    self.send_private_json(admin_logos.list_logos())
+                else:
+                    self.send_private_json(admin_logos.search_commons(qs.get("q", [""])[0]))
+            except ValueError as e:
+                self.send_private_json({"error": str(e)}, 400)
+            except OSError as e:
                 self.send_private_json({"error": f"{type(e).__name__}: {e}"}, 500)
             return
 
@@ -634,6 +666,27 @@ class AdminHandler(BaseHTTPRequestHandler):
             self.send_private_json({"ok": True})
             return
 
+        # Add or change a vendor logo
+        if path == "/api/logos":
+            if not admin_sources.request_allowed(self.headers, writing=True):
+                self.send_private_json({"error": "not allowed"}, 403)
+                return
+            if length > admin_logos.MAX_REQUEST:
+                # Read it anyway (within reason), or the browser never sees the answer
+                self.close_connection = True
+                left = min(length, 50 * 1024 * 1024)
+                while left > 0 and (chunk := self.rfile.read(min(left, 65536))):
+                    left -= len(chunk)
+                self.send_private_json({"error": "the file is larger than 2 MB"}, 413)
+                return
+            try:
+                admin_logos.update_logo(json.loads(self.rfile.read(length)))
+            except ValueError as e:
+                self.send_private_json({"error": str(e)}, 400)
+                return
+            self.send_private_json({"ok": True})
+            return
+
         # Rebuild index
         if path == "/api/rebuild":
             rebuild_index()
@@ -673,6 +726,18 @@ class AdminHandler(BaseHTTPRequestHandler):
                     ]
                     save_record(cat, uid, r)
             self.send_json({"ok": True})
+            return
+
+        if path == "/api/logos":
+            if not admin_sources.request_allowed(self.headers, writing=True):
+                self.send_private_json({"error": "not allowed"}, 403)
+                return
+            try:
+                admin_logos.delete_logo(qs.get("slug", [""])[0])
+            except ValueError as e:
+                self.send_private_json({"error": str(e)}, 400)
+                return
+            self.send_private_json({"ok": True})
             return
 
         self.send_json({"error": "not found"}, 404)
@@ -857,7 +922,8 @@ body { background: var(--bg); color: var(--text); font-family: var(--sans);
   <div style="padding:8px 16px;border-bottom:1px solid var(--border);display:flex;gap:4px;">
     <a class="btn" href="/overclockers" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Overclockers</a>
     <a class="btn" href="/sources" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Sources</a>
-    <a class="btn" href="/bulk" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Bulk Edit</a>
+    <a class="btn" href="/logos" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Logos</a>
+    <a class="btn" href="/bulk" style="flex:1;text-align:center;text-decoration:none;font-size:10px;padding:4px 8px;">Bulk</a>
   </div>
   <div class="cat-tabs">
     <button class="cat-tab active" data-cat="cpu" onclick="setCat('cpu',this)">CPU</button>

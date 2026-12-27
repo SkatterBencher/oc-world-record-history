@@ -18,6 +18,9 @@ import sys
 from datetime import datetime, date
 from itertools import groupby
 from pathlib import Path
+from urllib.parse import unquote
+
+import profiles
 
 try:
     from PIL import Image as PILImage, ImageOps
@@ -335,6 +338,10 @@ with open(OUTPUT_DIR / "subcategories.json", "w", encoding="utf-8") as f:
 # Sort by date ascending, then by value descending (highest freq first on same day)
 records.sort(key=lambda r: (r["achieved_at"], -r["value_mhz"]))
 
+# Group by overclocker, vendor and country (also adds _links to each record)
+print("Grouping records into profiles...")
+profile_groups = profiles.build_profiles(records)
+
 # Write excluded report for auditing
 excluded_report = []
 for r in sorted(all_excluded, key=lambda r: (r["category"], r["achieved_at"])):
@@ -358,82 +365,20 @@ with open(OUTPUT_DIR / "tags.json", "w", encoding="utf-8") as f:
     json.dump(tag_index, f, indent=2, ensure_ascii=False)
 
 
-# ── STATISTICS ────────────────────────────────────────
-def compute_statistics(records):
-    """Compute all statistics from genuine records for pre-generated statistics.json"""
-    stats = {}
-
-    # Records per country
-    country_counts = {}
-    for r in records:
-        for oc in r.get("overclockers", []):
-            if oc.get("country"):
-                country_counts[oc["country"]] = country_counts.get(oc["country"], 0) + 1
-    stats["countries"] = sorted(
-        [{"code": k, "count": v} for k, v in country_counts.items()],
-        key=lambda x: x["count"], reverse=True
-    )
-
-    # Records per overclocker
-    oc_counts = {}
-    oc_countries = {}
-    for r in records:
-        for oc in r.get("overclockers", []):
-            handle = oc.get("handle", "Unknown")
-            oc_counts[handle] = oc_counts.get(handle, 0) + 1
-            if oc.get("country"):
-                if handle not in oc_countries:
-                    oc_countries[handle] = {}
-                c = oc["country"]
-                oc_countries[handle][c] = oc_countries[handle].get(c, 0) + 1
-
-    oc_stats = []
-    for handle, count in oc_counts.items():
-        country = ""
-        if handle in oc_countries:
-            country = max(oc_countries[handle].items(), key=lambda x: x[1])[0]
-        oc_stats.append({"handle": handle, "count": count, "country": country})
-    stats["overclockers"] = sorted(oc_stats, key=lambda x: x["count"], reverse=True)
-
-    # Records per decade
-    decade_counts = {}
-    for r in records:
-        year = int(r["achieved_at"][:4])
-        decade = (year // 10) * 10
-        decade_counts[decade] = decade_counts.get(decade, 0) + 1
-    stats["decades"] = sorted(
-        [{"decade": k, "count": v} for k, v in decade_counts.items()],
-        key=lambda x: x["decade"]
-    )
-
-    # Records per year
-    year_counts = {}
-    for r in records:
-        year = int(r["achieved_at"][:4])
-        year_counts[year] = year_counts.get(year, 0) + 1
-    stats["years"] = sorted(
-        [{"year": k, "count": v} for k, v in year_counts.items()],
-        key=lambda x: x["year"]
-    )
-
-    # Records per category
-    cat_counts = {}
-    for r in records:
-        cat = r.get("category", "unknown")
-        cat_counts[cat] = cat_counts.get(cat, 0) + 1
-    stats["categories"] = sorted(
-        [{"category": k, "count": v} for k, v in cat_counts.items()],
-        key=lambda x: x["count"], reverse=True
-    )
-
-    # ── LONGEVITY ────────────────────────────────────────
+# ── LONGEVITY ─────────────────────────────────────────
+def compute_longevity(records):
+    """
+    uid -> how long the record stood: the longest of its time as overall record
+    and as record in its subcategories. current_in lists where it still stands.
+    """
     # Category-level: only _genuine_overall records.
     # Subcategory-level: only records genuine in that specific subcategory.
     today = date.today()
 
     def compute_longevity_for_group(group_records):
         results = []
-        sorted_recs = sorted(group_records, key=lambda x: x["achieved_at"])
+        # Same day: the highest one ended the day as the record
+        sorted_recs = sorted(group_records, key=lambda x: (x["achieved_at"], x["value_mhz"]))
         for i, r in enumerate(sorted_recs):
             start_date = datetime.strptime(r["achieved_at"], "%Y-%m-%d").date()
             if i < len(sorted_recs) - 1:
@@ -481,8 +426,12 @@ def compute_statistics(records):
             uid = entry["uid"]
             candidate = {**entry, "category": category, "subcategory": subcategory}
             existing = record_max_longevity.get(uid)
+            current_in = existing["current_in"] if existing else []
+            if entry["is_current"]:
+                current_in = current_in + [(category, subcategory)]
             if existing is None or candidate["days"] > existing["days"]:
-                record_max_longevity[uid] = candidate
+                record_max_longevity[uid] = existing = candidate
+            existing["current_in"] = current_in
 
     for cat, group in cat_groups.items():
         apply_longevity(compute_longevity_for_group(group), cat, None)
@@ -490,7 +439,67 @@ def compute_statistics(records):
     for (cat, subcat), group in subcat_groups.items():
         apply_longevity(compute_longevity_for_group(group), cat, subcat)
 
-    longevity_list = list(record_max_longevity.values())
+    return record_max_longevity
+
+
+# ── STATISTICS ────────────────────────────────────────
+def compute_statistics(records, longevity, groups):
+    """Compute all statistics from genuine records for pre-generated statistics.json"""
+    stats = {}
+
+    def ranking(group_list, get_records=lambda g: g["records"], **fields):
+        rows = []
+        for g in group_list:
+            recs = get_records(g)
+            if recs:
+                rows.append((-len(recs), g["name"].casefold(), {
+                    **{out: g[key] for out, key in fields.items()},
+                    "count": len(recs), "path": g["path"], "uids": [r["uid"] for r in recs],
+                }))
+        return [row for _, _, row in sorted(rows, key=lambda x: x[:2])]
+
+    stats["countries"] = ranking(groups["country"], code="code", name="name")
+    stats["overclockers"] = ranking(groups["overclocker"], handle="name", country="country")
+    stats["vendors"] = {
+        role: ranking(groups["vendor"], lambda g, role=role: g["roles"].get(role), vendor="name")
+        for role in profiles.VENDOR_ROLES
+    }
+
+    # Records per decade
+    decade_counts = {}
+    for r in records:
+        year = int(r["achieved_at"][:4])
+        decade = (year // 10) * 10
+        decade_counts[decade] = decade_counts.get(decade, 0) + 1
+    stats["decades"] = sorted(
+        [{"decade": k, "count": v} for k, v in decade_counts.items()],
+        key=lambda x: x["decade"]
+    )
+
+    # Records per year
+    year_counts = {}
+    for r in records:
+        year = int(r["achieved_at"][:4])
+        year_counts[year] = year_counts.get(year, 0) + 1
+    stats["years"] = sorted(
+        [{"year": k, "count": v} for k, v in year_counts.items()],
+        key=lambda x: x["year"]
+    )
+
+    # Records per category
+    cat_counts = {}
+    for r in records:
+        cat = r.get("category", "unknown")
+        cat_counts[cat] = cat_counts.get(cat, 0) + 1
+    stats["categories"] = sorted(
+        [{"category": k, "count": v} for k, v in cat_counts.items()],
+        key=lambda x: x["count"], reverse=True
+    )
+
+    # ── LONGEVITY ────────────────────────────────────────
+    longevity_list = [
+        {k: v for k, v in entry.items() if k != "current_in"} for entry in longevity.values()
+    ]
 
     # Current longest-standing record
     current_records = [r for r in longevity_list if r["is_current"]]
@@ -512,7 +521,8 @@ def compute_statistics(records):
 
 
 print("Computing statistics...")
-statistics = compute_statistics(records)
+longevity = compute_longevity(records)
+statistics = compute_statistics(records, longevity, profile_groups)
 
 with open(OUTPUT_DIR / "statistics.json", "w", encoding="utf-8") as f:
     json.dump(statistics, f, indent=2, ensure_ascii=False)
@@ -529,6 +539,15 @@ for r in records:
     sitemap_urls.append(
         f'  <url><loc>{BASE_URL}/r/{r["category"]}/{r["uid"]}/</loc>'
         f'<changefreq>yearly</changefreq><priority>0.6</priority></url>'
+    )
+# Overclocker, vendor and country pages; those with a single record add little
+# over the record page itself, so they are left for crawlers to find via links
+listed_profiles = [
+    g for groups in profile_groups.values() for g in groups if g["path"] and len(g["records"]) > 1
+]
+for g in listed_profiles:
+    sitemap_urls.append(
+        f'  <url><loc>{BASE_URL}{g["path"]}</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>'
     )
 
 sitemap_xml = (
@@ -566,6 +585,31 @@ except ImportError:          # Pillow missing — pages fall back to the default
 
 def esc(v):
     return html.escape("" if v is None else str(v), quote=True)
+
+
+# Links to overclockers, countries and vendors: mirrors of entityLink() and the
+# other helpers in site/js/main.js, so they look the same everywhere.
+def entity_link(path, text, title=""):
+    if not path:
+        return esc(text)
+    attr = f' title="{esc(title)}"' if title else ""
+    return f'<a href="{esc(path)}" class="entity-link"{attr}>{esc(text)}</a>'
+
+
+def country_link(code, text=None):
+    return entity_link(f"/country/{code.lower()}/", text or flag_emoji(code), profiles.country_name(code)) if code else ""
+
+
+def hardware_html(record, field="primary", own_path=None):
+    """Hardware name with its brand linked, unless we're on that brand's page."""
+    value  = record["hardware"].get(field) or "Unknown"
+    vendor = record["_links"]["vendors"].get(field)
+    if not vendor or vendor["path"] == own_path:
+        return esc(value)
+    name, title = vendor["name"], f"All {vendor['name']} records"
+    if value.lower().startswith(name.lower()):
+        return entity_link(vendor["path"], value[:len(name)], title) + esc(value[len(name):])
+    return entity_link(vendor["path"], value, title)
 
 
 def record_path(record):
@@ -634,6 +678,7 @@ def render_panel_html(record, prev_rec, next_rec):
     base  = record.get("_asset_base", "")
     ocs   = record.get("overclockers") or []
     hw    = record.get("hardware") or {}
+    links = record["_links"]
 
     if record.get("_genuine_overall"):
         context = f"{cat} World Record on {date}"
@@ -642,10 +687,11 @@ def render_panel_html(record, prev_rec, next_rec):
     else:
         context = f"{cat} Record on {date}"
 
-    def hw_row(label, value):
+    def hw_row(label, field):
+        value   = hw.get(field)
         missing = not value or value == "Unknown"
         return (f'<div class="hw-row"><span class="hw-label">{esc(label)}</span>'
-                f'<span class="hw-value{" unknown" if missing else ""}">{"Unknown" if missing else esc(value)}</span></div>')
+                f'<span class="hw-value{" unknown" if missing else ""}">{"Unknown" if missing else hardware_html(record, field)}</span></div>')
 
     parts = [
         f'<div class="panel-rank">{esc(context)}</div>',
@@ -659,12 +705,12 @@ def render_panel_html(record, prev_rec, next_rec):
 
     parts.append(f'<div class="panel-section-label">Overclocker{"s" if len(ocs) > 1 else ""}</div>')
     cards = []
-    for oc in ocs:
+    for i, oc in enumerate(ocs):
         c = '<div class="oc-card">'
         if oc.get("country"):
-            c += (f'<div class="oc-country"><span class="oc-flag">{flag_emoji(oc["country"])}</span>'
-                  f'<span class="oc-country-code">{esc(oc["country"])}</span></div>')
-        c += f'<div class="oc-handle">{esc(oc.get("handle"))}</div>'
+            c += (f'<div class="oc-country"><span class="oc-flag">{country_link(oc["country"])}</span>'
+                  f'<span class="oc-country-code">{country_link(oc["country"], oc["country"])}</span></div>')
+        c += f'<div class="oc-handle">{entity_link(links["overclockers"][i], oc.get("handle"))}</div>'
         if oc.get("real_name"):
             c += f'<div class="oc-real-name">{esc(oc["real_name"])}</div>'
         if oc.get("aliases"):
@@ -675,18 +721,18 @@ def render_panel_html(record, prev_rec, next_rec):
     parts.append(f'<div class="panel-overclockers">{"".join(cards)}</div>')
 
     parts.append('<div class="panel-divider"></div><div class="panel-section-label">Hardware</div>')
-    parts.append('<div class="panel-hardware-grid">' + hw_row(cat, hw.get("primary")) + hw_row("Motherboard", hw.get("motherboard"))
-                 + hw_row("Memory", hw.get("memory")) + hw_row("Cooling", hw.get("cooling")) + "</div>")
+    parts.append('<div class="panel-hardware-grid">' + hw_row(cat, "primary") + hw_row("Motherboard", "motherboard")
+                 + hw_row("Memory", "memory") + hw_row("Cooling", "cooling") + "</div>")
 
     sources = [s for s in record.get("sources") or [] if isinstance(s, dict) and s.get("url")]
     if sources:
-        links = ""
+        source_links = ""
         for s in sources:
-            links += f'<a href="{esc(s["url"])}" target="_blank" rel="noopener" class="source-link"><span class="source-icon">↗</span>{esc(s.get("label"))}</a>'
+            source_links += f'<a href="{esc(s["url"])}" target="_blank" rel="noopener" class="source-link"><span class="source-icon">↗</span>{esc(s.get("label"))}</a>'
             if s.get("archived_url"):
-                links += (f'<a href="{esc(s["archived_url"])}" target="_blank" rel="noopener" class="source-link source-archived">'
+                source_links += (f'<a href="{esc(s["archived_url"])}" target="_blank" rel="noopener" class="source-link source-archived">'
                           f'<span class="source-icon">◉</span>{esc(s.get("label"))} (archived)</a>')
-        parts.append(f'<div class="panel-divider"></div><div class="panel-section-label">Sources</div><div class="panel-sources">{links}</div>')
+        parts.append(f'<div class="panel-divider"></div><div class="panel-section-label">Sources</div><div class="panel-sources">{source_links}</div>')
 
     tags = [t for t in record.get("tags") or [] if t]
     if tags:
@@ -724,21 +770,15 @@ def _sub(pattern, repl, text):
     return out
 
 
-def render_record_page(template, record, image_url, prev_rec, next_rec):
-    title, desc = record_texts(record)
-    url  = BASE_URL + record_path(record)
-    cat  = CAT_LABELS.get(record["category"], record["category"])
-    hw   = record.get("hardware") or {}
-    oc   = next((o for o in record.get("overclockers") or [] if o.get("handle")), {})
-    page = template
-
+def render_head(page, title, desc, url, image_url, og_type="article"):
+    """Fill in the page-specific <title>, description, canonical URL and social tags."""
     page = _sub(r'<title id="page-title">.*?</title>', f'<title id="page-title">{esc(title)} — OC Museum</title>', page)
     page, n = re.subn(r'(<meta name="description"[^>]*?\scontent=")[^"]*(")',
                       lambda m: m.group(1) + esc(desc) + m.group(2), page, count=1)
     if n != 1:
         raise ValueError("record page template: meta description not found")
     page = _sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{esc(url)}">', page)
-    page = _sub(r'<meta property="og:type"\s+content="[^"]*">', '<meta property="og:type"        content="article">', page)
+    page = _sub(r'<meta property="og:type"\s+content="[^"]*">', f'<meta property="og:type"        content="{og_type}">', page)
     page = _sub(r'<meta property="og:url"\s+content="[^"]*">', f'<meta property="og:url"         content="{esc(url)}">', page)
     page = _sub(r'<meta property="og:title"\s+content="[^"]*">', f'<meta property="og:title"       content="{esc(title)}">', page)
     page = _sub(r'<meta property="og:description"\s+content="[^"]*">', f'<meta property="og:description" content="{esc(desc)}">', page)
@@ -752,6 +792,18 @@ def render_record_page(template, record, image_url, prev_rec, next_rec):
     page = _sub(r'<meta name="twitter:image"\s+content="[^"]*">',
                 f'<meta name="twitter:image"       content="{esc(image_url)}">\n'
                 f'  <meta name="twitter:image:alt"   content="{esc(title)}">', page)
+    return page
+
+
+def render_record_page(template, record, image_url, prev_rec, next_rec):
+    title, desc = record_texts(record)
+    url  = BASE_URL + record_path(record)
+    cat  = CAT_LABELS.get(record["category"], record["category"])
+    hw   = record.get("hardware") or {}
+    oc   = next((o for o in record.get("overclockers") or [] if o.get("handle")), {})
+    page = template
+
+    page = render_head(page, title, desc, url, image_url)
 
     structured = {
         "@context": "https://schema.org",
@@ -814,6 +866,313 @@ for r in records:
     (page_dir / "index.html").write_text(
         render_record_page(template, r, image_url, *neighbours[r["uid"]]), encoding="utf-8")
 print(f"Record pages: {len(records)} written to {RECORD_DIR}")
+
+# ── PROFILE PAGES ─────────────────────────────────────
+# One page per overclocker, vendor and country, built from the same template.
+# Unlike record pages, the app doesn't have its own version of this markup:
+# when a visitor follows a link to a profile, site/js/main.js fetches the page
+# generated here and shows its #profile-content. So this is the only renderer.
+SITE_DIR      = ROOT / "site"
+KIND_LABELS   = {"overclocker": "Overclocker", "vendor": "Vendor", "country": "Country"}
+KIND_PLURALS  = {"overclocker": "Overclockers", "vendor": "Vendors", "country": "Countries"}
+ROLE_LABELS   = {"chips": "CPU and GPU", "motherboard": "Motherboard", "memory": "Memory"}
+
+
+def plural(n, word):
+    return f"{n:,} {word}{'' if n == 1 else 's'}"
+
+
+def format_days(days):
+    """Mirror of formatDays() in site/js/main.js."""
+    if days < 30:
+        return plural(days, "day")
+    if days < 365:
+        return plural(days // 30, "month")
+    return f"{days / 365:.1f} years"
+
+
+def format_date_short(record):
+    """Mirror of formatDate() in site/js/main.js."""
+    d = datetime.strptime(record["achieved_at"], "%Y-%m-%d")
+    return f"{d:%b} {d.year}" if record.get("achieved_at_approximate") else f"{d.day} {d:%b} {d.year}"
+
+
+def year_range(recs):
+    first, last = recs[0]["achieved_at"][:4], recs[-1]["achieved_at"][:4]
+    return first if first == last else f"{first}–{last}"
+
+
+def record_kind(record):
+    """Short label of what the record was for: CPU, GPU, DDR3..."""
+    if record["category"] == "memory":
+        subs = record.get("_genuine_in") or get_subcategory(record)
+        return SUBCAT_LABELS.get(subs[0], subs[0]) if subs else "Memory"
+    return CAT_LABELS[record["category"]]
+
+
+def current_labels(record):
+    """What the record still holds today, e.g. ['Memory', 'DDR5']."""
+    return [SUBCAT_LABELS.get(sub, sub) if sub else CAT_LABELS[cat]
+            for cat, sub in longevity[record["uid"]]["current_in"]]
+
+
+def profile_hardware(group, record):
+    """Hardware shown for a record; vendor pages lead with that vendor's part."""
+    primary = record["hardware"].get("primary") or "Unknown"
+    fields  = ["primary"]
+    if group["kind"] == "vendor":
+        own = [f for f, v in record["_links"]["vendors"].items() if v["name"] == group["name"]]
+        if "primary" not in own:
+            fields = own if primary == "Unknown" else own + ["primary"]
+    return " · ".join(hardware_html(record, f, group["path"]) for f in fields)
+
+
+def profile_credit(group, record, others_only=False):
+    """Overclockers of a record; the page's own overclocker or country isn't linked."""
+    links = record["_links"]
+    names = []
+    for oc, path in zip(record["overclockers"], links["overclockers"]):
+        own = path == group["path"]
+        if own and others_only:
+            continue
+        name = entity_link(None if own else path, oc["handle"])
+        code = oc.get("country")
+        names.append(f"{country_link(code)} {name}" if code and group.get("code") != code else name)
+    return " &amp; ".join(names)
+
+
+def profile_row(group, record, max_mhz, label=None):
+    pct     = record["value_mhz"] / max_mhz[record["category"]] * 100
+    credit  = profile_credit(group, record, others_only=group["kind"] == "overclocker")
+    if credit and group["kind"] == "overclocker":
+        credit = "with " + credit
+    names   = " & ".join(oc["handle"] for oc in record["overclockers"])
+    title   = f"{record['hardware'].get('primary') or 'Unknown'} · {names}"
+    return (
+        f'<div class="record-row profile-row" data-uid="{esc(record["uid"])}" style="--bar-pct:{pct:.1f}%">'
+        f'<div class="rec-date">{esc(format_date_short(record))}</div>'
+        f'<div class="rec-freq"><a class="card-link" href="{esc(record_path(record))}" data-uid="{esc(record["uid"])}" title="{esc(title)}">'
+        f'{record["value_mhz"]:.2f}<span class="unit">MHz</span></a></div>'
+        f'<div class="rec-kind">{esc(label or record_kind(record))}</div>'
+        f'<div class="rec-cpu">{profile_hardware(group, record)}</div>'
+        f'<div class="rec-oc">{credit}</div></div>'
+    )
+
+
+PROFILE_PAGE_SIZE = 10      # same as STATS_PAGE_SIZE in site/js/main.js
+
+
+# Vendor logos: _logos/<vendor slug>.svg|png, with their origin in _logos/logos.json.
+# Vendors without a file there simply don't show a logo.
+LOGO_DIR = ROOT / "_logos"
+LOGOS    = json.loads((LOGO_DIR / "logos.json").read_text(encoding="utf-8"))
+
+
+def vendor_logo(group):
+    logo = LOGOS.get(profiles.slugify(group["name"])) if group["kind"] == "vendor" else None
+    if not logo:
+        return ""
+    credit = ""
+    if logo["license"] not in profiles.NO_CREDIT_LICENSES:      # the others ask for attribution
+        text = esc(", ".join(filter(None, [logo["author"], logo["license"]])))
+        if logo["source"]:
+            text = f'<a href="{esc(logo["source"])}" target="_blank" rel="noopener">{text}</a>'
+        credit = f"<figcaption>Logo: {text}</figcaption>"
+    return (f'<figure class="vendor-logo"><img src="/assets/logos/{esc(logo["file"])}" '
+            f'alt="{esc(group["name"])} logo">{credit}</figure>')
+
+
+def paginate(items, section, render_page):
+    """Mirror of renderPaginatedSection() in site/js/main.js, which also handles the buttons."""
+    pages = [items[i:i + PROFILE_PAGE_SIZE] for i in range(0, len(items), PROFILE_PAGE_SIZE)]
+    if len(pages) == 1:
+        return render_page(items)
+    out = "".join(
+        f'<div class="stat-page" id="{section}-page-{i}" style="display:{"block" if i == 1 else "none"}">{render_page(p)}</div>'
+        for i, p in enumerate(pages, 1))
+    buttons = "".join(
+        f'<button class="stat-page-btn{" active" if i == 0 else ""}" data-page="{i}" data-section="{section}">{i + 1}</button>'
+        for i in range(len(pages)))
+    return f'{out}<div class="stat-pagination" data-section="{section}">{buttons}</div>'
+
+
+def profile_card(group, record, title, footer):
+    return (
+        f'<div class="current-record-card"><div class="cr-category">{esc(title)}</div>'
+        f'<div class="cr-freq"><a class="card-link" href="{esc(record_path(record))}" data-uid="{esc(record["uid"])}">'
+        f'{record["value_mhz"]:.2f}<span class="cr-unit">MHz</span></a></div>'
+        f'<div class="cr-hardware">{profile_hardware(group, record)}</div>'
+        f'<div class="cr-overclocker"><span>{profile_credit(group, record)}</span></div>'
+        f'<div class="cr-date">{esc(format_date_long(record))}</div>'
+        f'<div class="cr-view-all">{esc(footer)}</div></div>'
+    )
+
+
+def profile_breakdowns(group):
+    """(title, rows) for the ranking cards; rows are (name, country code, path, count)."""
+    recs = group["records"]
+    uids = {r["uid"] for r in recs}
+
+    def overlap(groups, get_records=lambda g: g["records"]):
+        rows = []
+        for g in groups:
+            count = sum(r["uid"] in uids for r in get_records(g) or [])
+            if count:
+                rows.append((g["name"], g.get("code") or g.get("country"), g["path"], count))
+        return sorted(rows, key=lambda x: (-x[3], x[0].casefold()))
+
+    cards = []
+    if group["kind"] == "vendor":
+        cards.append(("Overclockers", overlap(profile_groups["overclocker"])))
+    elif group["kind"] == "country":
+        # Only this country's own overclockers, not those they shared a record with
+        def credited(g):
+            return [r for r in g["records"]
+                    if (g["path"], group["path"]) in zip(r["_links"]["overclockers"], r["_links"]["countries"])]
+        cards.append(("Overclockers", overlap(profile_groups["overclocker"], credited)))
+    if group["kind"] == "vendor":
+        cards.append(("Countries", overlap(profile_groups["country"])))
+    else:
+        for role in profiles.VENDOR_ROLES:
+            cards.append((f"{ROLE_LABELS[role]} vendors",
+                          overlap(profile_groups["vendor"], lambda g, role=role: g["roles"].get(role))))
+    return [(title, rows) for title, rows in cards if rows]
+
+
+def render_profile(group):
+    """(title, description, html) of a profile page."""
+    recs    = group["records"]          # oldest first
+    n       = len(recs)
+    kind    = group["kind"]
+    name    = group["name"]
+    current = [r for r in recs if current_labels(r)]
+    longest = max(recs, key=lambda r: longevity[r["uid"]]["days"])
+    days    = longevity[longest["uid"]]["days"]
+    max_mhz = {}
+    for r in recs:
+        max_mhz[r["category"]] = max(max_mhz.get(r["category"], 0), r["value_mhz"])
+    by_cat  = [(cat, sum(r["category"] == cat for r in recs)) for cat in CATEGORIES]
+
+    # Header
+    facts = []
+    if kind == "overclocker":
+        if group["real_name"] and group["real_name"] != name:
+            facts.append(esc(group["real_name"]))
+        if group["country"]:
+            facts.append(country_link(group["country"], profiles.country_name(group["country"])))
+        if group["aliases"]:
+            facts.append("aka " + esc(", ".join(group["aliases"])))
+        if group["profile_url"]:
+            facts.append(f'<a href="{esc(group["profile_url"])}" target="_blank" rel="noopener">View profile ↗</a>')
+    elif kind == "vendor":
+        facts.append(esc(" · ".join(
+            f"{ROLE_LABELS[role]}: {plural(len(group['roles'][role]), 'record')}"
+            for role in profiles.VENDOR_ROLES if group["roles"].get(role))))
+    else:
+        people = len({p or oc["handle"] for r in recs for p, oc, c in
+                      zip(r["_links"]["overclockers"], r["overclockers"], r["_links"]["countries"]) if c == group["path"]})
+        facts.append(plural(people, "overclocker"))
+
+    flag = flag_emoji(group.get("code") or group.get("country"))
+    sections = []           # (id, nav label, html)
+
+    strip = [(f"{n:,}", "Record" if n == 1 else "Total Records"), (year_range(recs), "Year" if "–" not in year_range(recs) else "Years"),
+             (str(len(current)), "Standing Today"), (format_days(days), "Longest Held")]
+    overview = ('<div class="home-stats profile-stats">' + "".join(
+        f'<div class="stat-item"><div class="stat-value">{esc(v)}</div><div class="stat-label">{esc(label)}</div></div>'
+        for v, label in strip) + "</div>")
+    if n >= 3:
+        held = "Standing for" if current_labels(longest) else "Stood for"
+        overview += ('<div class="current-records-grid">'
+                     + profile_card(group, recs[0], "First Record", "View record →")
+                     + profile_card(group, longest, "Longest Held", f"{held} {format_days(days)} →")
+                     + profile_card(group, recs[-1], "Latest Record", "View record →") + "</div>")
+    sections.append(("overview", "Overview", overview))
+
+    def section(sid, label, title, body):
+        sections.append((sid, label, f'<div class="stat-section-title" style="color:var(--accent);">{esc(title)}</div>{body}'))
+
+    if current:
+        section("current", "Standing", f"Standing today ({len(current)})", paginate(
+            current[::-1], "profile-current",
+            lambda rs: "".join(profile_row(group, r, max_mhz, " / ".join(current_labels(r))) for r in rs)))
+
+    if n >= 3:
+        cards = ""
+        shown = [(CAT_LABELS[cat], count) for cat, count in by_cat if count]
+        if len(shown) > 1:
+            top = max(count for _, count in shown)
+            cards += '<div class="stat-card"><div class="stat-card-title">Records by category</div><div class="decade-breakdown">' + "".join(
+                f'<div class="decade-item"><span class="decade-label" style="width:52px;">{esc(label)}</span>'
+                f'<div class="decade-bar-wrap"><div class="decade-bar" style="width:{count / top * 100:.1f}%"></div></div>'
+                f'<span class="decade-count">{count}</span></div>' for label, count in shown) + "</div></div>"
+        for title, rows in profile_breakdowns(group):
+            def ranking_rows(page, top=rows[0][3]):
+                return "".join(
+                    f'<div class="stat-list-item"><span class="stat-list-rank">{i}</span>'
+                    + (f'<span class="stat-list-flag">{country_link(code)}</span>' if code else "")
+                    + f'<span class="stat-list-name">{entity_link(path, rname)}</span>'
+                    f'<div class="stat-list-bar"><div class="stat-list-bar-fill" style="width:{count / top * 100:.1f}%"></div></div>'
+                    f'<span class="stat-list-count">{count}</span></div>'
+                    for i, (rname, code, path, count) in page)
+            cards += (f'<div class="stat-card"><div class="stat-card-title">{esc(title)} ({len(rows)})</div>'
+                      + paginate(list(enumerate(rows, 1)), f"profile-{profiles.slugify(title)}", ranking_rows) + "</div>")
+        if cards:
+            section("breakdown", "Breakdown", "Breakdown", f'<div class="statistics-grid">{cards}</div>')
+
+    def decade_groups(page):
+        return "".join(
+            f'<div class="decade-group"><div class="decade-label">{decade}0s</div>'
+            + "".join(profile_row(group, r, max_mhz) for r in in_decade) + "</div>"
+            for decade, in_decade in groupby(page, key=lambda r: r["achieved_at"][:3]))
+    newest_first = sorted(recs, key=lambda r: (r["achieved_at"], r["value_mhz"]), reverse=True)
+    section("records", "Records", f"All records ({n})", paginate(newest_first, "profile-all", decade_groups))
+
+    # Titles and description
+    counts = [f"{count} {CAT_LABELS[cat].lower() if cat == 'memory' else CAT_LABELS[cat]}" for cat, count in by_cat if count]
+    when   = year_range(recs)
+    when   = f"between {when.replace('–', ' and ')}" if "–" in when else f"in {when}"
+    who    = {"overclocker": f"by {name}", "vendor": f"on {name} hardware", "country": f"by overclockers from {name}"}[kind]
+    title  = f"{name} Overclocking World Records"
+    desc   = f"{plural(n, 'frequency world record')} set {who} {when}: {', '.join(counts)}."
+
+    nav = "".join(f'<div class="stat-nav-item{" active" if i == 0 else ""}" data-target="profile-{sid}">{esc(label)}</div>'
+                  for i, (sid, label, _) in enumerate(sections))
+    flag_html = f'<span class="profile-flag">{flag}</span> ' if flag else ""
+    content = (
+        '<aside class="statistics-sidebar"><div class="sidebar-section"><div class="sidebar-label">Quick Navigation</div>'
+        f'<div class="stat-nav-items">{nav}</div></div></aside>\n'
+        '<main class="statistics-main"><div class="statistics-header profile-header"><div>'
+        f'<div class="profile-kicker"><a href="/#statistics">Statistics</a> / {KIND_LABELS[kind]}</div>'
+        f'<h1 class="statistics-title">{flag_html}{esc(name)}</h1>'
+        f'<p class="statistics-subtitle">{" · ".join(facts)}</p></div>{vendor_logo(group)}</div>\n'
+        + "\n".join(f'<div class="stat-section" id="profile-{sid}">{h}</div>' for sid, _, h in sections)
+        + "</main>")
+    return title, desc, content
+
+
+for logo in LOGOS.values():
+    (ASSET_DIR / "logos").mkdir(parents=True, exist_ok=True)
+    shutil.copy2(LOGO_DIR / logo["file"], ASSET_DIR / "logos" / logo["file"])
+
+profile_count = 0
+for kind, groups in profile_groups.items():
+    if (SITE_DIR / kind).exists():
+        shutil.rmtree(SITE_DIR / kind)
+    for g in groups:
+        if not g["path"]:
+            continue
+        title, desc, content = render_profile(g)
+        page = render_head(template, title, desc, BASE_URL + g["path"], DEFAULT_IMAGE, og_type="website")
+        page = _sub(r'<div class="page" id="page-profile">', '<div class="page active" id="page-profile">', page)
+        page = _sub(r'<div class="statistics-layout" id="profile-content"></div>',
+                    f'<div class="statistics-layout" id="profile-content" data-path="{esc(g["path"])}" '
+                    f'data-title="{esc(title)} — OC Museum" data-description="{esc(desc)}">\n{content}\n</div>', page)
+        page_dir = SITE_DIR / unquote(g["path"]).strip("/")
+        page_dir.mkdir(parents=True)
+        (page_dir / "index.html").write_text(page, encoding="utf-8")
+        profile_count += 1
+print(f"Profile pages: {profile_count} written ({', '.join(f'{len(g)} {KIND_PLURALS[k].lower()}' for k, g in profile_groups.items())})")
 
 # ── LEGACY REDIRECTS ──────────────────────────────────
 # Earlier sitemaps listed /record/<uid>, which never existed (404). Search
@@ -879,7 +1238,7 @@ llms = [
     "## Data",
     "",
     f"- [All records (JSON)]({BASE_URL}/data/index.json): every record with full details",
-    f"- [Statistics (JSON)]({BASE_URL}/data/statistics.json): records per country, overclocker, year, and longevity",
+    f"- [Statistics (JSON)]({BASE_URL}/data/statistics.json): records per country, overclocker, vendor, year, and longevity",
     "- [Source repository](https://github.com/SkatterBencher/oc-world-record-history): "
     "one record.json per record; corrections welcome via GitHub issues",
     "",
@@ -894,6 +1253,10 @@ for cat in CATEGORIES:
     if current:
         llms += [f"Current overall {label} record: {llms_line(current[-1])[2:]}", ""]
     llms += [llms_line(r) for r in cat_recs] + [""]
+for kind, groups in profile_groups.items():
+    llms += [f"## Records by {kind}", ""]
+    llms += [f"- [{g['name']}]({BASE_URL}{g['path']}): {plural(len(g['records']), 'record')}, {year_range(g['records'])}"
+             for g in groups if g in listed_profiles] + [""]
 (ROOT / "site" / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
 print("Wrote robots.txt and llms.txt")
 
