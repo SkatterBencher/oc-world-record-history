@@ -22,8 +22,25 @@
       "profile_url": null
     }
   ],
-  "sources": [],
-  "assets": [],
+  "sources": [
+    {
+      "label": "Ripping",
+      "url": "https://web.archive.org/web/20080913075326/http://www.ripping.org/",
+      "archived_url": null
+    },
+    {
+      "label": "Cool.ne.jp",
+      "url": "http://tokyo.cool.ne.jp/yasukazusimo/82201.jpg",
+      "archived_url": null
+    }
+  ],
+  "assets": [
+    {
+      "file": "8220_ripping.png",
+      "type": "other",
+      "caption": null
+    }
+  ],
   "tags": [
     "Intel"
   ],

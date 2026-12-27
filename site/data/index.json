@@ -1871,7 +1871,7 @@
       "primary": "Intel Pentium III 750",
       "motherboard": null,
       "memory": "LTC-10P 32MB",
-      "cooling": null
+      "cooling": "Liquid Nitrogen"
     },
     "hero": "1286.png",
     "not_a_record": false,
@@ -1880,7 +1880,7 @@
         "handle": "Mr. amt",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "JP",
         "profile_url": null
       }
     ],
@@ -9030,46 +9030,46 @@
     "_genuine_in": []
   },
   {
-    "uid": "20050312_442",
+    "uid": "20050322_405",
     "category": "memory",
     "subcategory": [
       "ddr"
     ],
-    "achieved_at": "2005-03-12",
+    "achieved_at": "2005-03-22",
     "achieved_at_approximate": false,
-    "value_mhz": 442.2,
+    "value_mhz": 405.7,
     "hardware": {
-      "primary": "2x 512MB (PC3200)",
-      "motherboard": "ASUS A8N-SLI Deluxe",
+      "primary": "256MB (PC4800)",
+      "motherboard": null,
       "memory": null,
       "cooling": null
     },
-    "hero": null,
+    "hero": "405.png",
     "not_a_record": false,
     "overclockers": [
       {
-        "handle": "Bjoern Karl",
+        "handle": "Tanuki",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "JP",
         "profile_url": null
       }
     ],
     "sources": [
       {
-        "label": "CPU-Z",
-        "url": "http://valid.x86-secret.com/show_oc.php?id=6470",
-        "archived_url": "https://web.archive.org/web/20051123082610/http://valid.x86-secret.com:80/show_oc.php?id=6470"
-      },
-      {
-        "label": "CPU-Z HOF",
-        "url": "http://valid.x86-secret.com/records.php",
-        "archived_url": "https://web.archive.org/web/20050407220844/http://valid.x86-secret.com/records.php"
+        "label": "CPU-Z Validation",
+        "url": "https://valid.x86.fr/show_oc.php?id=7928",
+        "archived_url": null
       }
     ],
     "assets": [
       {
-        "file": "442_cpuz.png",
+        "file": "405.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "405_cpuz.png",
         "type": "cpuz",
         "caption": null
       }
@@ -9080,7 +9080,7 @@
     "notes": null,
     "verified": true,
     "submitted_by": "skatterbencher",
-    "_asset_base": "/assets/memory/20050312_442/",
+    "_asset_base": "/assets/memory/20050322_405/",
     "_genuine_overall": false,
     "_genuine_in": [
       "ddr"
@@ -10750,7 +10750,7 @@
     "achieved_at_approximate": false,
     "value_mhz": 8179.89,
     "hardware": {
-      "primary": "Intel Celeron D 360",
+      "primary": "Intel Pentium 4 631",
       "motherboard": "ASUS Commando",
       "memory": null,
       "cooling": "Liquid Nitrogen"
@@ -12096,8 +12096,25 @@
         "profile_url": null
       }
     ],
-    "sources": [],
-    "assets": [],
+    "sources": [
+      {
+        "label": "Ripping",
+        "url": "https://web.archive.org/web/20080913075326/http://www.ripping.org/",
+        "archived_url": null
+      },
+      {
+        "label": "Cool.ne.jp",
+        "url": "http://tokyo.cool.ne.jp/yasukazusimo/82201.jpg",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "8220_ripping.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
     "tags": [
       "Intel"
     ],
@@ -12364,7 +12381,7 @@
         "handle": "JtChen2002",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "TW",
         "profile_url": null
       }
     ],
@@ -15685,6 +15702,73 @@
     ]
   },
   {
+    "uid": "20100906_406",
+    "category": "memory",
+    "subcategory": [
+      "ddr"
+    ],
+    "achieved_at": "2010-09-06",
+    "achieved_at_approximate": false,
+    "value_mhz": 406.4,
+    "hardware": {
+      "primary": "512MB (4800)",
+      "motherboard": "DFI LP NF4 Series",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "406.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "TaPaKaH",
+        "real_name": null,
+        "aliases": [],
+        "country": "LV",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=1378852",
+        "archived_url": "https://web.archive.org/web/20140618055325/http://valid.canardpc.com:80/show_oc.php?id=1378852"
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/1049635",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "406.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "406_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "406_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20100906_406/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr"
+    ]
+  },
+  {
     "uid": "20100923_8242",
     "category": "cpu",
     "subcategory": [],
@@ -15717,6 +15801,11 @@
       {
         "label": "Livedoor",
         "url": "https://news.livedoor.com/article/detail/5055928/",
+        "archived_url": null
+      },
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=1403202",
         "archived_url": null
       }
     ],
@@ -16182,6 +16271,73 @@
     "_genuine_overall": true,
     "_genuine_in": [
       "igp-cpu"
+    ]
+  },
+  {
+    "uid": "20110116_416",
+    "category": "memory",
+    "subcategory": [
+      "ddr"
+    ],
+    "achieved_at": "2011-01-16",
+    "achieved_at_approximate": false,
+    "value_mhz": 416.9,
+    "hardware": {
+      "primary": "G.SKILL",
+      "motherboard": "DFI LANParty UT nF4 SLI-DR Venus",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "416.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "MaSell",
+        "real_name": null,
+        "aliases": [],
+        "country": "PL",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "http://valid.canardpc.com/show_oc.php?id=1599098",
+        "archived_url": "https://web.archive.org/web/20140911064007/http://valid.canardpc.com/show_oc.php?id=1599098"
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2236871",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "416.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "416_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "416_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20110116_416/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr"
     ]
   },
   {
@@ -16917,6 +17073,11 @@
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=UKN4VMOenNM",
         "archived_url": null
+      },
+      {
+        "label": "Overclockers.com",
+        "url": "https://www.overclockers.com/amd-fx-bulldozer-breaks-cpu-frequency-world-record/",
+        "archived_url": null
       }
     ],
     "assets": [
@@ -16937,6 +17098,71 @@
       },
       {
         "file": "image_id_653998.jpeg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "223C-Probe.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "8.140MHz-at-1.944V.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "8GHz-Bulldozer1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Bulldozer-OC-Voltages-Freqs-VID.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Cooling-Apparatus.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Custom-Fabricated-Motherboard-Box-Fog-Retention-Mechanism-on-LN2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Fog-After-Installing-LHe-Feed.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Fog-Plume-Used-to-Judge-Flowrate-of-LHe.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "LHe-Coolant-Hose-and-Pipe.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "LN2-Evaporator.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Motherboard-bowing-from-extreme-temperatures.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Starting-Flow-of-LHe.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "Welcome-to-AMD-HQ.jpg",
         "type": "other",
         "caption": null
       }
@@ -17501,7 +17727,7 @@
         "handle": "Christian Ney",
         "real_name": null,
         "aliases": [],
-        "country": "CN",
+        "country": "CH",
         "profile_url": null
       }
     ],
@@ -17713,6 +17939,63 @@
     "_genuine_overall": false,
     "_genuine_in": [
       "dgpu"
+    ]
+  },
+  {
+    "uid": "20120415_417",
+    "category": "memory",
+    "subcategory": [
+      "ddr"
+    ],
+    "achieved_at": "2012-04-15",
+    "achieved_at_approximate": false,
+    "value_mhz": 417,
+    "hardware": {
+      "primary": "512MB (4600)",
+      "motherboard": "DFI LP NF4 Series",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "417.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "cold_redcobra",
+        "real_name": null,
+        "aliases": [],
+        "country": null,
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z Validation",
+        "url": "https://valid.x86.fr/show_oc.php?id=2332673",
+        "archived_url": "https://web.archive.org/web/20220607214521/https://valid.x86.fr/show_oc.php?id=2332673"
+      }
+    ],
+    "assets": [
+      {
+        "file": "417.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "417_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20120415_417/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr"
     ]
   },
   {
@@ -18118,6 +18401,165 @@
     "_genuine_overall": false,
     "_genuine_in": [
       "edo"
+    ]
+  },
+  {
+    "uid": "20120819_440",
+    "category": "memory",
+    "subcategory": [
+      "ddr"
+    ],
+    "achieved_at": "2012-08-19",
+    "achieved_at_approximate": false,
+    "value_mhz": 440.5,
+    "hardware": {
+      "primary": "Team Group",
+      "motherboard": "DFI LP NF4 Series",
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "440.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "I.nfraR.ed",
+        "real_name": null,
+        "aliases": [],
+        "country": "BG",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=2482084",
+        "archived_url": "https://web.archive.org/web/20140612180701/http://valid.canardpc.com:80/show_oc.php?id=2482084"
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2308808",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "440.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "440_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "440_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "440_1.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "440_hwbot.png",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20120819_440/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr"
+    ]
+  },
+  {
+    "uid": "20120824_441",
+    "category": "memory",
+    "subcategory": [
+      "ddr"
+    ],
+    "achieved_at": "2012-08-24",
+    "achieved_at_approximate": false,
+    "value_mhz": 441.6,
+    "hardware": {
+      "primary": "256MB DDR",
+      "motherboard": null,
+      "memory": null,
+      "cooling": null
+    },
+    "hero": "441.png",
+    "not_a_record": false,
+    "overclockers": [
+      {
+        "handle": "Christian Ney",
+        "real_name": null,
+        "aliases": [],
+        "country": "CH",
+        "profile_url": null
+      }
+    ],
+    "sources": [
+      {
+        "label": "CPU-Z",
+        "url": "https://valid.x86.fr/show_oc.php?id=2488442",
+        "archived_url": "https://web.archive.org/web/20140705172902/http://valid.canardpc.com/show_oc.php?id=2488442"
+      },
+      {
+        "label": "HWBOT",
+        "url": "https://hwbot.org/benchmarks/memory_frequency/submissions/2308828",
+        "archived_url": null
+      }
+    ],
+    "assets": [
+      {
+        "file": "441.png",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "441_cpuz.png",
+        "type": "cpuz",
+        "caption": null
+      },
+      {
+        "file": "441_4.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "441_3.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "441_2.jpg",
+        "type": "other",
+        "caption": null
+      },
+      {
+        "file": "441_1.jpg",
+        "type": "other",
+        "caption": null
+      }
+    ],
+    "tags": [
+      "DDR"
+    ],
+    "notes": null,
+    "verified": true,
+    "submitted_by": "skatterbencher",
+    "_asset_base": "/assets/memory/20120824_441/",
+    "_genuine_overall": false,
+    "_genuine_in": [
+      "ddr"
     ]
   },
   {
@@ -25701,7 +26143,7 @@
         "handle": "Bianbao",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "TW",
         "profile_url": null
       }
     ],
@@ -25932,7 +26374,7 @@
         "handle": "Bianbao",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "TW",
         "profile_url": null
       }
     ],
@@ -26066,7 +26508,7 @@
         "handle": "Hocayu",
         "real_name": null,
         "aliases": [],
-        "country": null,
+        "country": "HK",
         "profile_url": null
       }
     ],
