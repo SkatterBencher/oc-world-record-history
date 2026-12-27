@@ -18,7 +18,7 @@ import sys
 from datetime import datetime, date
 from itertools import groupby
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 
 import profiles
 
@@ -1039,6 +1039,71 @@ def profile_breakdowns(group):
     return [(title, rows) for title, rows in cards if rows]
 
 
+def profile_image(group):
+    """Render the preview card of a profile and return its URL."""
+    if not share_cards or not share_cards.can_render(group["name"]):
+        return DEFAULT_IMAGE
+    recs = group["records"]
+    slug = unquote(group["path"]).strip("/").replace("/", "-")
+    parts = []
+    for cat in CATEGORIES:
+        count = sum(r["category"] == cat for r in recs)
+        if count:
+            parts.append(f"{count} {'memory' if cat == 'memory' else CAT_LABELS[cat]}")
+    if len(parts) == 1:
+        parts = [parts[0].split(" ", 1)[1].replace("memory", "Memory")]
+    extra = {}
+    if group["kind"] == "country":
+        extra["country"] = group["code"]
+    elif group["kind"] == "overclocker" and group["country"]:
+        extra["place"] = (profiles.country_name(group["country"]), group["country"])
+    elif group["kind"] == "vendor":
+        logo = LOGOS.get(group["path"].strip("/").split("/")[-1])
+        if logo:
+            # Pillow can't draw SVG, so those logos have a PNG version next to them
+            path = LOGO_DIR / logo["file"]
+            if path.suffix == ".svg":
+                path = LOGO_DIR / "png" / f"{path.stem}.png"
+            if path.exists():
+                extra["logo"] = path
+                if logo["license"] not in profiles.NO_CREDIT_LICENSES:
+                    extra["credit"] = "Logo: " + ", ".join(filter(None, [logo["author"], logo["license"]]))
+    try:
+        share_cards.render_profile(CARD_DIR / f"{slug}.jpg", prog, group["name"], recs, " · ".join(parts), year_range(recs), **extra)
+    except Exception as ex:
+        print(f"  WARNING: could not render card for {ascii(group['name'])}: {ex}")
+        return DEFAULT_IMAGE
+    return f"{BASE_URL}/assets/share/{quote(slug)}.jpg"
+
+
+def profile_structured_data(group, title, desc, image_url):
+    """JSON-LD saying what a profile page is about, and its place in the site."""
+    url = BASE_URL + group["path"]
+    if group["kind"] == "overclocker":
+        about = {"@type": "Person", "name": group["name"]}
+        if group["aliases"]:
+            about["alternateName"] = group["aliases"]
+        if group["country"]:
+            about["nationality"] = {"@type": "Country", "name": profiles.country_name(group["country"])}
+        if group["profile_url"]:
+            about["sameAs"] = [group["profile_url"]]
+    elif group["kind"] == "vendor":
+        about = {"@type": "Brand", "name": group["name"]}
+        logo = LOGOS.get(group["path"].strip("/").split("/")[-1])
+        if logo:
+            about["logo"] = f"{BASE_URL}/assets/logos/{logo['file']}"
+    else:
+        about = {"@type": "Country", "name": group["name"]}
+    data = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "image": image_url,
+         "about": about, "isPartOf": {"@type": "WebSite", "name": "OC World Record Museum", "url": BASE_URL}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "OC World Record Museum", "item": BASE_URL + "/"},
+            {"@type": "ListItem", "position": 2, "name": group["name"], "item": url}]},
+    ]}
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
 def render_profile(group):
     """(title, description, html) of a profile page."""
     recs    = group["records"]          # oldest first
@@ -1132,8 +1197,11 @@ def render_profile(group):
     counts = [f"{count} {CAT_LABELS[cat].lower() if cat == 'memory' else CAT_LABELS[cat]}" for cat, count in by_cat if count]
     when   = year_range(recs)
     when   = f"between {when.replace('–', ' and ')}" if "–" in when else f"in {when}"
-    who    = {"overclocker": f"by {name}", "vendor": f"on {name} hardware", "country": f"by overclockers from {name}"}[kind]
+    known  = name + (f" (aka {', '.join(group['aliases'][:4])})" if group.get("aliases") else "")
+    who    = {"overclocker": f"by {known}", "vendor": f"on {name} hardware", "country": f"by overclockers from {name}"}[kind]
     title  = f"{name} Overclocking World Records"
+    if kind == "overclocker" and name.casefold() in {g["name"].casefold() for g in profile_groups["vendor"]}:
+        title = f"Overclocking World Records by {name}"     # Intel and G.SKILL are both
     desc   = f"{plural(n, 'frequency world record')} set {who} {when}: {', '.join(counts)}."
 
     nav = "".join(f'<div class="stat-nav-item{" active" if i == 0 else ""}" data-target="profile-{sid}">{esc(label)}</div>'
@@ -1163,7 +1231,10 @@ for kind, groups in profile_groups.items():
         if not g["path"]:
             continue
         title, desc, content = render_profile(g)
-        page = render_head(template, title, desc, BASE_URL + g["path"], DEFAULT_IMAGE, og_type="website")
+        image_url = profile_image(g)
+        page = render_head(template, title, desc, BASE_URL + g["path"], image_url, og_type="website")
+        ld = profile_structured_data(g, title, desc, image_url)
+        page = _sub(r'</head>', f'  <script type="application/ld+json">{ld}</script>\n</head>', page)
         page = _sub(r'<div class="page" id="page-profile">', '<div class="page active" id="page-profile">', page)
         page = _sub(r'<div class="statistics-layout" id="profile-content"></div>',
                     f'<div class="statistics-layout" id="profile-content" data-path="{esc(g["path"])}" '
