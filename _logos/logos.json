@@ -184,5 +184,11 @@
     "source": "https://commons.wikimedia.org/wiki/File:SK_Hynix.svg",
     "author": "SK Hynix Inc.",
     "license": "Public domain"
+  },
+  "transcend": {
+    "file": "transcend.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Transcend_Logo.svg",
+    "author": "",
+    "license": "Public domain"
   }
 }

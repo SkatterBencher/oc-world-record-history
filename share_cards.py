@@ -4,6 +4,7 @@ Social preview (Open Graph / Twitter Card) image rendering.
 Used by build.py to produce:
   - site/assets/og-image.png          — the site-wide default card
   - site/assets/share/<uid>.jpg       — one card per record
+  - site/assets/share/<kind>-<slug>.jpg — one card per overclocker, vendor and country
 
 Cards are 1200x630 (1.91:1), the size X, Facebook, LinkedIn, Discord and
 Slack all display uncropped. Fonts live in _fonts/ (SIL OFL) and flags in
@@ -109,7 +110,7 @@ def progressions(records):
     return out
 
 
-def _step_chart(d, box, pts, color, today, width=4, highlight=None):
+def _step_chart(d, box, pts, color, today, width=4, dots=(), radius=9):
     x0, y0, x1, y1 = box
     span = max((today - HISTORY_START).days, 1)
     vmax = max(v for _, v, _ in pts)
@@ -125,11 +126,9 @@ def _step_chart(d, box, pts, color, today, width=4, highlight=None):
     line.append((x1, line[-1][1]))
     d.line(line, fill=color, width=_s(width), joint="curve")
 
-    if highlight:
-        for t, v, uid in pts:
-            if uid == highlight:
-                cx, cy, r = tx(t), ty(v), _s(9)
-                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ACCENT, outline=CARD, width=_s(3))
+    for t, v in dots:
+        cx, cy, r = tx(t), ty(v), _s(radius)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=ACCENT, outline=CARD, width=_s(radius / 3))
 
 
 # ── DEFAULT SITE CARD ─────────────────────────────────
@@ -278,17 +277,81 @@ def render_record(record, out: Path, photo: "Path | None", prog, today=None):
     if photo:
         im.paste(_cover(photo, _s(W - split), _s(H - 8)), (_s(split), _s(8)))
     else:
-        px0, py0, px1, py1 = split, 64, W - 56, H - 64
-        d.rounded_rectangle([_s(px0), _s(py0), _s(px1), _s(py1)],
-                            radius=_s(10), fill=CARD, outline=BORDER, width=_s(2))
         pts = prog.get(cat) or []
-        label = f"{CAT_LABELS.get(cat, cat).upper()} RECORD PROGRESSION"
-        d.text((_s(px0 + 28), _s(py0 + 24)), label, font=mono(14, bold=True), fill=MUTED)
-        if pts:
-            _step_chart(d, (_s(px0 + 32), _s(py0 + 80), _s(px1 - 32), _s(py1 - 60)),
-                        pts, TEXT, today, width=3, highlight=record["uid"])
-        d.text((_s(px0 + 28), _s(py1 - 40)), "1996", font=mono(14), fill=DIM)
-        yr = str(today.year)
-        d.text((_s(px1 - 28) - d.textlength(yr, font=mono(14)), _s(py1 - 40)), yr, font=mono(14), fill=DIM)
+        _chart_panel(d, split, 64, cat, pts, [(t, v) for t, v, uid in pts if uid == record["uid"]], today)
 
+    _finish(im, out)
+
+
+def _chart_panel(d, x0, y0, cat, pts, dots, today, radius=9, frame_top=None):
+    """White panel, from y0 to the bottom, with a category's progression and some records marked."""
+    x1, y1 = W - 56, H - 64
+    d.rounded_rectangle([_s(x0), _s(y0 if frame_top is None else frame_top), _s(x1), _s(y1)],
+                        radius=_s(10), fill=CARD, outline=BORDER, width=_s(2))
+    label = f"{CAT_LABELS.get(cat, cat).upper()} RECORD PROGRESSION"
+    d.text((_s(x0 + 28), _s(y0 + 24)), label, font=mono(14, bold=True), fill=MUTED)
+    if pts:
+        _step_chart(d, (_s(x0 + 32), _s(y0 + 80), _s(x1 - 32), _s(y1 - 60)),
+                    pts, TEXT, today, width=3, dots=dots, radius=radius)
+    d.text((_s(x0 + 28), _s(y1 - 40)), "1996", font=mono(14), fill=DIM)
+    yr = str(today.year)
+    d.text((_s(x1 - 28) - d.textlength(yr, font=mono(14)), _s(y1 - 40)), yr, font=mono(14), fill=DIM)
+
+
+# ── OVERCLOCKER, VENDOR AND COUNTRY CARDS ─────────────
+def can_render(text):
+    """Whether the card fonts have all characters of text (they lack Chinese and Japanese)."""
+    f = serif(60)
+    missing = bytes(f.getmask("\uffff"))
+    return all(c.isspace() or bytes(f.getmask(c)) != missing for c in text)
+
+
+def _emblem(logo, country):
+    """Vendor logo or country flag, sized for the top of the panel."""
+    if country:
+        return _flag(country, _s(120))
+    if not logo:
+        return None
+    with Image.open(logo) as src:
+        src = src.convert("RGBA")
+    scale = min(_s(380) / src.width, _s(110) / src.height, 1.5)
+    return src.resize((round(src.width * scale), round(src.height * scale)), Image.LANCZOS)
+
+
+def render_profile(out: Path, prog, name, records, summary, years, place=None, country=None, logo=None, credit="", today=None):
+    """
+    Card of an overclocker, vendor or country. place is the (name, code) of the
+    overclocker's country; country is the code whose flag to show, for a country.
+    """
+    today = today or date.today()
+    im, d = _canvas()
+    split = 600
+    text_w = split - 64 - 48
+    x = _s(64)
+    _logo(d, x, _s(56), 22)
+
+    d.text((x, _s(148)), "OVERCLOCKING WORLD RECORDS", font=mono(18, bold=True), fill=ACCENT)
+    t, f = _fit(d, name, serif, 84, text_w, 40)
+    d.text((x, _s(300)), t, font=f, fill=TEXT, anchor="ld")
+    count = f"{len(records):,} world record{'' if len(records) == 1 else 's'}"
+    d.text((x, _s(310)), count, font=inter(34, 600), fill=TEXT)
+    t, f = _fit(d, summary, inter, 24, text_w, 18)
+    d.text((x, _s(360)), t, font=f, fill=MUTED)
+    if place:
+        _overclockers(im, d, [{"handle": place[0], "country": place[1]}], x, _s(H - 150), text_w)
+    d.text((x, _s(H - 96)), years, font=mono(20), fill=MUTED)
+
+    # Chart of the category with most of the records
+    cats = [r["category"] for r in records]
+    cat = max(CAT_LABELS, key=cats.count)
+    dots = [(_parse(r["achieved_at"]), r["value_mhz"]) for r in records if r["category"] == cat]
+    emblem = _emblem(logo, country)
+    top = 230 if emblem else 64
+    _chart_panel(d, split, top, cat, prog.get(cat) or [], dots, today, radius=9 if len(dots) <= 12 else 6, frame_top=64)
+    if emblem:
+        cx, cy = _s((split + W - 56) / 2), _s(150)
+        im.paste(emblem, (cx - emblem.width // 2, cy - emblem.height // 2), emblem)
+        if credit:
+            f = inter(11)
+            d.text((cx - d.textlength(credit, font=f) / 2, _s(214)), credit, font=f, fill=MUTED)
     _finish(im, out)

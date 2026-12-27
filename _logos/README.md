@@ -20,4 +20,6 @@ By hand:
 
 1. Save it as `<slug>.svg` (preferred) or `<slug>.png`, where the slug is the
    last part of the vendor page's address, e.g. `g-skill`.
-2. Add an entry with `file`, `source`, `author` and `license` to `logos.json`.
+2. For an SVG, also save a PNG version (up to 900×240) as `png/<slug>.png`. It is
+   used on the social preview card; the logo manager makes it for you.
+3. Add an entry with `file`, `source`, `author` and `license` to `logos.json`.

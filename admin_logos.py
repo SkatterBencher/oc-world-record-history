@@ -30,6 +30,7 @@ INDEX = ROOT / "site" / "data" / "index.json"
 MAX_BYTES = 2 * 1024 * 1024
 MAX_REQUEST = MAX_BYTES * 4 // 3 + 10_000       # the file is sent as base64
 MAX_SIZE = (480, 240)                           # shown at 200x56 at most
+CARD_SIZE = (900, 240)                          # PNG version of an SVG, for the social preview cards
 TEXT_FIELDS = {"source": 500, "author": 120, "license": 60}
 # Suggestions; build.py shows a credit line for all except profiles.NO_CREDIT_LICENSES
 LICENSES = ["Public domain", "CC0", "Used with permission", "CC BY 4.0", "CC BY-SA 4.0"]
@@ -152,7 +153,7 @@ def check_svg(data):
                 raise ValueError("this SVG links outside itself, which isn't allowed")
 
 
-def prepare_image(data):
+def prepare_image(data, max_size=MAX_SIZE):
     """(extension, bytes) to store: SVG as SVG, other images as a trimmed PNG."""
     if not data:
         raise ValueError("the file is empty")
@@ -176,13 +177,35 @@ def prepare_image(data):
     if not box:
         raise ValueError("the image is completely transparent")
     im = im.crop(box)
-    im.thumbnail(MAX_SIZE, Image.LANCZOS)
+    im.thumbnail(max_size, Image.LANCZOS)
     out = io.BytesIO()
     im.save(out, "PNG", optimize=True)
     return "png", out.getvalue()
 
 
 # ── CHANGES ───────────────────────────────────────────
+
+def _card_path(slug):
+    return LOGO_DIR / "png" / f"{slug}.png"
+
+
+def _store_card(slug, content):
+    ext, image = prepare_image(content, CARD_SIZE)
+    if ext != "png":
+        raise ValueError("the preview isn't a PNG")
+    with _lock:
+        if load_store().get(slug, {}).get("file") != f"{slug}.svg":
+            raise ValueError("this vendor has no SVG logo")
+        _card_path(slug).parent.mkdir(parents=True, exist_ok=True)
+        _card_path(slug).write_bytes(image)
+
+
+def _decode(content):
+    try:
+        return base64.b64decode(content, validate=True)
+    except (binascii.Error, TypeError, ValueError):
+        raise ValueError("the file didn't arrive correctly")
+
 
 def _store_logo(slug, data, details):
     ext, content = prepare_image(data)
@@ -194,6 +217,7 @@ def _store_logo(slug, data, details):
         (LOGO_DIR / name).write_bytes(content)
         store[slug] = {"file": name, **details}
         save_store(store)
+        _card_path(slug).unlink(missing_ok=True)        # the page sends a new one
         if old and old["file"] != name and old["file"].startswith(f"{slug}."):
             (LOGO_DIR / old["file"]).unlink(missing_ok=True)
 
@@ -203,6 +227,7 @@ def update_logo(data):
     Save a logo. data has the vendor slug and one of:
     - commons: title of a Wikimedia Commons file; details are looked up
     - content: the file as base64, plus source, author and license
+    - card: PNG version of the current SVG logo as base64, drawn by the page
     - only source, author and license, to correct those of the current logo
     """
     slug = data.get("slug")
@@ -215,13 +240,12 @@ def update_logo(data):
         _store_logo(slug, content, _check_details(
             {"source": info[0]["page"], "author": info[0]["author"], "license": info[0]["license"]}))
         return
+    if data.get("card") is not None:
+        _store_card(slug, _decode(data["card"]))
+        return
     details = _check_details(data)
     if data.get("content") is not None:
-        try:
-            content = base64.b64decode(data["content"], validate=True)
-        except (binascii.Error, TypeError, ValueError):
-            raise ValueError("the file didn't arrive correctly")
-        _store_logo(slug, content, details)
+        _store_logo(slug, _decode(data["content"]), details)
         return
     with _lock:
         store = load_store()
@@ -241,6 +265,7 @@ def delete_logo(slug):
         save_store(store)
         if logo["file"].startswith(f"{slug}."):
             (LOGO_DIR / logo["file"]).unlink(missing_ok=True)
+        _card_path(slug).unlink(missing_ok=True)
 
 
 def logo_path(filename):
@@ -421,8 +446,23 @@ async function run(button, action) {
   try { await action(); } catch (e) { toast(e.message, true); } finally { button.disabled = false; }
 }
 
-async function changed(message) {
+// The build can't draw SVGs, so send a PNG version for the social preview card
+async function sendCard(slug) {
+  const l = all.find(v => v.slug === slug).logo;
+  if (!l || !l.file.endsWith('.svg')) return;
+  const img = new Image();
+  img.src = src(l);
+  await img.decode();
+  const w = img.naturalWidth || 300, h = img.naturalHeight || 150, scale = Math.min(900 / w, 240 / h);
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.round(w * scale); canvas.height = Math.round(h * scale);
+  canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+  await post({ slug, card: canvas.toDataURL('image/png').split(',')[1] });
+}
+
+async function changed(message, slug) {
   all = await call('/api/logos');
+  if (slug) try { await sendCard(slug); } catch (e) { message = 'Saved, but without a preview card image: ' + e.message; }
   picked = null; unbuilt = true;
   render(); renderDetail(); toast(message);
 }
@@ -451,7 +491,7 @@ document.addEventListener('click', e => {
   const slug = selected;
   if (b.id === 'save') run(b, async () => {
     await post({ slug, content: picked, license: $('license').value, author: $('author').value, source: $('source').value });
-    await changed('Saved');
+    await changed('Saved', picked === null ? '' : slug);
   });
   if (b.id === 'remove' && confirm(`Remove the ${current().name} logo?`)) run(b, async () => {
     await call('/api/logos?slug=' + encodeURIComponent(slug), { method: 'DELETE' });
@@ -467,7 +507,7 @@ document.addEventListener('click', e => {
       <div class="sub"><a href="${href(h.page)}" target="_blank" rel="noreferrer">${esc(h.title)}</a><br>${esc(h.license)}</div>
       <button class="btn" data-use="${esc(h.title)}">Use this</button></div>`).join('') || '<div class="sub">Nothing found</div>';
   });
-  if (b.dataset.use) run(b, async () => { await post({ slug, commons: b.dataset.use }); await changed('Saved'); });
+  if (b.dataset.use) run(b, async () => { await post({ slug, commons: b.dataset.use }); await changed('Saved', slug); });
   if (b.id === 'rebuild') run(b, async () => {
     $('status').textContent = 'Rebuilding the site, this takes about a minute…';
     try { await call('/api/rebuild', { method: 'POST' }); unbuilt = false; toast('Site rebuilt'); } finally { render(); }
