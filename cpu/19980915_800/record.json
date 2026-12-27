@@ -32,6 +32,11 @@
       "label": "PC Watch (February 1999)",
       "url": "https://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm",
       "archived_url": "https://web.archive.org/web/20030420011222/http://pc.watch.impress.co.jp/docs/article/990224/kaigai01.htm"
+    },
+    {
+      "label": "iXBT",
+      "url": "https://www.ixbt.com/short/160998.shtml",
+      "archived_url": "https://web.archive.org/web/19981206061442/http://www.ixbt.com/short/160998.shtml"
     }
   ],
   "assets": [
@@ -44,7 +49,7 @@
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs, reported by PC Watch. The exact frequency and cooling are not known.",
+  "notes": "Vendor demo during Albert Yu's keynote at the Intel Developer Forum in Palm Springs. PC Watch gives 800 MHz; iXBT says \"about 800 MHz\". The exact frequency and cooling are not known.",
   "verified": true,
   "submitted_by": "skatterbencher"
 }

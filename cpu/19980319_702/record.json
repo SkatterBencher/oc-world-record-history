@@ -44,13 +44,18 @@
       "label": "HPCwire",
       "url": "https://www.hpcwire.com/1998/03/27/intel-demos-700-mhz-processor-cebit/",
       "archived_url": "https://web.archive.org/web/20160606232352/http://www.hpcwire.com/1998/03/27/intel-demos-700-mhz-processor-cebit/"
+    },
+    {
+      "label": "heise online",
+      "url": "https://www.heise.de/news/CeBIT-1998-Die-Computermesse-der-grossen-Versprechen-183208.html",
+      "archived_url": "https://web.archive.org/web/20091126203627/http://www.heise.de/newsticker/meldung/CeBIT-1998-Die-Computermesse-der-grossen-Versprechen-183208.html"
     }
   ],
   "assets": [],
   "tags": [
     "Intel"
   ],
-  "notes": "Vendor demo at CeBIT 98 with KryoTech cooling. The exact day is unknown; the date is the opening day of the fair (19-25 March 1998). HPCwire, citing Reuters, rounds it to 700 MHz.",
+  "notes": "Vendor demo by Albert Yu at CeBIT 98, using a lab sample and an animated underwater scene. HPCwire, citing Reuters, says a speed-measuring program showed 702 MHz afterwards. Tech Monitor says the system used KryoTech cooling. The exact day is unknown; the date is the opening day of the fair (19-25 March 1998).",
   "verified": true,
   "submitted_by": "skatterbencher"
 }
